@@ -9,7 +9,7 @@ approvals:   # 用户 2026-12-06 授权，范围只限本书
 steps:
   1a: {status: done, note: "Work/Book 已在 book-index；CADAL08 挂 Book 98y4ks162q（#3344）"}
   1b: {status: done, note: "2026-12-06 db init＋push：100 册配置（books/001–100，册号 3 位）与 config/book_defaults.yaml 进中心库，db status behind 0／unpushed 空；任务库不必手登记（job submit 按书仓 origin 自动补 ws_repo，书仓名 98y4ks162q-quan-shang-gu-wen）；cv 0.10.35＋manager 0.7.38（模型资源未取，开 1e 前再 guji model fetch）"}
-  1c: {status: in_progress, vol001: "r001 已登记 2026-12-06：176 页（对开 0，不拆；CADAL 每页＝半叶），源件 sha1 与 Commons 一致（50fc7ee1…）；页1＝书衣封面（签「第壹類共三冊／上古三代文 卷一至五」）、页2＝篆書扉页、页3＝牌记、页4起敘、页175＝「全上古三代文卷五終」、页176＝封底；一个 DjVu＝一个原实体册（有原书衣与封底），未见 CADAL 重拆", vol002: "待取 DjVu（Commons 1 册 168 页，sha1 471cf048…）", note: "100 册页数已取；493 册页数异常待复核（Commons 429）；缺页重页未查"}
+  1c: {status: in_progress, vol001: "r001 已登记 2026-12-06：176 页（对开 0，不拆；CADAL 每页＝半叶），源件 sha1 与 Commons 一致（50fc7ee1…）；页1＝书衣封面（签「第壹類共三冊／上古三代文 卷一至五」）、页2＝篆書扉页、页3＝牌记、页4起敘、页175＝「全上古三代文卷五終」、页176＝封底；一个 DjVu＝一个原实体册（有原书衣与封底），未见 CADAL 重拆", vol002: "r001 已登记 2026-12-06：168 页（对开 0，不拆），sha1 471cf048… 与 Commons 一致；页1＝书衣封面（「上古三代文 卷六至十一」）、页2＝卷六首页（无扉页牌记）、页167＝「全上古三代文卷十一終」、页168＝封底；同样是一个原实体册", note: "100 册页数已取；493 册页数异常待复核（Commons 429）；缺页重页未查"}
   1d: {status: in_progress, note: "维基文库原始 wikitext（741 文件＝14 种 740 卷＋先唐文 1 卷，另 121 篇嵌入单篇）已进中心库 corpus/wikisource/（863 个 corpus_files，R2）；未清洗、非逐列、未钉页位；后续：清洗成逐列语料、页钉位"}
   1e: {status: todo}
   1f: {status: todo}
