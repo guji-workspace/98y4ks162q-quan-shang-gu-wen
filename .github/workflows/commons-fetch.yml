@@ -35,7 +35,7 @@ jobs:
             got=$(sha1sum "$f" | cut -d' ' -f1)
             echo "$v sha1 want=$sha1 got=$got" | tee -a rep/sha1.txt
             [ "$got" = "$sha1" ] || { echo "sha1 不一致 $v"; exit 1; }
-            if [ -n "$PAGES" ]; then python3 tools/export_pages.py "$f" rep "$PAGES"; else python3 tools/check_djvu.py "$f" rep | tee -a rep/summary.jsonl; fi
+            if [ -n "$PAGES" ]; then python3 tools/export_pages.py "$f" rep "$PAGES"; ls rep | head -50; else python3 tools/check_djvu.py "$f" rep | tee -a rep/summary.jsonl; fi
             rm -f "$f"
             sleep 5
           done
