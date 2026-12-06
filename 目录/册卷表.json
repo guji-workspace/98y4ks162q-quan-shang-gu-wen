@@ -1,5 +1,5 @@
 {
- "note": "版本层册卷表：Book 98y4ks162q（黃岡王氏廣州刻本）的影像套 CADAL-08，100 册（vol）对应种 Work 与种内卷号。由 CADAL08册卷对照.md 机器生成，已校验：14 种 740 卷每卷恰落在 1 册；册序 vol=1..100 即 CADAL08000470+ce；页码范围待填 先唐文（d59gqeetp6v4，第15种，1卷）已建（book-index #3349）；它的卷在 CADAL08000570（册标题「全隋文：卷三十至卷三十六／先唐文」，已核对册卷对照表），已补入 vol 100。",
+ "note": "版本层册卷表：Book 98y4ks162q（黃岡王氏廣州刻本）的影像套 CADAL-08，100 册（vol）对应种 Work 与种内卷号。由 CADAL08册卷对照.md 机器生成，已校验：14 种 740 卷每卷恰落在 1 册；册序 vol=1..100 即 CADAL08000470+ce；页码范围待填 先唐文（d59gqeetp6v4，第15种，1卷）已建（book-index #3349）；它的卷在 CADAL08000570（册标题「全隋文：卷三十至卷三十六／先唐文」，已核对册卷对照表），已补入 vol 100。 【12-06 逐页检查补】每册 pages＝DjVu 实际页数（473–570 已用 djvused 核）；第 1 页封面、末页封底，正文叶＝2..pages-1；page_from/page_to（每卷首叶）待钉位后填。",
  "zhong": [
   {
    "code": "shang",
@@ -103,7 +103,11 @@
      "juan_from": 1,
      "juan_to": 5
     }
-   ]
+   ],
+   "pages": 176,
+   "pages_note": "Commons 元数据页数，待 1c 用 djvu 本体核",
+   "cover_page": 1,
+   "backcover_page": 176
   },
   {
    "vol": 2,
@@ -115,7 +119,11 @@
      "juan_from": 6,
      "juan_to": 11
     }
-   ]
+   ],
+   "pages": 168,
+   "pages_note": "Commons 元数据页数，待 1c 用 djvu 本体核",
+   "cover_page": 1,
+   "backcover_page": 168
   },
   {
    "vol": 3,
@@ -132,7 +140,10 @@
      "juan_from": 1,
      "juan_to": 1
     }
-   ]
+   ],
+   "pages": 148,
+   "cover_page": 1,
+   "backcover_page": 148
   },
   {
    "vol": 4,
@@ -144,7 +155,10 @@
      "juan_from": 1,
      "juan_to": 7
     }
-   ]
+   ],
+   "pages": 166,
+   "cover_page": 1,
+   "backcover_page": 166
   },
   {
    "vol": 5,
@@ -156,7 +170,10 @@
      "juan_from": 8,
      "juan_to": 14
     }
-   ]
+   ],
+   "pages": 164,
+   "cover_page": 1,
+   "backcover_page": 164
   },
   {
    "vol": 6,
@@ -168,7 +185,10 @@
      "juan_from": 15,
      "juan_to": 22
     }
-   ]
+   ],
+   "pages": 166,
+   "cover_page": 1,
+   "backcover_page": 166
   },
   {
    "vol": 7,
@@ -180,7 +200,10 @@
      "juan_from": 23,
      "juan_to": 30
     }
-   ]
+   ],
+   "pages": 176,
+   "cover_page": 1,
+   "backcover_page": 176
   },
   {
    "vol": 8,
@@ -192,7 +215,10 @@
      "juan_from": 31,
      "juan_to": 38
     }
-   ]
+   ],
+   "pages": 170,
+   "cover_page": 1,
+   "backcover_page": 170
   },
   {
    "vol": 9,
@@ -204,7 +230,10 @@
      "juan_from": 39,
      "juan_to": 46
     }
-   ]
+   ],
+   "pages": 167,
+   "cover_page": 1,
+   "backcover_page": 167
   },
   {
    "vol": 10,
@@ -216,7 +245,10 @@
      "juan_from": 47,
      "juan_to": 55
     }
-   ]
+   ],
+   "pages": 180,
+   "cover_page": 1,
+   "backcover_page": 180
   },
   {
    "vol": 11,
@@ -228,7 +260,16 @@
      "juan_from": 56,
      "juan_to": 63
     }
-   ]
+   ],
+   "pages": 162,
+   "blank_pages": [
+    6,
+    9,
+    14,
+    19
+   ],
+   "cover_page": 1,
+   "backcover_page": 162
   },
   {
    "vol": 12,
@@ -240,7 +281,10 @@
      "juan_from": 1,
      "juan_to": 8
     }
-   ]
+   ],
+   "pages": 179,
+   "cover_page": 1,
+   "backcover_page": 179
   },
   {
    "vol": 13,
@@ -252,7 +296,10 @@
      "juan_from": 9,
      "juan_to": 16
     }
-   ]
+   ],
+   "pages": 159,
+   "cover_page": 1,
+   "backcover_page": 159
   },
   {
    "vol": 14,
@@ -264,7 +311,10 @@
      "juan_from": 17,
      "juan_to": 23
     }
-   ]
+   ],
+   "pages": 167,
+   "cover_page": 1,
+   "backcover_page": 167
   },
   {
    "vol": 15,
@@ -276,7 +326,10 @@
      "juan_from": 24,
      "juan_to": 31
     }
-   ]
+   ],
+   "pages": 179,
+   "cover_page": 1,
+   "backcover_page": 179
   },
   {
    "vol": 16,
@@ -288,7 +341,10 @@
      "juan_from": 32,
      "juan_to": 39
     }
-   ]
+   ],
+   "pages": 168,
+   "cover_page": 1,
+   "backcover_page": 168
   },
   {
    "vol": 17,
@@ -300,7 +356,10 @@
      "juan_from": 40,
      "juan_to": 47
     }
-   ]
+   ],
+   "pages": 161,
+   "cover_page": 1,
+   "backcover_page": 161
   },
   {
    "vol": 18,
@@ -312,7 +371,10 @@
      "juan_from": 48,
      "juan_to": 54
     }
-   ]
+   ],
+   "pages": 164,
+   "cover_page": 1,
+   "backcover_page": 164
   },
   {
    "vol": 19,
@@ -324,7 +386,10 @@
      "juan_from": 55,
      "juan_to": 62
     }
-   ]
+   ],
+   "pages": 162,
+   "cover_page": 1,
+   "backcover_page": 162
   },
   {
    "vol": 20,
@@ -336,7 +401,10 @@
      "juan_from": 63,
      "juan_to": 70
     }
-   ]
+   ],
+   "pages": 167,
+   "cover_page": 1,
+   "backcover_page": 167
   },
   {
    "vol": 21,
@@ -348,7 +416,10 @@
      "juan_from": 71,
      "juan_to": 80
     }
-   ]
+   ],
+   "pages": 172,
+   "cover_page": 1,
+   "backcover_page": 172
   },
   {
    "vol": 22,
@@ -360,7 +431,10 @@
      "juan_from": 81,
      "juan_to": 89
     }
-   ]
+   ],
+   "pages": 189,
+   "cover_page": 1,
+   "backcover_page": 189
   },
   {
    "vol": 23,
@@ -372,7 +446,43 @@
      "juan_from": 90,
      "juan_to": 98
     }
-   ]
+   ],
+   "pages": 180,
+   "decode_error_pages": [
+    4,
+    5,
+    9,
+    12,
+    14,
+    15,
+    17,
+    55,
+    57,
+    62,
+    63,
+    65,
+    126,
+    129,
+    145,
+    151,
+    153,
+    154,
+    155,
+    160,
+    161
+   ],
+   "blank_pages": [
+    10,
+    121,
+    122,
+    143,
+    147,
+    148,
+    150,
+    159
+   ],
+   "cover_page": 1,
+   "backcover_page": 180
   },
   {
    "vol": 24,
@@ -384,7 +494,10 @@
      "juan_from": 99,
      "juan_to": 106
     }
-   ]
+   ],
+   "pages": 178,
+   "cover_page": 1,
+   "backcover_page": 178
   },
   {
    "vol": 25,
@@ -396,7 +509,13 @@
      "juan_from": 1,
      "juan_to": 7
     }
-   ]
+   ],
+   "pages": 166,
+   "decode_error_pages": [
+    17
+   ],
+   "cover_page": 1,
+   "backcover_page": 166
   },
   {
    "vol": 26,
@@ -408,7 +527,10 @@
      "juan_from": 8,
      "juan_to": 14
     }
-   ]
+   ],
+   "pages": 154,
+   "cover_page": 1,
+   "backcover_page": 154
   },
   {
    "vol": 27,
@@ -420,7 +542,10 @@
      "juan_from": 15,
      "juan_to": 22
     }
-   ]
+   ],
+   "pages": 168,
+   "cover_page": 1,
+   "backcover_page": 168
   },
   {
    "vol": 28,
@@ -432,7 +557,15 @@
      "juan_from": 23,
      "juan_to": 29
     }
-   ]
+   ],
+   "pages": 162,
+   "decode_error_pages": [
+    9,
+    61,
+    93
+   ],
+   "cover_page": 1,
+   "backcover_page": 162
   },
   {
    "vol": 29,
@@ -444,7 +577,10 @@
      "juan_from": 30,
      "juan_to": 36
     }
-   ]
+   ],
+   "pages": 154,
+   "cover_page": 1,
+   "backcover_page": 154
   },
   {
    "vol": 30,
@@ -456,7 +592,10 @@
      "juan_from": 37,
      "juan_to": 43
     }
-   ]
+   ],
+   "pages": 167,
+   "cover_page": 1,
+   "backcover_page": 167
   },
   {
    "vol": 31,
@@ -468,7 +607,10 @@
      "juan_from": 44,
      "juan_to": 51
     }
-   ]
+   ],
+   "pages": 162,
+   "cover_page": 1,
+   "backcover_page": 162
   },
   {
    "vol": 32,
@@ -480,7 +622,10 @@
      "juan_from": 52,
      "juan_to": 60
     }
-   ]
+   ],
+   "pages": 153,
+   "cover_page": 1,
+   "backcover_page": 153
   },
   {
    "vol": 33,
@@ -492,7 +637,10 @@
      "juan_from": 61,
      "juan_to": 67
     }
-   ]
+   ],
+   "pages": 146,
+   "cover_page": 1,
+   "backcover_page": 146
   },
   {
    "vol": 34,
@@ -504,7 +652,10 @@
      "juan_from": 68,
      "juan_to": 75
     }
-   ]
+   ],
+   "pages": 163,
+   "cover_page": 1,
+   "backcover_page": 163
   },
   {
    "vol": 35,
@@ -516,7 +667,10 @@
      "juan_from": 1,
      "juan_to": 7
     }
-   ]
+   ],
+   "pages": 174,
+   "cover_page": 1,
+   "backcover_page": 174
   },
   {
    "vol": 36,
@@ -528,7 +682,10 @@
      "juan_from": 8,
      "juan_to": 15
     }
-   ]
+   ],
+   "pages": 156,
+   "cover_page": 1,
+   "backcover_page": 156
   },
   {
    "vol": 37,
@@ -540,7 +697,10 @@
      "juan_from": 16,
      "juan_to": 22
     }
-   ]
+   ],
+   "pages": 154,
+   "cover_page": 1,
+   "backcover_page": 154
   },
   {
    "vol": 38,
@@ -552,7 +712,10 @@
      "juan_from": 23,
      "juan_to": 29
     }
-   ]
+   ],
+   "pages": 156,
+   "cover_page": 1,
+   "backcover_page": 156
   },
   {
    "vol": 39,
@@ -564,7 +727,10 @@
      "juan_from": 30,
      "juan_to": 36
     }
-   ]
+   ],
+   "pages": 169,
+   "cover_page": 1,
+   "backcover_page": 169
   },
   {
    "vol": 40,
@@ -576,7 +742,10 @@
      "juan_from": 37,
      "juan_to": 44
     }
-   ]
+   ],
+   "pages": 168,
+   "cover_page": 1,
+   "backcover_page": 168
   },
   {
    "vol": 41,
@@ -588,7 +757,10 @@
      "juan_from": 45,
      "juan_to": 51
     }
-   ]
+   ],
+   "pages": 169,
+   "cover_page": 1,
+   "backcover_page": 169
   },
   {
    "vol": 42,
@@ -600,7 +772,10 @@
      "juan_from": 52,
      "juan_to": 59
     }
-   ]
+   ],
+   "pages": 172,
+   "cover_page": 1,
+   "backcover_page": 172
   },
   {
    "vol": 43,
@@ -612,7 +787,10 @@
      "juan_from": 60,
      "juan_to": 66
     }
-   ]
+   ],
+   "pages": 163,
+   "cover_page": 1,
+   "backcover_page": 163
   },
   {
    "vol": 44,
@@ -624,7 +802,10 @@
      "juan_from": 67,
      "juan_to": 73
     }
-   ]
+   ],
+   "pages": 154,
+   "cover_page": 1,
+   "backcover_page": 154
   },
   {
    "vol": 45,
@@ -636,7 +817,10 @@
      "juan_from": 74,
      "juan_to": 80
     }
-   ]
+   ],
+   "pages": 161,
+   "cover_page": 1,
+   "backcover_page": 161
   },
   {
    "vol": 46,
@@ -648,7 +832,10 @@
      "juan_from": 81,
      "juan_to": 87
     }
-   ]
+   ],
+   "pages": 160,
+   "cover_page": 1,
+   "backcover_page": 160
   },
   {
    "vol": 47,
@@ -660,7 +847,10 @@
      "juan_from": 88,
      "juan_to": 95
     }
-   ]
+   ],
+   "pages": 163,
+   "cover_page": 1,
+   "backcover_page": 163
   },
   {
    "vol": 48,
@@ -672,7 +862,10 @@
      "juan_from": 96,
      "juan_to": 103
     }
-   ]
+   ],
+   "pages": 174,
+   "cover_page": 1,
+   "backcover_page": 174
   },
   {
    "vol": 49,
@@ -684,7 +877,10 @@
      "juan_from": 104,
      "juan_to": 110
     }
-   ]
+   ],
+   "pages": 158,
+   "cover_page": 1,
+   "backcover_page": 158
   },
   {
    "vol": 50,
@@ -696,7 +892,10 @@
      "juan_from": 111,
      "juan_to": 117
     }
-   ]
+   ],
+   "pages": 164,
+   "cover_page": 1,
+   "backcover_page": 164
   },
   {
    "vol": 51,
@@ -708,7 +907,10 @@
      "juan_from": 118,
      "juan_to": 124
     }
-   ]
+   ],
+   "pages": 157,
+   "cover_page": 1,
+   "backcover_page": 157
   },
   {
    "vol": 52,
@@ -720,7 +922,10 @@
      "juan_from": 125,
      "juan_to": 132
     }
-   ]
+   ],
+   "pages": 182,
+   "cover_page": 1,
+   "backcover_page": 182
   },
   {
    "vol": 53,
@@ -732,7 +937,10 @@
      "juan_from": 133,
      "juan_to": 139
     }
-   ]
+   ],
+   "pages": 165,
+   "cover_page": 1,
+   "backcover_page": 165
   },
   {
    "vol": 54,
@@ -744,7 +952,10 @@
      "juan_from": 140,
      "juan_to": 146
     }
-   ]
+   ],
+   "pages": 161,
+   "cover_page": 1,
+   "backcover_page": 161
   },
   {
    "vol": 55,
@@ -756,7 +967,10 @@
      "juan_from": 147,
      "juan_to": 153
     }
-   ]
+   ],
+   "pages": 162,
+   "cover_page": 1,
+   "backcover_page": 162
   },
   {
    "vol": 56,
@@ -768,7 +982,10 @@
      "juan_from": 154,
      "juan_to": 161
     }
-   ]
+   ],
+   "pages": 184,
+   "cover_page": 1,
+   "backcover_page": 184
   },
   {
    "vol": 57,
@@ -780,7 +997,10 @@
      "juan_from": 162,
      "juan_to": 167
     }
-   ]
+   ],
+   "pages": 173,
+   "cover_page": 1,
+   "backcover_page": 173
   },
   {
    "vol": 58,
@@ -792,7 +1012,10 @@
      "juan_from": 1,
      "juan_to": 8
     }
-   ]
+   ],
+   "pages": 186,
+   "cover_page": 1,
+   "backcover_page": 186
   },
   {
    "vol": 59,
@@ -804,7 +1027,10 @@
      "juan_from": 9,
      "juan_to": 17
     }
-   ]
+   ],
+   "pages": 169,
+   "cover_page": 1,
+   "backcover_page": 169
   },
   {
    "vol": 60,
@@ -816,7 +1042,10 @@
      "juan_from": 18,
      "juan_to": 24
     }
-   ]
+   ],
+   "pages": 161,
+   "cover_page": 1,
+   "backcover_page": 161
   },
   {
    "vol": 61,
@@ -828,7 +1057,10 @@
      "juan_from": 25,
      "juan_to": 32
     }
-   ]
+   ],
+   "pages": 175,
+   "cover_page": 1,
+   "backcover_page": 175
   },
   {
    "vol": 62,
@@ -840,7 +1072,10 @@
      "juan_from": 33,
      "juan_to": 40
     }
-   ]
+   ],
+   "pages": 181,
+   "cover_page": 1,
+   "backcover_page": 181
   },
   {
    "vol": 63,
@@ -852,7 +1087,10 @@
      "juan_from": 41,
      "juan_to": 49
     }
-   ]
+   ],
+   "pages": 168,
+   "cover_page": 1,
+   "backcover_page": 168
   },
   {
    "vol": 64,
@@ -864,7 +1102,10 @@
      "juan_from": 50,
      "juan_to": 57
     }
-   ]
+   ],
+   "pages": 163,
+   "cover_page": 1,
+   "backcover_page": 163
   },
   {
    "vol": 65,
@@ -876,7 +1117,10 @@
      "juan_from": 58,
      "juan_to": 64
     }
-   ]
+   ],
+   "pages": 161,
+   "cover_page": 1,
+   "backcover_page": 161
   },
   {
    "vol": 66,
@@ -888,7 +1132,10 @@
      "juan_from": 1,
      "juan_to": 7
     }
-   ]
+   ],
+   "pages": 148,
+   "cover_page": 1,
+   "backcover_page": 148
   },
   {
    "vol": 67,
@@ -900,7 +1147,10 @@
      "juan_from": 8,
      "juan_to": 13
     }
-   ]
+   ],
+   "pages": 137,
+   "cover_page": 1,
+   "backcover_page": 137
   },
   {
    "vol": 68,
@@ -912,7 +1162,10 @@
      "juan_from": 14,
      "juan_to": 19
     }
-   ]
+   ],
+   "pages": 141,
+   "cover_page": 1,
+   "backcover_page": 141
   },
   {
    "vol": 69,
@@ -924,7 +1177,10 @@
      "juan_from": 20,
      "juan_to": 26
     }
-   ]
+   ],
+   "pages": 159,
+   "cover_page": 1,
+   "backcover_page": 159
   },
   {
    "vol": 70,
@@ -936,7 +1192,10 @@
      "juan_from": 1,
      "juan_to": 6
     }
-   ]
+   ],
+   "pages": 162,
+   "cover_page": 1,
+   "backcover_page": 162
   },
   {
    "vol": 71,
@@ -948,7 +1207,10 @@
      "juan_from": 7,
      "juan_to": 13
     }
-   ]
+   ],
+   "pages": 161,
+   "cover_page": 1,
+   "backcover_page": 161
   },
   {
    "vol": 72,
@@ -960,7 +1222,10 @@
      "juan_from": 14,
      "juan_to": 20
     }
-   ]
+   ],
+   "pages": 162,
+   "cover_page": 1,
+   "backcover_page": 162
   },
   {
    "vol": 73,
@@ -972,7 +1237,10 @@
      "juan_from": 21,
      "juan_to": 27
     }
-   ]
+   ],
+   "pages": 164,
+   "cover_page": 1,
+   "backcover_page": 164
   },
   {
    "vol": 74,
@@ -984,7 +1252,10 @@
      "juan_from": 28,
      "juan_to": 35
     }
-   ]
+   ],
+   "pages": 169,
+   "cover_page": 1,
+   "backcover_page": 169
   },
   {
    "vol": 75,
@@ -996,7 +1267,10 @@
      "juan_from": 36,
      "juan_to": 42
     }
-   ]
+   ],
+   "pages": 152,
+   "cover_page": 1,
+   "backcover_page": 152
   },
   {
    "vol": 76,
@@ -1008,7 +1282,10 @@
      "juan_from": 43,
      "juan_to": 49
     }
-   ]
+   ],
+   "pages": 152,
+   "cover_page": 1,
+   "backcover_page": 152
   },
   {
    "vol": 77,
@@ -1020,7 +1297,10 @@
      "juan_from": 50,
      "juan_to": 55
     }
-   ]
+   ],
+   "pages": 173,
+   "cover_page": 1,
+   "backcover_page": 173
   },
   {
    "vol": 78,
@@ -1032,7 +1312,10 @@
      "juan_from": 56,
      "juan_to": 61
     }
-   ]
+   ],
+   "pages": 155,
+   "cover_page": 1,
+   "backcover_page": 155
   },
   {
    "vol": 79,
@@ -1044,7 +1327,10 @@
      "juan_from": 62,
      "juan_to": 68
     }
-   ]
+   ],
+   "pages": 168,
+   "cover_page": 1,
+   "backcover_page": 168
   },
   {
    "vol": 80,
@@ -1056,7 +1342,10 @@
      "juan_from": 69,
      "juan_to": 74
     }
-   ]
+   ],
+   "pages": 153,
+   "cover_page": 1,
+   "backcover_page": 153
   },
   {
    "vol": 81,
@@ -1068,7 +1357,10 @@
      "juan_from": 1,
      "juan_to": 6
     }
-   ]
+   ],
+   "pages": 135,
+   "cover_page": 1,
+   "backcover_page": 135
   },
   {
    "vol": 82,
@@ -1080,7 +1372,10 @@
      "juan_from": 7,
      "juan_to": 12
     }
-   ]
+   ],
+   "pages": 143,
+   "cover_page": 1,
+   "backcover_page": 143
   },
   {
    "vol": 83,
@@ -1092,7 +1387,10 @@
      "juan_from": 13,
      "juan_to": 18
     }
-   ]
+   ],
+   "pages": 123,
+   "cover_page": 1,
+   "backcover_page": 123
   },
   {
    "vol": 84,
@@ -1104,7 +1402,10 @@
      "juan_from": 1,
      "juan_to": 7
     }
-   ]
+   ],
+   "pages": 181,
+   "cover_page": 1,
+   "backcover_page": 181
   },
   {
    "vol": 85,
@@ -1116,7 +1417,10 @@
      "juan_from": 8,
      "juan_to": 16
     }
-   ]
+   ],
+   "pages": 160,
+   "cover_page": 1,
+   "backcover_page": 160
   },
   {
    "vol": 86,
@@ -1128,7 +1432,10 @@
      "juan_from": 17,
      "juan_to": 26
     }
-   ]
+   ],
+   "pages": 198,
+   "cover_page": 1,
+   "backcover_page": 198
   },
   {
    "vol": 87,
@@ -1140,7 +1447,10 @@
      "juan_from": 27,
      "juan_to": 35
     }
-   ]
+   ],
+   "pages": 177,
+   "cover_page": 1,
+   "backcover_page": 177
   },
   {
    "vol": 88,
@@ -1152,7 +1462,10 @@
      "juan_from": 36,
      "juan_to": 44
     }
-   ]
+   ],
+   "pages": 169,
+   "cover_page": 1,
+   "backcover_page": 169
   },
   {
    "vol": 89,
@@ -1164,7 +1477,10 @@
      "juan_from": 45,
      "juan_to": 53
     }
-   ]
+   ],
+   "pages": 179,
+   "cover_page": 1,
+   "backcover_page": 179
   },
   {
    "vol": 90,
@@ -1176,7 +1492,10 @@
      "juan_from": 54,
      "juan_to": 60
     }
-   ]
+   ],
+   "pages": 164,
+   "cover_page": 1,
+   "backcover_page": 164
   },
   {
    "vol": 91,
@@ -1188,7 +1507,10 @@
      "juan_from": 1,
      "juan_to": 4
     }
-   ]
+   ],
+   "pages": 115,
+   "cover_page": 1,
+   "backcover_page": 115
   },
   {
    "vol": 92,
@@ -1200,7 +1522,10 @@
      "juan_from": 5,
      "juan_to": 10
     }
-   ]
+   ],
+   "pages": 121,
+   "cover_page": 1,
+   "backcover_page": 121
   },
   {
    "vol": 93,
@@ -1212,7 +1537,10 @@
      "juan_from": 1,
      "juan_to": 8
     }
-   ]
+   ],
+   "pages": 159,
+   "cover_page": 1,
+   "backcover_page": 159
   },
   {
    "vol": 94,
@@ -1224,7 +1552,10 @@
      "juan_from": 9,
      "juan_to": 17
     }
-   ]
+   ],
+   "pages": 165,
+   "cover_page": 1,
+   "backcover_page": 165
   },
   {
    "vol": 95,
@@ -1236,7 +1567,10 @@
      "juan_from": 18,
      "juan_to": 24
     }
-   ]
+   ],
+   "pages": 176,
+   "cover_page": 1,
+   "backcover_page": 176
   },
   {
    "vol": 96,
@@ -1248,7 +1582,10 @@
      "juan_from": 1,
      "juan_to": 7
     }
-   ]
+   ],
+   "pages": 176,
+   "cover_page": 1,
+   "backcover_page": 176
   },
   {
    "vol": 97,
@@ -1260,7 +1597,10 @@
      "juan_from": 8,
      "juan_to": 15
     }
-   ]
+   ],
+   "pages": 192,
+   "cover_page": 1,
+   "backcover_page": 192
   },
   {
    "vol": 98,
@@ -1272,7 +1612,10 @@
      "juan_from": 16,
      "juan_to": 22
     }
-   ]
+   ],
+   "pages": 175,
+   "cover_page": 1,
+   "backcover_page": 175
   },
   {
    "vol": 99,
@@ -1284,7 +1627,10 @@
      "juan_from": 23,
      "juan_to": 29
     }
-   ]
+   ],
+   "pages": 175,
+   "cover_page": 1,
+   "backcover_page": 175
   },
   {
    "vol": 100,
@@ -1301,7 +1647,10 @@
      "juan_from": 1,
      "juan_to": 1
     }
-   ]
+   ],
+   "pages": 191,
+   "cover_page": 1,
+   "backcover_page": 191
   }
  ],
  "book_id": "98y4ks162q",

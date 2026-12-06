@@ -1,23 +1,22 @@
 name: commons-fetch
-# 云端会话访问 Commons 会 429，借 GitHub runner 下载 CADAL08 原图 djvu，核 sha1，传成 artifact（保留 1 天）。
-# 一次 8–10 册为宜（每册 20–50 MB，私仓 artifact 配额 500 MB）；取走后删 artifact。
+# 下载 CADAL08 djvu，逐页检查（页数/空白/近重复/尺寸）并只上传小报告，不传 djvu。
 on:
   workflow_dispatch:
     inputs:
       ids:
-        description: "CADAL08 册号后三位，逗号分隔，如 471,472,493（471–570）"
-        default: "471"
+        description: "CADAL08 册号后三位，逗号分隔（473–570）"
+        default: "473"
 jobs:
-  fetch:
+  check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -q && sudo apt-get install -y -q djvulibre-bin
-      - name: download
+      - run: sudo apt-get update -q && sudo apt-get install -y -q djvulibre-bin python3-numpy python3-pil
+      - name: fetch and check
         env:
           IDS: ${{ inputs.ids }}
         run: |
-          mkdir -p out
+          mkdir -p dl rep
           UA="guji-sgw-fetch/1.0 (https://github.com/guji-workspace)"
           for v in $(echo "$IDS" | tr ',' ' '); do
             title=$(python3 -c "import json,sys;print(json.load(open('目录/cadal08-commons-titles.json'))[sys.argv[1]])" "$v")
@@ -27,20 +26,17 @@ jobs:
               sleep $((i*20))
             done
             sha1=$(echo "$api" | python3 -c "import sys,json;d=json.load(sys.stdin);print(list(d['query']['pages'].values())[0]['imageinfo'][0]['sha1'])")
-            f="out/CADAL08000${v}.djvu"
-            for i in 1 2 3 4 5; do
-              curl -sS -L -A "$UA" -o "$f" "$url" && break
-              sleep $((i*20))
-            done
+            f="dl/CADAL08000${v}.djvu"
+            for i in 1 2 3 4 5; do curl -sS -L -A "$UA" -o "$f" "$url" && break; sleep $((i*20)); done
             got=$(sha1sum "$f" | cut -d' ' -f1)
-            echo "$v sha1 want=$sha1 got=$got bytes=$(stat -c %s "$f") pages=$(djvused "$f" -e n)" | tee -a out/report.txt
+            echo "$v sha1 want=$sha1 got=$got" | tee -a rep/sha1.txt
             [ "$got" = "$sha1" ] || { echo "sha1 不一致 $v"; exit 1; }
-            sha256sum "$f" | tee -a out/sha256.txt
+            python3 tools/check_djvu.py "$f" rep | tee -a rep/summary.jsonl
+            rm -f "$f"
             sleep 5
           done
       - uses: actions/upload-artifact@v4
         with:
-          name: cadal08-djvu
-          path: out/
+          name: sgw-check-${{ github.run_id }}
+          path: rep/
           retention-days: 1
-          compression-level: 0
