@@ -2,3 +2,4 @@ id: 98y4ks162q
 title: 全上古三代秦漢三國六朝文
 work_id: d59f2nqql5hc
 edition: 清光緒十三至十九年黃岡王氏廣州刻本
+text_layout: {mode: vol-collection-juan, levels: {vol: 冊, collection: 種, juan: 卷}}   # collections 见 目录/册卷表.json；规格 guji-format spec/07 §3.3a
