@@ -1,0 +1,24 @@
+name: fetch-commons
+on: workflow_dispatch
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: download
+        run: |
+          mkdir -p out && cd out
+          for pair in "CADAL08000471|全上古三代文：卷一至卷五" "CADAL08000472|全上古三代文：卷六至卷十一"; do
+            id=${pair%%|*}; t=${pair#*|}
+            f="${id}_全上古三代秦漢三國六朝文_${t}.djvu"
+            for i in 1 2 3 4 5; do
+              curl -sS -L -A "guji-bot/0.1 (open-guji book digitization)" -o "$id.djvu" -w "$id try $i HTTP %{http_code} %{size_download}\n" "https://commons.wikimedia.org/wiki/Special:FilePath/$f" && head -c 4 "$id.djvu" | grep -q AT\&T && break
+              sleep 60
+            done
+            curl -sS -A "guji-bot/0.1 (open-guji book digitization)" -G "https://commons.wikimedia.org/w/api.php" --data-urlencode action=query --data-urlencode "titles=File:$f" --data-urlencode "prop=imageinfo" --data-urlencode "iiprop=url|size|sha1|timestamp|mime" --data-urlencode format=json -o "$id.commons.json"
+            sleep 20
+          done
+          ls -la
+      - uses: actions/upload-artifact@v4
+        with:
+          name: commons-djvu
+          path: out/
