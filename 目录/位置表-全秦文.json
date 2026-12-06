@@ -1,5 +1,5 @@
 {
- "note": "作品层位置表（小样：全秦文）。位置＝种 Work id＋volume_index（种内卷号）＋order（卷内序），都是 book-index 现有字段，不造新键。single_work_id 是 A11 现建单篇，读时沿 merged_into；不是键。2026-12-06 生成，对 book-index main 实读。",
+ "note": "作品层位置表（小样：全秦文）。位置＝种 Work id＋volume_index（种内卷号）＋order（卷内序），都是 book-index 现有字段，不造新键。single_work_id 是 A11 现建单篇，读时沿 merged_into；不是键。2026-12-06 生成，对 book-index main 实读。 12-06 晚：48、49 已由 A11 补建，全秦文 49/49。status 取值：ok；gap-missing-in-A11（缺）；a11-wrong-person-entry（A11 误把人名建成篇，留账不删不改，见项目 /总目/全上古/疑误建条-留账.md）。",
  "zhong": {
   "work_id": "d59gdzjpxywx",
   "title": "全秦文",
@@ -671,14 +671,14 @@
    "order": 48,
    "title": "留書報始皇",
    "head_author": "僊道/安期先生",
-   "single_work_id": null,
-   "status": "gap-missing-in-A11",
+   "single_work_id": "d59gqdrmpdsr",
+   "status": "ok",
    "ref_source": {
     "name": "維基文庫（参校本，存 R2）",
     "page": "全秦文",
     "anchor": "留書報始皇"
    },
-   "note": "四级标题（作者层下再下一层是人名，篇题在人名之下）；A11 抽取时丢弃"
+   "note": "A11 补建（book-index #3345/#3346）；原缺"
   },
   {
    "work_id": "d59gdzjpxywx",
@@ -686,13 +686,14 @@
    "order": 49,
    "title": "上書請求仙",
    "head_author": "僊道/徐巿",
-   "single_work_id": null,
-   "status": "gap-missing-in-A11",
+   "single_work_id": "d59gqdrmpdss",
+   "status": "ok",
    "ref_source": {
     "name": "維基文庫（参校本，存 R2）",
     "page": "全秦文",
     "anchor": "上書請求仙"
-   }
+   },
+   "note": "A11 补建（book-index #3345/#3346）；原缺"
   }
  ]
 }
