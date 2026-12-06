@@ -1,0 +1,1298 @@
+{
+ "note": "版本层册卷表：Book 98y4ks162q（黃岡王氏廣州刻本）的影像套 CADAL-08，100 册（vol）对应种 Work 与种内卷号。由 CADAL08册卷对照.md 机器生成，已校验：14 种 740 卷每卷恰落在 1 册；册序 vol=1..100 即 CADAL08000470+ce；页码范围待填",
+ "zhong": [
+  {
+   "code": "shang",
+   "title": "全上古三代文",
+   "work_id": "d59gdzjpxyww",
+   "juan": 16
+  },
+  {
+   "code": "qin",
+   "title": "全秦文",
+   "work_id": "d59gdzjpxywx",
+   "juan": 1
+  },
+  {
+   "code": "han",
+   "title": "全漢文",
+   "work_id": "d59gdzjpxywy",
+   "juan": 63
+  },
+  {
+   "code": "hhan",
+   "title": "全後漢文",
+   "work_id": "d59gdzjpxywz",
+   "juan": 106
+  },
+  {
+   "code": "sanguo",
+   "title": "全三國文",
+   "work_id": "d59gdzjpxyx0",
+   "juan": 75
+  },
+  {
+   "code": "jin",
+   "title": "全晉文",
+   "work_id": "d59gdzjpxyx1",
+   "juan": 167
+  },
+  {
+   "code": "song",
+   "title": "全宋文",
+   "work_id": "d59gdzjpxyx2",
+   "juan": 64
+  },
+  {
+   "code": "qi",
+   "title": "全齊文",
+   "work_id": "d59gdzjpxyx3",
+   "juan": 26
+  },
+  {
+   "code": "liang",
+   "title": "全梁文",
+   "work_id": "d59gdzjpxyx4",
+   "juan": 74
+  },
+  {
+   "code": "chen",
+   "title": "全陳文",
+   "work_id": "d59gdzjpxyx5",
+   "juan": 18
+  },
+  {
+   "code": "hwei",
+   "title": "全後魏文",
+   "work_id": "d59gdzjpxyx6",
+   "juan": 60
+  },
+  {
+   "code": "bqi",
+   "title": "全北齊文",
+   "work_id": "d59gdzjpxyx7",
+   "juan": 10
+  },
+  {
+   "code": "hzhou",
+   "title": "全後周文",
+   "work_id": "d59gdzjpxyx8",
+   "juan": 24
+  },
+  {
+   "code": "sui",
+   "title": "全隋文",
+   "work_id": "d59gdzjpxyx9",
+   "juan": 36
+  }
+ ],
+ "vol": [
+  {
+   "vol": 1,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000471",
+   "segments": [
+    {
+     "zhong": "shang",
+     "juan_from": 1,
+     "juan_to": 5
+    }
+   ]
+  },
+  {
+   "vol": 2,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000472",
+   "segments": [
+    {
+     "zhong": "shang",
+     "juan_from": 6,
+     "juan_to": 11
+    }
+   ]
+  },
+  {
+   "vol": 3,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000473",
+   "segments": [
+    {
+     "zhong": "shang",
+     "juan_from": 12,
+     "juan_to": 16
+    },
+    {
+     "zhong": "qin",
+     "juan_from": 1,
+     "juan_to": 1
+    }
+   ]
+  },
+  {
+   "vol": 4,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000474",
+   "segments": [
+    {
+     "zhong": "han",
+     "juan_from": 1,
+     "juan_to": 7
+    }
+   ]
+  },
+  {
+   "vol": 5,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000475",
+   "segments": [
+    {
+     "zhong": "han",
+     "juan_from": 8,
+     "juan_to": 14
+    }
+   ]
+  },
+  {
+   "vol": 6,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000476",
+   "segments": [
+    {
+     "zhong": "han",
+     "juan_from": 15,
+     "juan_to": 22
+    }
+   ]
+  },
+  {
+   "vol": 7,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000477",
+   "segments": [
+    {
+     "zhong": "han",
+     "juan_from": 23,
+     "juan_to": 30
+    }
+   ]
+  },
+  {
+   "vol": 8,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000478",
+   "segments": [
+    {
+     "zhong": "han",
+     "juan_from": 31,
+     "juan_to": 38
+    }
+   ]
+  },
+  {
+   "vol": 9,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000479",
+   "segments": [
+    {
+     "zhong": "han",
+     "juan_from": 39,
+     "juan_to": 46
+    }
+   ]
+  },
+  {
+   "vol": 10,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000480",
+   "segments": [
+    {
+     "zhong": "han",
+     "juan_from": 47,
+     "juan_to": 55
+    }
+   ]
+  },
+  {
+   "vol": 11,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000481",
+   "segments": [
+    {
+     "zhong": "han",
+     "juan_from": 56,
+     "juan_to": 63
+    }
+   ]
+  },
+  {
+   "vol": 12,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000482",
+   "segments": [
+    {
+     "zhong": "hhan",
+     "juan_from": 1,
+     "juan_to": 8
+    }
+   ]
+  },
+  {
+   "vol": 13,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000483",
+   "segments": [
+    {
+     "zhong": "hhan",
+     "juan_from": 9,
+     "juan_to": 16
+    }
+   ]
+  },
+  {
+   "vol": 14,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000484",
+   "segments": [
+    {
+     "zhong": "hhan",
+     "juan_from": 17,
+     "juan_to": 23
+    }
+   ]
+  },
+  {
+   "vol": 15,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000485",
+   "segments": [
+    {
+     "zhong": "hhan",
+     "juan_from": 24,
+     "juan_to": 31
+    }
+   ]
+  },
+  {
+   "vol": 16,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000486",
+   "segments": [
+    {
+     "zhong": "hhan",
+     "juan_from": 32,
+     "juan_to": 39
+    }
+   ]
+  },
+  {
+   "vol": 17,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000487",
+   "segments": [
+    {
+     "zhong": "hhan",
+     "juan_from": 40,
+     "juan_to": 47
+    }
+   ]
+  },
+  {
+   "vol": 18,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000488",
+   "segments": [
+    {
+     "zhong": "hhan",
+     "juan_from": 48,
+     "juan_to": 54
+    }
+   ]
+  },
+  {
+   "vol": 19,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000489",
+   "segments": [
+    {
+     "zhong": "hhan",
+     "juan_from": 55,
+     "juan_to": 62
+    }
+   ]
+  },
+  {
+   "vol": 20,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000490",
+   "segments": [
+    {
+     "zhong": "hhan",
+     "juan_from": 63,
+     "juan_to": 70
+    }
+   ]
+  },
+  {
+   "vol": 21,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000491",
+   "segments": [
+    {
+     "zhong": "hhan",
+     "juan_from": 71,
+     "juan_to": 80
+    }
+   ]
+  },
+  {
+   "vol": 22,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000492",
+   "segments": [
+    {
+     "zhong": "hhan",
+     "juan_from": 81,
+     "juan_to": 89
+    }
+   ]
+  },
+  {
+   "vol": 23,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000493",
+   "segments": [
+    {
+     "zhong": "hhan",
+     "juan_from": 90,
+     "juan_to": 98
+    }
+   ]
+  },
+  {
+   "vol": 24,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000494",
+   "segments": [
+    {
+     "zhong": "hhan",
+     "juan_from": 99,
+     "juan_to": 106
+    }
+   ]
+  },
+  {
+   "vol": 25,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000495",
+   "segments": [
+    {
+     "zhong": "sanguo",
+     "juan_from": 1,
+     "juan_to": 7
+    }
+   ]
+  },
+  {
+   "vol": 26,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000496",
+   "segments": [
+    {
+     "zhong": "sanguo",
+     "juan_from": 8,
+     "juan_to": 14
+    }
+   ]
+  },
+  {
+   "vol": 27,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000497",
+   "segments": [
+    {
+     "zhong": "sanguo",
+     "juan_from": 15,
+     "juan_to": 22
+    }
+   ]
+  },
+  {
+   "vol": 28,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000498",
+   "segments": [
+    {
+     "zhong": "sanguo",
+     "juan_from": 23,
+     "juan_to": 29
+    }
+   ]
+  },
+  {
+   "vol": 29,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000499",
+   "segments": [
+    {
+     "zhong": "sanguo",
+     "juan_from": 30,
+     "juan_to": 36
+    }
+   ]
+  },
+  {
+   "vol": 30,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000500",
+   "segments": [
+    {
+     "zhong": "sanguo",
+     "juan_from": 37,
+     "juan_to": 43
+    }
+   ]
+  },
+  {
+   "vol": 31,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000501",
+   "segments": [
+    {
+     "zhong": "sanguo",
+     "juan_from": 44,
+     "juan_to": 51
+    }
+   ]
+  },
+  {
+   "vol": 32,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000502",
+   "segments": [
+    {
+     "zhong": "sanguo",
+     "juan_from": 52,
+     "juan_to": 60
+    }
+   ]
+  },
+  {
+   "vol": 33,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000503",
+   "segments": [
+    {
+     "zhong": "sanguo",
+     "juan_from": 61,
+     "juan_to": 67
+    }
+   ]
+  },
+  {
+   "vol": 34,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000504",
+   "segments": [
+    {
+     "zhong": "sanguo",
+     "juan_from": 68,
+     "juan_to": 75
+    }
+   ]
+  },
+  {
+   "vol": 35,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000505",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 1,
+     "juan_to": 7
+    }
+   ]
+  },
+  {
+   "vol": 36,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000506",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 8,
+     "juan_to": 15
+    }
+   ]
+  },
+  {
+   "vol": 37,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000507",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 16,
+     "juan_to": 22
+    }
+   ]
+  },
+  {
+   "vol": 38,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000508",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 23,
+     "juan_to": 29
+    }
+   ]
+  },
+  {
+   "vol": 39,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000509",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 30,
+     "juan_to": 36
+    }
+   ]
+  },
+  {
+   "vol": 40,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000510",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 37,
+     "juan_to": 44
+    }
+   ]
+  },
+  {
+   "vol": 41,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000511",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 45,
+     "juan_to": 51
+    }
+   ]
+  },
+  {
+   "vol": 42,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000512",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 52,
+     "juan_to": 59
+    }
+   ]
+  },
+  {
+   "vol": 43,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000513",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 60,
+     "juan_to": 66
+    }
+   ]
+  },
+  {
+   "vol": 44,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000514",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 67,
+     "juan_to": 73
+    }
+   ]
+  },
+  {
+   "vol": 45,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000515",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 74,
+     "juan_to": 80
+    }
+   ]
+  },
+  {
+   "vol": 46,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000516",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 81,
+     "juan_to": 87
+    }
+   ]
+  },
+  {
+   "vol": 47,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000517",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 88,
+     "juan_to": 95
+    }
+   ]
+  },
+  {
+   "vol": 48,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000518",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 96,
+     "juan_to": 103
+    }
+   ]
+  },
+  {
+   "vol": 49,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000519",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 104,
+     "juan_to": 110
+    }
+   ]
+  },
+  {
+   "vol": 50,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000520",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 111,
+     "juan_to": 117
+    }
+   ]
+  },
+  {
+   "vol": 51,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000521",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 118,
+     "juan_to": 124
+    }
+   ]
+  },
+  {
+   "vol": 52,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000522",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 125,
+     "juan_to": 132
+    }
+   ]
+  },
+  {
+   "vol": 53,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000523",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 133,
+     "juan_to": 139
+    }
+   ]
+  },
+  {
+   "vol": 54,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000524",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 140,
+     "juan_to": 146
+    }
+   ]
+  },
+  {
+   "vol": 55,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000525",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 147,
+     "juan_to": 153
+    }
+   ]
+  },
+  {
+   "vol": 56,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000526",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 154,
+     "juan_to": 161
+    }
+   ]
+  },
+  {
+   "vol": 57,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000527",
+   "segments": [
+    {
+     "zhong": "jin",
+     "juan_from": 162,
+     "juan_to": 167
+    }
+   ]
+  },
+  {
+   "vol": 58,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000528",
+   "segments": [
+    {
+     "zhong": "song",
+     "juan_from": 1,
+     "juan_to": 8
+    }
+   ]
+  },
+  {
+   "vol": 59,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000529",
+   "segments": [
+    {
+     "zhong": "song",
+     "juan_from": 9,
+     "juan_to": 17
+    }
+   ]
+  },
+  {
+   "vol": 60,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000530",
+   "segments": [
+    {
+     "zhong": "song",
+     "juan_from": 18,
+     "juan_to": 24
+    }
+   ]
+  },
+  {
+   "vol": 61,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000531",
+   "segments": [
+    {
+     "zhong": "song",
+     "juan_from": 25,
+     "juan_to": 32
+    }
+   ]
+  },
+  {
+   "vol": 62,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000532",
+   "segments": [
+    {
+     "zhong": "song",
+     "juan_from": 33,
+     "juan_to": 40
+    }
+   ]
+  },
+  {
+   "vol": 63,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000533",
+   "segments": [
+    {
+     "zhong": "song",
+     "juan_from": 41,
+     "juan_to": 49
+    }
+   ]
+  },
+  {
+   "vol": 64,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000534",
+   "segments": [
+    {
+     "zhong": "song",
+     "juan_from": 50,
+     "juan_to": 57
+    }
+   ]
+  },
+  {
+   "vol": 65,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000535",
+   "segments": [
+    {
+     "zhong": "song",
+     "juan_from": 58,
+     "juan_to": 64
+    }
+   ]
+  },
+  {
+   "vol": 66,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000536",
+   "segments": [
+    {
+     "zhong": "qi",
+     "juan_from": 1,
+     "juan_to": 7
+    }
+   ]
+  },
+  {
+   "vol": 67,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000537",
+   "segments": [
+    {
+     "zhong": "qi",
+     "juan_from": 8,
+     "juan_to": 13
+    }
+   ]
+  },
+  {
+   "vol": 68,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000538",
+   "segments": [
+    {
+     "zhong": "qi",
+     "juan_from": 14,
+     "juan_to": 19
+    }
+   ]
+  },
+  {
+   "vol": 69,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000539",
+   "segments": [
+    {
+     "zhong": "qi",
+     "juan_from": 20,
+     "juan_to": 26
+    }
+   ]
+  },
+  {
+   "vol": 70,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000540",
+   "segments": [
+    {
+     "zhong": "liang",
+     "juan_from": 1,
+     "juan_to": 6
+    }
+   ]
+  },
+  {
+   "vol": 71,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000541",
+   "segments": [
+    {
+     "zhong": "liang",
+     "juan_from": 7,
+     "juan_to": 13
+    }
+   ]
+  },
+  {
+   "vol": 72,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000542",
+   "segments": [
+    {
+     "zhong": "liang",
+     "juan_from": 14,
+     "juan_to": 20
+    }
+   ]
+  },
+  {
+   "vol": 73,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000543",
+   "segments": [
+    {
+     "zhong": "liang",
+     "juan_from": 21,
+     "juan_to": 27
+    }
+   ]
+  },
+  {
+   "vol": 74,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000544",
+   "segments": [
+    {
+     "zhong": "liang",
+     "juan_from": 28,
+     "juan_to": 35
+    }
+   ]
+  },
+  {
+   "vol": 75,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000545",
+   "segments": [
+    {
+     "zhong": "liang",
+     "juan_from": 36,
+     "juan_to": 42
+    }
+   ]
+  },
+  {
+   "vol": 76,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000546",
+   "segments": [
+    {
+     "zhong": "liang",
+     "juan_from": 43,
+     "juan_to": 49
+    }
+   ]
+  },
+  {
+   "vol": 77,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000547",
+   "segments": [
+    {
+     "zhong": "liang",
+     "juan_from": 50,
+     "juan_to": 55
+    }
+   ]
+  },
+  {
+   "vol": 78,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000548",
+   "segments": [
+    {
+     "zhong": "liang",
+     "juan_from": 56,
+     "juan_to": 61
+    }
+   ]
+  },
+  {
+   "vol": 79,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000549",
+   "segments": [
+    {
+     "zhong": "liang",
+     "juan_from": 62,
+     "juan_to": 68
+    }
+   ]
+  },
+  {
+   "vol": 80,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000550",
+   "segments": [
+    {
+     "zhong": "liang",
+     "juan_from": 69,
+     "juan_to": 74
+    }
+   ]
+  },
+  {
+   "vol": 81,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000551",
+   "segments": [
+    {
+     "zhong": "chen",
+     "juan_from": 1,
+     "juan_to": 6
+    }
+   ]
+  },
+  {
+   "vol": 82,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000552",
+   "segments": [
+    {
+     "zhong": "chen",
+     "juan_from": 7,
+     "juan_to": 12
+    }
+   ]
+  },
+  {
+   "vol": 83,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000553",
+   "segments": [
+    {
+     "zhong": "chen",
+     "juan_from": 13,
+     "juan_to": 18
+    }
+   ]
+  },
+  {
+   "vol": 84,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000554",
+   "segments": [
+    {
+     "zhong": "hwei",
+     "juan_from": 1,
+     "juan_to": 7
+    }
+   ]
+  },
+  {
+   "vol": 85,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000555",
+   "segments": [
+    {
+     "zhong": "hwei",
+     "juan_from": 8,
+     "juan_to": 16
+    }
+   ]
+  },
+  {
+   "vol": 86,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000556",
+   "segments": [
+    {
+     "zhong": "hwei",
+     "juan_from": 17,
+     "juan_to": 26
+    }
+   ]
+  },
+  {
+   "vol": 87,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000557",
+   "segments": [
+    {
+     "zhong": "hwei",
+     "juan_from": 27,
+     "juan_to": 35
+    }
+   ]
+  },
+  {
+   "vol": 88,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000558",
+   "segments": [
+    {
+     "zhong": "hwei",
+     "juan_from": 36,
+     "juan_to": 44
+    }
+   ]
+  },
+  {
+   "vol": 89,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000559",
+   "segments": [
+    {
+     "zhong": "hwei",
+     "juan_from": 45,
+     "juan_to": 53
+    }
+   ]
+  },
+  {
+   "vol": 90,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000560",
+   "segments": [
+    {
+     "zhong": "hwei",
+     "juan_from": 54,
+     "juan_to": 60
+    }
+   ]
+  },
+  {
+   "vol": 91,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000561",
+   "segments": [
+    {
+     "zhong": "bqi",
+     "juan_from": 1,
+     "juan_to": 4
+    }
+   ]
+  },
+  {
+   "vol": 92,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000562",
+   "segments": [
+    {
+     "zhong": "bqi",
+     "juan_from": 5,
+     "juan_to": 10
+    }
+   ]
+  },
+  {
+   "vol": 93,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000563",
+   "segments": [
+    {
+     "zhong": "hzhou",
+     "juan_from": 1,
+     "juan_to": 8
+    }
+   ]
+  },
+  {
+   "vol": 94,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000564",
+   "segments": [
+    {
+     "zhong": "hzhou",
+     "juan_from": 9,
+     "juan_to": 17
+    }
+   ]
+  },
+  {
+   "vol": 95,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000565",
+   "segments": [
+    {
+     "zhong": "hzhou",
+     "juan_from": 18,
+     "juan_to": 24
+    }
+   ]
+  },
+  {
+   "vol": 96,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000566",
+   "segments": [
+    {
+     "zhong": "sui",
+     "juan_from": 1,
+     "juan_to": 7
+    }
+   ]
+  },
+  {
+   "vol": 97,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000567",
+   "segments": [
+    {
+     "zhong": "sui",
+     "juan_from": 8,
+     "juan_to": 15
+    }
+   ]
+  },
+  {
+   "vol": 98,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000568",
+   "segments": [
+    {
+     "zhong": "sui",
+     "juan_from": 16,
+     "juan_to": 22
+    }
+   ]
+  },
+  {
+   "vol": 99,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000569",
+   "segments": [
+    {
+     "zhong": "sui",
+     "juan_from": 23,
+     "juan_to": 29
+    }
+   ]
+  },
+  {
+   "vol": 100,
+   "set": "CADAL-08",
+   "cadal": "CADAL08000570",
+   "segments": [
+    {
+     "zhong": "sui",
+     "juan_from": 30,
+     "juan_to": 36
+    }
+   ]
+  }
+ ],
+ "book_id": "98y4ks162q",
+ "work_id": "d59f2nqql5hc"
+}

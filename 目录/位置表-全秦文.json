@@ -1,0 +1,698 @@
+{
+ "note": "作品层位置表（小样：全秦文）。位置＝种 Work id＋volume_index（种内卷号）＋order（卷内序），都是 book-index 现有字段，不造新键。single_work_id 是 A11 现建单篇，读时沿 merged_into；不是键。2026-12-06 生成，对 book-index main 实读。",
+ "zhong": {
+  "work_id": "d59gdzjpxywx",
+  "title": "全秦文",
+  "part_of": "d59f2nqql5hc",
+  "juan": 1
+ },
+ "pieces": [
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 1,
+   "title": "除諡法制",
+   "head_author": "始皇帝",
+   "single_work_id": "d59gdzjv905h",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "除諡法制"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 2,
+   "title": "詔丞相隗狀王綰",
+   "head_author": "始皇帝",
+   "single_work_id": "d59gdzjv905i",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "詔丞相隗狀王綰"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 3,
+   "title": "令斷諫太后事",
+   "head_author": "始皇帝",
+   "single_work_id": "d59gdzjv905j",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "令斷諫太后事"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 4,
+   "title": "令丞相御史議帝號",
+   "head_author": "始皇帝",
+   "single_work_id": "d59gdzjv905k",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "令丞相御史議帝號"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 5,
+   "title": "報王綰等議帝號",
+   "head_author": "始皇帝",
+   "single_work_id": "d59gdzjv905l",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "報王綰等議帝號"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 6,
+   "title": "報李斯議廢封建",
+   "head_author": "始皇帝",
+   "single_work_id": "d59gdzjv905m",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "報李斯議廢封建"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 7,
+   "title": "報李斯治驪山陵",
+   "head_author": "始皇帝",
+   "single_work_id": "d59gdzjv905n",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "報李斯治驪山陵"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 8,
+   "title": "賜文信矦書",
+   "head_author": "始皇帝",
+   "single_work_id": "d59gdzjv905o",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "賜文信矦書"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 9,
+   "title": "璽書賜公子扶蘇",
+   "head_author": "始皇帝",
+   "single_work_id": "d59gdzjv905p",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "璽書賜公子扶蘇"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 10,
+   "title": "詔李斯馮去疾",
+   "head_author": "二世皇帝",
+   "single_work_id": "d59gdzjv905q",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "詔李斯馮去疾"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 11,
+   "title": "令蒙毅",
+   "head_author": "二世皇帝",
+   "single_work_id": "d59gdzjv905r",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "令蒙毅"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 12,
+   "title": "令蒙恬",
+   "head_author": "二世皇帝",
+   "single_work_id": "d59gdzjv905s",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "令蒙恬"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 13,
+   "title": "上書請從死",
+   "head_author": "公子高",
+   "single_work_id": "d59gdzjv905t",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "上書請從死"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 14,
+   "title": "議帝號",
+   "head_author": "王綰",
+   "single_work_id": "d59gdzjv905u",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "議帝號"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 15,
+   "title": "議封建",
+   "head_author": "王綰",
+   "single_work_id": "d59gdzjv905v",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "議封建"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 16,
+   "title": "上書諫逐客",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv905w",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "上書諫逐客"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 17,
+   "title": "上書韓王",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv905x",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "上書韓王"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 18,
+   "title": "上書言治驪山陵",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv905y",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "上書言治驪山陵"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 19,
+   "title": "上書對二世",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv905z",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "上書對二世"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 20,
+   "title": "上書言趙高",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv9060",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "上書言趙高"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 21,
+   "title": "獄中上書",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv9061",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "獄中上書"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 22,
+   "title": "議存韓",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv9062",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "議存韓"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 23,
+   "title": "議廢封建",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv9063",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "議廢封建"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 24,
+   "title": "議刻金石",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv9064",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "議刻金石"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 25,
+   "title": "議燒詩書百家語",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv9065",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "議燒詩書百家語"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 26,
+   "title": "金狄銘",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv9066",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "金狄銘"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 27,
+   "title": "玉璽文",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv9067",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "玉璽文"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 28,
+   "title": "繹山刻石",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv9068",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "繹山刻石"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 29,
+   "title": "泰山刻石",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv9069",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "泰山刻石"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 30,
+   "title": "琅邪臺刻石",
+   "head_author": "李斯",
+   "single_work_id": "d59fypxep7gi",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "琅邪臺刻石"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 31,
+   "title": "之罘刻石",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv906b",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "之罘刻石"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 32,
+   "title": "之罘東觀刻石",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv906c",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "之罘東觀刻石"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 33,
+   "title": "碣石門刻石",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv906d",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "碣石門刻石"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 34,
+   "title": "會稽刻石",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv906e",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "會稽刻石"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 35,
+   "title": "句曲山白璧刻文",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv906f",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "句曲山白璧刻文"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 36,
+   "title": "秦權文",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv906g",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "秦權文"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 37,
+   "title": "刻始皇所立刻石",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv906h",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "刻始皇所立刻石"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 38,
+   "title": "用筆法",
+   "head_author": "李斯",
+   "single_work_id": "d59gdzjv906i",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "用筆法"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 39,
+   "title": "進頌",
+   "head_author": "周青臣",
+   "single_work_id": "d59gdzjv906j",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "進頌"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 40,
+   "title": "議封建",
+   "head_author": "湻于越",
+   "single_work_id": "d59gdzjv906k",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "議封建"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 41,
+   "title": "上始皇帝書",
+   "head_author": "零陵令信",
+   "single_work_id": "d59gdzjv906l",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "上始皇帝書"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 42,
+   "title": "諸儒生議封禪",
+   "head_author": "闕名",
+   "single_work_id": "d59gdzjv906m",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "諸儒生議封禪"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 43,
+   "title": "羣臣議始皇廟",
+   "head_author": "闕名",
+   "single_work_id": "d59gdzjv906n",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "羣臣議始皇廟"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 44,
+   "title": "秦將詐稱二世使人與李良書",
+   "head_author": "闕名",
+   "single_work_id": "d59gdzjv906o",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "秦將詐稱二世使人與李良書"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 45,
+   "title": "辨士隱姓名遺秦將章邯書",
+   "head_author": "闕名",
+   "single_work_id": "d59gdzjv906p",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "辨士隱姓名遺秦將章邯書"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 46,
+   "title": "東郡隕石刻文",
+   "head_author": "闕名",
+   "single_work_id": "d59gdzjv906q",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "東郡隕石刻文"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 47,
+   "title": "詐爲始皇書賜公子扶蘇",
+   "head_author": "趙高",
+   "single_work_id": "d59gdzjv906r",
+   "status": "ok",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "詐爲始皇書賜公子扶蘇"
+   }
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 48,
+   "title": "留書報始皇",
+   "head_author": "僊道/安期先生",
+   "single_work_id": null,
+   "status": "gap-missing-in-A11",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "留書報始皇"
+   },
+   "note": "四级标题（作者层下再下一层是人名，篇题在人名之下）；A11 抽取时丢弃"
+  },
+  {
+   "work_id": "d59gdzjpxywx",
+   "volume_index": 1,
+   "order": 49,
+   "title": "上書請求仙",
+   "head_author": "僊道/徐巿",
+   "single_work_id": null,
+   "status": "gap-missing-in-A11",
+   "ref_source": {
+    "name": "維基文庫（参校本，存 R2）",
+    "page": "全秦文",
+    "anchor": "上書請求仙"
+   }
+  }
+ ]
+}
