@@ -1,5 +1,7 @@
 name: fetch-commons
-on: workflow_dispatch
+on:
+  push:
+    branches: [fetch-commons]
 jobs:
   fetch:
     runs-on: ubuntu-latest
