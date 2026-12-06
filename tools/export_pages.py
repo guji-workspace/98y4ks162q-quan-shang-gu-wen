@@ -3,7 +3,7 @@
 import subprocess, sys, os, io
 from PIL import Image
 src, outdir, spec = sys.argv[1:4]
-vid = os.path.basename(src)[11:14]
+vid = os.path.basename(src)[10:13]
 os.makedirs(outdir, exist_ok=True)
 pages = []
 for part in spec.split(';'):
