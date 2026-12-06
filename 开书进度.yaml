@@ -1,0 +1,17 @@
+book_id: 98y4ks162q
+work_id: d59f2nqql5hc
+updated: 2026-12-06
+approvals:   # 用户 2026-12-06 授权，范围只限本书
+  - 建工作区仓
+  - guji db push（进中心库）
+  - book-text 提交与推送
+  - 产物包上传
+steps:
+  1a: {status: done, note: "Work/Book 已在 book-index；CADAL08 挂 Book 98y4ks162q（#3344）"}
+  1b: {status: in_progress, note: "书仓已建；workspace.yaml 手建，待 guji db init"}
+  1c: {status: in_progress, note: "100 册页数已取；493 册页数异常待复核（Commons 429）；缺页重页未查"}
+  1d: {status: todo, note: "维基文库 740 卷已拉，作参校本存 R2"}
+  1e: {status: todo}
+  1f: {status: todo}
+waiting_on_user:
+  - 493 册复核出口（用户电脑下载或慢速重试）
