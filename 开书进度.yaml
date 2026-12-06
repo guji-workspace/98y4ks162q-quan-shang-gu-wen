@@ -8,9 +8,9 @@ approvals:   # 用户 2026-12-06 授权，范围只限本书
   - 产物包上传
 steps:
   1a: {status: done, note: "Work/Book 已在 book-index；CADAL08 挂 Book 98y4ks162q（#3344）"}
-  1b: {status: in_progress, note: "书仓已建；workspace.yaml 手建，待 guji db init"}
+  1b: {status: done, note: "2026-12-06 db init＋push：100 册配置（books/001–100，册号 3 位）与 config/book_defaults.yaml 进中心库，db status behind 0／unpushed 空；任务库不必手登记（job submit 按书仓 origin 自动补 ws_repo，书仓名 98y4ks162q-quan-shang-gu-wen）；cv 0.10.35＋manager 0.7.38（模型资源未取，开 1e 前再 guji model fetch）"}
   1c: {status: in_progress, note: "100 册页数已取；493 册页数异常待复核（Commons 429）；缺页重页未查"}
-  1d: {status: todo, note: "维基文库 740 卷已拉，作参校本存 R2"}
+  1d: {status: in_progress, note: "维基文库原始 wikitext（741 文件＝14 种 740 卷＋先唐文 1 卷，另 121 篇嵌入单篇）已进中心库 corpus/wikisource/（863 个 corpus_files，R2）；未清洗、非逐列、未钉页位；后续：清洗成逐列语料、页钉位"}
   1e: {status: todo}
   1f: {status: todo}
 waiting_on_user:
