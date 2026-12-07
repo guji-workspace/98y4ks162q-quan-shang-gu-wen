@@ -1,0 +1,48 @@
+name: commons-info
+# 取 CADAL08 各册 Commons 元数据（url/sha1/size/timestamp/pagecount），只传小 json，不下 djvu。
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "CADAL08 册号后三位，逗号分隔（473–570）"
+        default: "473"
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: query
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          mkdir -p rep
+          python3 - <<'PY'
+          import json, os, time, urllib.parse, urllib.request
+          UA = "guji-sgw-fetch/1.0 (https://github.com/guji-workspace)"
+          titles = json.load(open("目录/cadal08-commons-titles.json"))
+          out = {}
+          for v in os.environ["IDS"].split(","):
+              v = v.strip()
+              t = "File:" + titles[v]
+              q = urllib.parse.urlencode({"action": "query", "format": "json", "formatversion": 2, "titles": t,
+                                          "prop": "imageinfo", "iiprop": "url|sha1|size|timestamp"})
+              for i in range(6):
+                  try:
+                      req = urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + q, headers={"User-Agent": UA})
+                      page = json.load(urllib.request.urlopen(req, timeout=60))["query"]["pages"][0]
+                      ii = page["imageinfo"][0]
+                      out[v] = {"title": page["title"], "url": ii["url"].split("?", 1)[0], "sha1": ii["sha1"],
+                                "size": ii["size"], "timestamp": ii["timestamp"], "pagecount": ii.get("pagecount")}
+                      break
+                  except Exception as e:
+                      print(v, "retry", i, e)
+                      time.sleep(15 * (i + 1))
+              time.sleep(2)
+          json.dump(out, open("rep/info.json", "w"), ensure_ascii=False, indent=1)
+          print(json.dumps(out, ensure_ascii=False, indent=1))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: commons-info-${{ github.run_id }}
+          path: rep/
+          retention-days: 1
