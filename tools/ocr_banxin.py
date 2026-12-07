@@ -20,11 +20,12 @@ for p in range(1, n + 1):
     x0, x1, y0, y1 = cols[0], cols[-1], rows[0], rows[-1]
     cx = (x0 + x1) // 2; bw = x1 - x0
     # 版心：中缝，宽约内容框 12%；取上 45% 高
-    crop = im.crop((cx - int(bw * 0.07), y0, cx + int(bw * 0.07), y0 + int((y1 - y0) * 0.5)))
+    crop = im.crop((x0 + int(bw * 0.01), y0, x0 + int(bw * 0.15), y0 + int((y1 - y0) * 0.38)))
     crop = crop.resize((crop.width * 2, crop.height * 2))
+    crop = Image.fromarray(np.pad(np.asarray(crop), 30, constant_values=255))
     crop.save('/tmp/_c.png')
     if p in (3, 80, 140): crop.save(os.path.dirname(out) + f'/crop_{vid}_{p}.png'); im.resize((350, 700)).save(os.path.dirname(out) + f'/full_{vid}_{p}.png')
-    t = subprocess.run(['tesseract', '/tmp/_c.png', '-', '-l', 'chi_tra', '--psm', '5'], capture_output=True).stdout.decode(errors='replace').replace('\n', '').replace(' ', '')
+    t = subprocess.run(['tesseract', '/tmp/_c.png', '-', '-l', 'chi_tra_vert', '--psm', '5'], capture_output=True).stdout.decode(errors='replace').replace('\n', '').replace(' ', '')
     lower = a[y0 + int((y1 - y0) * 0.55): y1, x0:x1].mean()
     full = a[y0:y1, x0:x1].mean()
     f.write(json.dumps({'v': vid, 'p': p, 'ocr': t, 'lower': round(float(lower), 4), 'ink': round(float(full), 4), 'box': [int(x0), int(x1), int(y0), int(y1)]}, ensure_ascii=False) + '\n')

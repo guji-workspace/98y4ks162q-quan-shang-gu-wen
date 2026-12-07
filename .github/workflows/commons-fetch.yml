@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -q && sudo apt-get install -y -q djvulibre-bin python3-numpy python3-pil tesseract-ocr tesseract-ocr-chi-tra
+      - run: sudo apt-get update -q && sudo apt-get install -y -q djvulibre-bin python3-numpy python3-pil tesseract-ocr tesseract-ocr-chi-tra tesseract-ocr-chi-tra-vert
       - name: fetch and check
         env:
           IDS: ${{ inputs.ids }}
