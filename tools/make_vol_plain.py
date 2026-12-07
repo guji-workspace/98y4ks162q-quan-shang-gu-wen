@@ -9,6 +9,7 @@ for v in (sys.argv[2:] or [f.stem for f in d.glob("[0-9][0-9][0-9].txt")]):
     t = (d / f"{int(v):03d}.txt").read_text(encoding="utf-8")
     t = re.sub(r"^#(卷|作者|篇) ", "", t, flags=re.M)
     t = re.sub(r"〔注：(.*?)〕", r"\1", t, flags=re.S)
+    t = re.sub(r"【(.)】", r"\1", t)        # 转繁草稿的存疑字标记，纯文本参校不要括号
     t = "\n".join(l.strip() for l in t.splitlines() if l.strip())
     (d / f"{int(v):03d}.plain.txt").write_text(t + "\n", encoding="utf-8")
     print(v, len(t))

@@ -24,6 +24,9 @@ def cn(n):
     if r < 10: return s + CN[r]      # 维基文库文件名：卷一百一（不带零）
     return s + cn(r) if r >= 20 else s + "十" + (CN[r % 10] if r % 10 else "")
 
+import os
+TRAD_DIR = Path(os.environ.get("TRAD_DIR", "/mnt/project-files/sgw/draft_trad"))   # 晉梁齊後魏简体卷的转繁草稿（存疑字用【】标出）
+TRAD_ZHONG = {"全晉文", "全梁文", "全齊文", "全後魏文"}
 DROP = {"footer", "PD-old", "PD", "碑標點", "碑标点", "textquality", "Header", "西漢作品", "秦朝作品", "東漢作品", "全上古三代秦漢三國六朝文"}
 unknown = Counter()
 TRANS_DIR = None
@@ -94,6 +97,8 @@ def clean_text(t, depth=0):
     t = t.replace("-{", "").replace("}-", "")
     t = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", t)
     t = re.sub(r"^:+", "", t, flags=re.M)
+    t = t.replace("__NOEDITSECTION__", "")
+    t = re.sub(r"^[\u3000 ]+", "", t, flags=re.M)
     return t
 
 def heading_map(zhong):
@@ -127,8 +132,12 @@ def main():
                 f = raw / title / f"卷{cn(j)}.txt"
                 if not f.exists(): f = raw / title / f"卷{j}.txt"        # 全三國文用阿拉伯数字
                 if not f.exists(): f = raw / title / "全卷.txt"
+                if title in TRAD_ZHONG and (TRAD_DIR / title / f"卷{cn(j)}.txt").exists():
+                    f = TRAD_DIR / title / f"卷{cn(j)}.txt"
                 if not f.exists(): miss.append((title, j)); continue
-                parts.append(f"#卷 {title}卷{cn(j)}\n" + render(clean_text(f.read_text(encoding="utf-8")), title))
+                body = render(clean_text(f.read_text(encoding="utf-8")), title)
+                body = re.sub(rf"^卷{cn(j)}\s*$", "", body, count=1, flags=re.M).strip()   # 转繁草稿正文前有一行裸卷号
+                parts.append(f"#卷 {title}卷{cn(j)}\n" + body)
         (out / f"{v['vol']:03d}.txt").write_text("\n\n".join(parts) + "\n", encoding="utf-8")
         print(v["vol"], len(parts), "卷", "缺" if miss else "", miss)
     if unknown: print("未处理模板／嵌入：", dict(unknown))
