@@ -1,12 +1,26 @@
 {
- "note": "页型表：每册按页段声明页型与标题符骨架。001 册为落样（目测）；其余册仅骨架。kind 含义见 目录/卷首与目录叶方案.md。公共规格依赖：cv 的 page_kinds 目前只有 roster/table/cover，zhiming→roster、toc→roster、text/body→正文、blank/paibei→cover 或 roster，见方案 §三。",
+ "note": "页型表：每册按页段声明页型与标题符骨架。001 册为落样（目测）；其余册仅骨架。kind 含义见 目录/卷首与目录叶方案.md。cv 声明：zhiming、toc、paibei 都写 roster，blank/cover 写 cover，text 按正文切、无参校 no_ref（GM1 12-07 答复）。",
  "book_id": "98y4ks162q",
  "heading_levels": [
-  "部",
   "卷",
   "作者",
   "篇"
  ],
+ "metrics": {
+  "nonbody_kinds": [
+   "cover",
+   "blank",
+   "paibei",
+   "zhiming",
+   "toc"
+  ],
+  "body_kinds": [
+   "text",
+   "body",
+   "afterword"
+  ],
+  "note": "沿用史记 round-check --body：非正文＝cv 的 roster/table/cover；afterword 等落进 body 的另算"
+ },
  "vols": [
   {
    "vol": 1,
@@ -197,40 +211,40 @@
      "level": 1,
      "label": "附目",
      "page": 24,
-     "note": "子件（附見、各朝紀目錄、百三家集目錄）待逐页核后补 2 级"
+     "note": "子件（附見、各朝紀目錄、百三家集目錄）待逐页核后补 L2"
     },
     {
      "level": 1,
-     "label": "全上古三代文",
+     "label": "全上古三代文目錄",
      "page": 34,
-     "note": "種标题符锚在目錄页首字；目錄叶不另立标题"
+     "note": "種不立标题（種＝text_layout.collections）；目錄叶自成 L1，锚在页首字"
     },
     {
-     "level": 2,
+     "level": 1,
      "label": "卷一",
      "page": 44,
      "note": "全上古三代文卷一／烏程嚴可均校輯"
     },
     {
-     "level": 2,
+     "level": 1,
      "label": "卷二",
      "page": null,
      "note": "卷首页待钉位"
     },
     {
-     "level": 2,
+     "level": 1,
      "label": "卷三",
      "page": null,
      "note": "卷首页待钉位（p100 疑为卷三卷首，见开书经验）"
     },
     {
-     "level": 2,
+     "level": 1,
      "label": "卷四",
      "page": null,
      "note": "卷首页待钉位"
     },
     {
-     "level": 2,
+     "level": 1,
      "label": "卷五",
      "page": null,
      "note": "卷首页待钉位"
@@ -318,9 +332,9 @@
    "headings": [
     {
      "level": 1,
-     "label": "全秦文",
+     "label": "全秦文目錄",
      "page": 114,
-     "note": "種标题符锚目錄页首字"
+     "note": "目錄叶自成 L1，種不立标题"
     }
    ]
   },
@@ -365,9 +379,9 @@
    "headings": [
     {
      "level": 1,
-     "label": "全漢文",
+     "label": "全漢文目錄",
      "page": 2,
-     "note": "種标题符锚目錄页首字"
+     "note": "目錄叶自成 L1，種不立标题"
     }
    ]
   },
@@ -636,9 +650,9 @@
    "headings": [
     {
      "level": 1,
-     "label": "全後漢文",
+     "label": "全後漢文目錄",
      "page": 2,
-     "note": "種标题符锚目錄页首字"
+     "note": "目錄叶自成 L1，種不立标题"
     }
    ]
   },
@@ -1067,9 +1081,9 @@
    "headings": [
     {
      "level": 1,
-     "label": "全三國文",
+     "label": "全三國文目錄",
      "page": 2,
-     "note": "種标题符锚目錄页首字"
+     "note": "目錄叶自成 L1，種不立标题"
     }
    ]
   },
@@ -1402,9 +1416,9 @@
    "headings": [
     {
      "level": 1,
-     "label": "全晉文",
+     "label": "全晉文目錄",
      "page": 2,
-     "note": "種标题符锚目錄页首字"
+     "note": "目錄叶自成 L1，種不立标题"
     }
    ]
   },
@@ -2153,9 +2167,9 @@
    "headings": [
     {
      "level": 1,
-     "label": "全宋文",
+     "label": "全宋文目錄",
      "page": 2,
-     "note": "種标题符锚目錄页首字"
+     "note": "目錄叶自成 L1，種不立标题"
     }
    ]
   },
@@ -2424,9 +2438,9 @@
    "headings": [
     {
      "level": 1,
-     "label": "全齊文",
+     "label": "全齊文目錄",
      "page": 2,
-     "note": "種标题符锚目錄页首字"
+     "note": "目錄叶自成 L1，種不立标题"
     }
    ]
   },
@@ -2567,9 +2581,9 @@
    "headings": [
     {
      "level": 1,
-     "label": "全梁文",
+     "label": "全梁文目錄",
      "page": 2,
-     "note": "種标题符锚目錄页首字"
+     "note": "目錄叶自成 L1，種不立标题"
     }
    ]
   },
@@ -2934,9 +2948,9 @@
    "headings": [
     {
      "level": 1,
-     "label": "全陳文",
+     "label": "全陳文目錄",
      "page": 2,
-     "note": "種标题符锚目錄页首字"
+     "note": "目錄叶自成 L1，種不立标题"
     }
    ]
   },
@@ -3045,9 +3059,9 @@
    "headings": [
     {
      "level": 1,
-     "label": "全後魏文",
+     "label": "全後魏文目錄",
      "page": 2,
-     "note": "種标题符锚目錄页首字"
+     "note": "目錄叶自成 L1，種不立标题"
     }
    ]
   },
@@ -3284,9 +3298,9 @@
    "headings": [
     {
      "level": 1,
-     "label": "全北齊文",
+     "label": "全北齊文目錄",
      "page": 2,
-     "note": "種标题符锚目錄页首字"
+     "note": "目錄叶自成 L1，種不立标题"
     }
    ]
   },
@@ -3363,9 +3377,9 @@
    "headings": [
     {
      "level": 1,
-     "label": "全後周文",
+     "label": "全後周文目錄",
      "page": 2,
-     "note": "種标题符锚目錄页首字"
+     "note": "目錄叶自成 L1，種不立标题"
     }
    ]
   },
@@ -3474,9 +3488,9 @@
    "headings": [
     {
      "level": 1,
-     "label": "全隋文",
+     "label": "全隋文目錄",
      "page": 2,
-     "note": "種标题符锚目錄页首字"
+     "note": "目錄叶自成 L1，種不立标题"
     }
    ]
   },
@@ -3614,14 +3628,7 @@
      "label": "封底"
     }
    ],
-   "headings": [
-    {
-     "level": 1,
-     "label": "先唐文",
-     "page": null,
-     "note": "无種名页／目錄叶，约 p175 起，待核"
-    }
-   ]
+   "headings": []
   }
  ]
 }

@@ -41,13 +41,13 @@ H1 = [  # 001 册标题符骨架：(层级, 标签, 页, 说明)
     (1, "敘（嚴可均）", 14, ""),
     (1, "凡例", 16, ""),
     (1, "總目", 22, ""),
-    (1, "附目", 24, "子件（附見、各朝紀目錄、百三家集目錄）待逐页核后补 2 级"),
-    (1, "全上古三代文", 34, "種标题符锚在目錄页首字；目錄叶不另立标题"),
-    (2, "卷一", 44, "全上古三代文卷一／烏程嚴可均校輯"),
-    (2, "卷二", None, "卷首页待钉位"),
-    (2, "卷三", None, "卷首页待钉位（p100 疑为卷三卷首，见开书经验）"),
-    (2, "卷四", None, "卷首页待钉位"),
-    (2, "卷五", None, "卷首页待钉位"),
+    (1, "附目", 24, "子件（附見、各朝紀目錄、百三家集目錄）待逐页核后补 L2"),
+    (1, "全上古三代文目錄", 34, "種不立标题（種＝text_layout.collections）；目錄叶自成 L1，锚在页首字"),
+    (1, "卷一", 44, "全上古三代文卷一／烏程嚴可均校輯"),
+    (1, "卷二", None, "卷首页待钉位"),
+    (1, "卷三", None, "卷首页待钉位（p100 疑为卷三卷首，见开书经验）"),
+    (1, "卷四", None, "卷首页待钉位"),
+    (1, "卷五", None, "卷首页待钉位"),
 ]
 
 
@@ -76,10 +76,10 @@ for v in tab["vol"]:
             if a > cur:
                 segs.append(seg(cur, a - 1, "body", f"上一种卷末（{'/'.join(x['zhong'] for x in v['segments'][:1])}）"))
             segs.append(seg(a, b, "toc", f"{z['title']}目錄（{m['confidence'][:12]}…）"))
-            heads.append({"level": 1, "label": z["title"], "page": a, "note": "種标题符锚目錄页首字"})
+            heads.append({"level": 1, "label": z["title"] + "目錄", "page": a, "note": "目錄叶自成 L1，種不立标题"})
             cur = b + 1
         elif s["juan_from"] == 1 and s["zhong"] == "xtw":
-            heads.append({"level": 1, "label": z["title"], "page": None, "note": "无種名页／目錄叶，约 p175 起，待核"})
+            pass  # 無目錄的種不立标题
     if n == 100:  # 册 570：p190 为先唐文之后另一叶跋／附记长文（册卷表 last_leaf）
         segs.append(seg(cur, pages - 2, "body", "正文（含先唐文约 p175–p189）"))
         segs.append(seg(pages - 1, pages - 1, "afterword", "先唐文之后的跋／附记（待核内容）"))
@@ -90,10 +90,10 @@ for v in tab["vol"]:
                  "segments": segs, "headings": heads})
 
 out = {
-    "note": "页型表：每册按页段声明页型与标题符骨架。001 册为落样（目测）；其余册仅骨架。kind 含义见 目录/卷首与目录叶方案.md。"
-            "公共规格依赖：cv 的 page_kinds 目前只有 roster/table/cover，zhiming→roster、toc→roster、text/body→正文、blank/paibei→cover 或 roster，见方案 §三。",
+    "note": "页型表：每册按页段声明页型与标题符骨架。001 册为落样（目测）；其余册仅骨架。kind 含义见 目录/卷首与目录叶方案.md。cv 声明：zhiming、toc、paibei 都写 roster，blank/cover 写 cover，text 按正文切、无参校 no_ref（GM1 12-07 答复）。",
     "book_id": tab["book_id"],
-    "heading_levels": ["部", "卷", "作者", "篇"],
+    "heading_levels": ["卷", "作者", "篇"],
+    "metrics": {"nonbody_kinds": ["cover", "blank", "paibei", "zhiming", "toc"], "body_kinds": ["text", "body", "afterword"], "note": "沿用史记 round-check --body：非正文＝cv 的 roster/table/cover；afterword 等落进 body 的另算"},
     "vols": vols,
 }
 (HERE / "页型表.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
