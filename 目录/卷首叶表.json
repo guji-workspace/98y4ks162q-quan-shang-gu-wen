@@ -938,9 +938,9 @@
     {
      "collection": "hhan",
      "juan": 49,
-     "page_from": null,
+     "page_from": 28,
      "candidate": 30,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.0,
      "page_to": null
     },
@@ -1007,9 +1007,9 @@
     {
      "collection": "hhan",
      "juan": 56,
-     "page_from": null,
+     "page_from": 20,
      "candidate": 17,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.1,
      "page_to": null
     },
@@ -1094,9 +1094,9 @@
     {
      "collection": "hhan",
      "juan": 65,
-     "page_from": null,
+     "page_from": 44,
      "candidate": 39,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.22,
      "page_to": null
     },
@@ -1130,9 +1130,9 @@
     {
      "collection": "hhan",
      "juan": 69,
-     "page_from": null,
+     "page_from": 134,
      "candidate": null,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0,
      "page_to": null
     },
@@ -1181,9 +1181,9 @@
     {
      "collection": "hhan",
      "juan": 74,
-     "page_from": null,
+     "page_from": 52,
      "candidate": 52,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.25,
      "page_to": null
     },
@@ -1199,9 +1199,9 @@
     {
      "collection": "hhan",
      "juan": 76,
-     "page_from": null,
+     "page_from": 90,
      "candidate": 90,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.44,
      "page_to": null
     },
@@ -1217,9 +1217,9 @@
     {
      "collection": "hhan",
      "juan": 78,
-     "page_from": null,
+     "page_from": 122,
      "candidate": 122,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.35,
      "page_to": null
     },
@@ -1235,9 +1235,9 @@
     {
      "collection": "hhan",
      "juan": 80,
-     "page_from": null,
+     "page_from": 154,
      "candidate": 154,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.39,
      "page_to": null
     }
@@ -1268,18 +1268,18 @@
     {
      "collection": "hhan",
      "juan": 83,
-     "page_from": null,
+     "page_from": 53,
      "candidate": 53,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.43,
      "page_to": null
     },
     {
      "collection": "hhan",
      "juan": 84,
-     "page_from": null,
+     "page_from": 69,
      "candidate": null,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0,
      "page_to": null
     },
@@ -1407,18 +1407,18 @@
     {
      "collection": "hhan",
      "juan": 99,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.25,
      "page_to": null
     },
     {
      "collection": "hhan",
      "juan": 100,
-     "page_from": null,
+     "page_from": 24,
      "candidate": 24,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.16,
      "page_to": null
     },
@@ -1485,9 +1485,9 @@
     {
      "collection": "sanguo",
      "juan": 1,
-     "page_from": null,
+     "page_from": 16,
      "candidate": 16,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.29,
      "page_to": null
     },
@@ -1539,9 +1539,9 @@
     {
      "collection": "sanguo",
      "juan": 7,
-     "page_from": null,
+     "page_from": 142,
      "candidate": 142,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.35,
      "page_to": null
     }
@@ -1632,9 +1632,9 @@
     {
      "collection": "sanguo",
      "juan": 16,
-     "page_from": null,
+     "page_from": 23,
      "candidate": 23,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.36,
      "page_to": null
     },
@@ -1677,9 +1677,9 @@
     {
      "collection": "sanguo",
      "juan": 21,
-     "page_from": null,
+     "page_from": 126,
      "candidate": 126,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.27,
      "page_to": null
     },
@@ -1770,9 +1770,9 @@
     {
      "collection": "sanguo",
      "juan": 30,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.0,
      "page_to": null
     },
@@ -1806,9 +1806,9 @@
     {
      "collection": "sanguo",
      "juan": 34,
-     "page_from": null,
+     "page_from": 93,
      "candidate": 93,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.35,
      "page_to": null
     },
@@ -1971,9 +1971,9 @@
     {
      "collection": "sanguo",
      "juan": 51,
-     "page_from": null,
+     "page_from": 144,
      "candidate": 144,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     }
@@ -2004,9 +2004,9 @@
     {
      "collection": "sanguo",
      "juan": 54,
-     "page_from": null,
+     "page_from": 41,
      "candidate": 43,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.05,
      "page_to": null
     },
@@ -2031,9 +2031,9 @@
     {
      "collection": "sanguo",
      "juan": 57,
-     "page_from": null,
+     "page_from": 86,
      "candidate": 86,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.44,
      "page_to": null
     },
@@ -2169,18 +2169,18 @@
     {
      "collection": "sanguo",
      "juan": 71,
-     "page_from": null,
+     "page_from": 60,
      "candidate": 60,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.32,
      "page_to": null
     },
     {
      "collection": "sanguo",
      "juan": 72,
-     "page_from": null,
+     "page_from": 77,
      "candidate": 79,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.17,
      "page_to": null
     },
@@ -2229,9 +2229,9 @@
     {
      "collection": "jin",
      "juan": 2,
-     "page_from": null,
+     "page_from": 50,
      "candidate": 58,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     },
@@ -2247,36 +2247,36 @@
     {
      "collection": "jin",
      "juan": 4,
-     "page_from": null,
+     "page_from": 94,
      "candidate": 94,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.35,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 5,
-     "page_from": null,
+     "page_from": 106,
      "candidate": 106,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.0,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 6,
-     "page_from": null,
+     "page_from": 122,
      "candidate": 122,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.42,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 7,
-     "page_from": null,
+     "page_from": 152,
      "candidate": 152,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.0,
      "page_to": null
     }
@@ -2367,18 +2367,18 @@
     {
      "collection": "jin",
      "juan": 16,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.27,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 17,
-     "page_from": null,
+     "page_from": 20,
      "candidate": 20,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.38,
      "page_to": null
     },
@@ -2394,9 +2394,9 @@
     {
      "collection": "jin",
      "juan": 19,
-     "page_from": null,
+     "page_from": 58,
      "candidate": 58,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.38,
      "page_to": null
     },
@@ -2412,9 +2412,9 @@
     {
      "collection": "jin",
      "juan": 21,
-     "page_from": null,
+     "page_from": 104,
      "candidate": 104,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.13,
      "page_to": null
     },
@@ -2436,9 +2436,9 @@
     {
      "collection": "jin",
      "juan": 23,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.38,
      "page_to": null
     },
@@ -2454,9 +2454,9 @@
     {
      "collection": "jin",
      "juan": 25,
-     "page_from": null,
+     "page_from": 50,
      "candidate": 50,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.36,
      "page_to": null
     },
@@ -2472,9 +2472,9 @@
     {
      "collection": "jin",
      "juan": 27,
-     "page_from": null,
+     "page_from": 100,
      "candidate": 100,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     },
@@ -2559,9 +2559,9 @@
     {
      "collection": "jin",
      "juan": 36,
-     "page_from": null,
+     "page_from": 147,
      "candidate": 147,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.44,
      "page_to": null
     }
@@ -2583,9 +2583,9 @@
     {
      "collection": "jin",
      "juan": 38,
-     "page_from": null,
+     "page_from": 24,
      "candidate": 24,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.28,
      "page_to": null
     },
@@ -2601,27 +2601,27 @@
     {
      "collection": "jin",
      "juan": 40,
-     "page_from": null,
+     "page_from": 64,
      "candidate": 64,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.31,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 41,
-     "page_from": null,
+     "page_from": 85,
      "candidate": 85,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 42,
-     "page_from": null,
+     "page_from": 101,
      "candidate": 101,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.43,
      "page_to": null
     },
@@ -2637,9 +2637,9 @@
     {
      "collection": "jin",
      "juan": 44,
-     "page_from": null,
+     "page_from": 144,
      "candidate": 144,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.22,
      "page_to": null
     }
@@ -2670,18 +2670,18 @@
     {
      "collection": "jin",
      "juan": 47,
-     "page_from": null,
+     "page_from": 53,
      "candidate": 53,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.29,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 48,
-     "page_from": null,
+     "page_from": 73,
      "candidate": 73,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.44,
      "page_to": null
     },
@@ -2697,9 +2697,9 @@
     {
      "collection": "jin",
      "juan": 50,
-     "page_from": null,
+     "page_from": 117,
      "candidate": 117,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.23,
      "page_to": null
     },
@@ -2757,18 +2757,18 @@
     {
      "collection": "jin",
      "juan": 56,
-     "page_from": null,
+     "page_from": 98,
      "candidate": 98,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.44,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 57,
-     "page_from": null,
+     "page_from": 112,
      "candidate": 107,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.0,
      "page_to": null
     },
@@ -2799,9 +2799,9 @@
     {
      "collection": "jin",
      "juan": 60,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
@@ -2868,9 +2868,9 @@
     {
      "collection": "jin",
      "juan": 67,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.18,
      "page_to": null
     },
@@ -2886,27 +2886,27 @@
     {
      "collection": "jin",
      "juan": 69,
-     "page_from": null,
+     "page_from": 48,
      "candidate": 48,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.28,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 70,
-     "page_from": null,
+     "page_from": 70,
      "candidate": 68,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.11,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 71,
-     "page_from": null,
+     "page_from": 98,
      "candidate": 104,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.16,
      "page_to": null
     },
@@ -2937,9 +2937,9 @@
     {
      "collection": "jin",
      "juan": 74,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     },
@@ -2955,18 +2955,18 @@
     {
      "collection": "jin",
      "juan": 76,
-     "page_from": null,
+     "page_from": 55,
      "candidate": 55,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.17,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 77,
-     "page_from": null,
+     "page_from": 76,
      "candidate": 76,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
@@ -2982,9 +2982,9 @@
     {
      "collection": "jin",
      "juan": 79,
-     "page_from": null,
+     "page_from": 117,
      "candidate": 117,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
@@ -3060,9 +3060,9 @@
     {
      "collection": "jin",
      "juan": 87,
-     "page_from": null,
+     "page_from": 142,
      "candidate": 132,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.0,
      "page_to": null
     }
@@ -3075,18 +3075,18 @@
     {
      "collection": "jin",
      "juan": 88,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.43,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 89,
-     "page_from": null,
+     "page_from": 30,
      "candidate": 30,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.43,
      "page_to": null
     },
@@ -3102,9 +3102,9 @@
     {
      "collection": "jin",
      "juan": 91,
-     "page_from": null,
+     "page_from": 72,
      "candidate": 72,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.27,
      "page_to": null
     },
@@ -3129,18 +3129,18 @@
     {
      "collection": "jin",
      "juan": 94,
-     "page_from": null,
+     "page_from": 128,
      "candidate": 128,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.38,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 95,
-     "page_from": null,
+     "page_from": 144,
      "candidate": 144,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.44,
      "page_to": null
     }
@@ -3153,9 +3153,9 @@
     {
      "collection": "jin",
      "juan": 96,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.3,
      "page_to": null
     },
@@ -3171,36 +3171,36 @@
     {
      "collection": "jin",
      "juan": 98,
-     "page_from": null,
+     "page_from": 44,
      "candidate": 44,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.08,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 99,
-     "page_from": null,
+     "page_from": 66,
      "candidate": 66,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.42,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 100,
-     "page_from": null,
+     "page_from": 89,
      "candidate": 89,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.35,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 101,
-     "page_from": null,
+     "page_from": 107,
      "candidate": 107,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.43,
      "page_to": null
     },
@@ -3216,9 +3216,9 @@
     {
      "collection": "jin",
      "juan": 103,
-     "page_from": null,
+     "page_from": 148,
      "candidate": 148,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.42,
      "page_to": null
     }
@@ -3258,27 +3258,27 @@
     {
      "collection": "jin",
      "juan": 107,
-     "page_from": null,
+     "page_from": 70,
      "candidate": 70,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.35,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 108,
-     "page_from": null,
+     "page_from": 94,
      "candidate": 94,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.38,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 109,
-     "page_from": null,
+     "page_from": 118,
      "candidate": 118,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.28,
      "page_to": null
     },
@@ -3309,9 +3309,9 @@
     {
      "collection": "jin",
      "juan": 112,
-     "page_from": null,
+     "page_from": 22,
      "candidate": 22,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
@@ -3336,9 +3336,9 @@
     {
      "collection": "jin",
      "juan": 115,
-     "page_from": null,
+     "page_from": 88,
      "candidate": null,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0,
      "page_to": null
     },
@@ -3387,9 +3387,9 @@
     {
      "collection": "jin",
      "juan": 120,
-     "page_from": null,
+     "page_from": 47,
      "candidate": 47,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.23,
      "page_to": null
     },
@@ -3465,18 +3465,18 @@
     {
      "collection": "jin",
      "juan": 128,
-     "page_from": null,
+     "page_from": 72,
      "candidate": 72,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.12,
      "page_to": null
     },
     {
      "collection": "jin",
      "juan": 129,
-     "page_from": null,
+     "page_from": 94,
      "candidate": 94,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.42,
      "page_to": null
     },
@@ -3525,9 +3525,9 @@
     {
      "collection": "jin",
      "juan": 134,
-     "page_from": null,
+     "page_from": 26,
      "candidate": 26,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.36,
      "page_to": null
     },
@@ -3552,9 +3552,9 @@
     {
      "collection": "jin",
      "juan": 137,
-     "page_from": null,
+     "page_from": 98,
      "candidate": 98,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.27,
      "page_to": null
     },
@@ -3639,9 +3639,9 @@
     {
      "collection": "jin",
      "juan": 146,
-     "page_from": null,
+     "page_from": 131,
      "candidate": 131,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.41,
      "page_to": null
     }
@@ -3654,9 +3654,9 @@
     {
      "collection": "jin",
      "juan": 147,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.27,
      "page_to": null
     },
@@ -3699,9 +3699,9 @@
     {
      "collection": "jin",
      "juan": 152,
-     "page_from": null,
+     "page_from": 104,
      "candidate": 104,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.28,
      "page_to": null
     },
@@ -3861,54 +3861,54 @@
     {
      "collection": "song",
      "juan": 1,
-     "page_from": null,
+     "page_from": 14,
      "candidate": 14,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.21,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 2,
-     "page_from": null,
+     "page_from": 46,
      "candidate": 26,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.0,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 3,
-     "page_from": null,
+     "page_from": 66,
      "candidate": 46,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.29,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 4,
-     "page_from": null,
+     "page_from": 84,
      "candidate": 66,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.36,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 5,
-     "page_from": null,
+     "page_from": 102,
      "candidate": 84,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.0,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 6,
-     "page_from": null,
+     "page_from": 124,
      "candidate": 123,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.0,
      "page_to": null
     },
@@ -3924,9 +3924,9 @@
     {
      "collection": "song",
      "juan": 8,
-     "page_from": null,
+     "page_from": 166,
      "candidate": 166,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.0,
      "page_to": null
     }
@@ -3939,18 +3939,18 @@
     {
      "collection": "song",
      "juan": 9,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.27,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 10,
-     "page_from": null,
+     "page_from": 18,
      "candidate": 18,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.22,
      "page_to": null
     },
@@ -3966,36 +3966,36 @@
     {
      "collection": "song",
      "juan": 12,
-     "page_from": null,
+     "page_from": 58,
      "candidate": 58,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.3,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 13,
-     "page_from": null,
+     "page_from": 78,
      "candidate": 78,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.35,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 14,
-     "page_from": null,
+     "page_from": 90,
      "candidate": 90,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.42,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 15,
-     "page_from": null,
+     "page_from": 106,
      "candidate": 106,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.3,
      "page_to": null
     },
@@ -4011,9 +4011,9 @@
     {
      "collection": "song",
      "juan": 17,
-     "page_from": null,
+     "page_from": 151,
      "candidate": 151,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.43,
      "page_to": null
     }
@@ -4026,9 +4026,9 @@
     {
      "collection": "song",
      "juan": 18,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
@@ -4044,18 +4044,18 @@
     {
      "collection": "song",
      "juan": 20,
-     "page_from": null,
+     "page_from": 49,
      "candidate": 49,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.32,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 21,
-     "page_from": null,
+     "page_from": 67,
      "candidate": 67,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.44,
      "page_to": null
     },
@@ -4095,18 +4095,18 @@
     {
      "collection": "song",
      "juan": 25,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.35,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 26,
-     "page_from": null,
+     "page_from": 19,
      "candidate": 19,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
@@ -4131,18 +4131,18 @@
     {
      "collection": "song",
      "juan": 29,
-     "page_from": null,
+     "page_from": 90,
      "candidate": 90,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.31,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 30,
-     "page_from": null,
+     "page_from": 111,
      "candidate": 111,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.38,
      "page_to": null
     },
@@ -4158,9 +4158,9 @@
     {
      "collection": "song",
      "juan": 32,
-     "page_from": null,
+     "page_from": 153,
      "candidate": 153,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.36,
      "page_to": null
     }
@@ -4173,9 +4173,9 @@
     {
      "collection": "song",
      "juan": 33,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
@@ -4191,9 +4191,9 @@
     {
      "collection": "song",
      "juan": 35,
-     "page_from": null,
+     "page_from": 46,
      "candidate": 46,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     },
@@ -4218,18 +4218,18 @@
     {
      "collection": "song",
      "juan": 38,
-     "page_from": null,
+     "page_from": 117,
      "candidate": 117,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.3,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 39,
-     "page_from": null,
+     "page_from": 139,
      "candidate": 139,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.2,
      "page_to": null
     },
@@ -4296,36 +4296,36 @@
     {
      "collection": "song",
      "juan": 46,
-     "page_from": null,
+     "page_from": 94,
      "candidate": 94,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.42,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 47,
-     "page_from": null,
+     "page_from": 114,
      "candidate": 114,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.27,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 48,
-     "page_from": null,
+     "page_from": 130,
      "candidate": null,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 49,
-     "page_from": null,
+     "page_from": 148,
      "candidate": 148,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.29,
      "page_to": null
     }
@@ -4338,9 +4338,9 @@
     {
      "collection": "song",
      "juan": 50,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
@@ -4365,9 +4365,9 @@
     {
      "collection": "song",
      "juan": 53,
-     "page_from": null,
+     "page_from": 50,
      "candidate": 50,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.44,
      "page_to": null
     },
@@ -4383,27 +4383,27 @@
     {
      "collection": "song",
      "juan": 55,
-     "page_from": null,
+     "page_from": 92,
      "candidate": 83,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.07,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 56,
-     "page_from": null,
+     "page_from": 116,
      "candidate": 116,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.35,
      "page_to": null
     },
     {
      "collection": "song",
      "juan": 57,
-     "page_from": null,
+     "page_from": 141,
      "candidate": 141,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.35,
      "page_to": null
     }
@@ -4416,9 +4416,9 @@
     {
      "collection": "song",
      "juan": 58,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.42,
      "page_to": null
     },
@@ -4434,9 +4434,9 @@
     {
      "collection": "song",
      "juan": 60,
-     "page_from": null,
+     "page_from": 34,
      "candidate": 34,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.18,
      "page_to": null
     },
@@ -4470,9 +4470,9 @@
     {
      "collection": "song",
      "juan": 64,
-     "page_from": null,
+     "page_from": 137,
      "candidate": 137,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     }
@@ -4485,9 +4485,9 @@
     {
      "collection": "qi",
      "juan": 1,
-     "page_from": null,
+     "page_from": 8,
      "candidate": 8,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.29,
      "page_to": null
     },
@@ -4521,18 +4521,18 @@
     {
      "collection": "qi",
      "juan": 5,
-     "page_from": null,
+     "page_from": 80,
      "candidate": 80,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.12,
      "page_to": null
     },
     {
      "collection": "qi",
      "juan": 6,
-     "page_from": null,
+     "page_from": 101,
      "candidate": 101,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
@@ -4554,9 +4554,9 @@
     {
      "collection": "qi",
      "juan": 8,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.19,
      "page_to": null
     },
@@ -4581,18 +4581,18 @@
     {
      "collection": "qi",
      "juan": 11,
-     "page_from": null,
+     "page_from": 76,
      "candidate": 73,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.31,
      "page_to": null
     },
     {
      "collection": "qi",
      "juan": 12,
-     "page_from": null,
+     "page_from": 92,
      "candidate": 92,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.09,
      "page_to": null
     },
@@ -4632,9 +4632,9 @@
     {
      "collection": "qi",
      "juan": 16,
-     "page_from": null,
+     "page_from": 51,
      "candidate": 51,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.38,
      "page_to": null
     },
@@ -4674,9 +4674,9 @@
     {
      "collection": "qi",
      "juan": 20,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.21,
      "page_to": null
     },
@@ -4692,9 +4692,9 @@
     {
      "collection": "qi",
      "juan": 22,
-     "page_from": null,
+     "page_from": 45,
      "candidate": 45,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.2,
      "page_to": null
     },
@@ -4710,9 +4710,9 @@
     {
      "collection": "qi",
      "juan": 24,
-     "page_from": null,
+     "page_from": 81,
      "candidate": 81,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
@@ -4752,9 +4752,9 @@
     {
      "collection": "liang",
      "juan": 2,
-     "page_from": null,
+     "page_from": 32,
      "candidate": 32,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.27,
      "page_to": null
     },
@@ -4779,9 +4779,9 @@
     {
      "collection": "liang",
      "juan": 5,
-     "page_from": null,
+     "page_from": 106,
      "candidate": 106,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     },
@@ -4803,18 +4803,18 @@
     {
      "collection": "liang",
      "juan": 7,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     },
     {
      "collection": "liang",
      "juan": 8,
-     "page_from": null,
+     "page_from": 26,
      "candidate": 26,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.44,
      "page_to": null
     },
@@ -4872,9 +4872,9 @@
     {
      "collection": "liang",
      "juan": 14,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.32,
      "page_to": null
     },
@@ -4890,45 +4890,45 @@
     {
      "collection": "liang",
      "juan": 16,
-     "page_from": null,
+     "page_from": 44,
      "candidate": 44,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.44,
      "page_to": null
     },
     {
      "collection": "liang",
      "juan": 17,
-     "page_from": null,
+     "page_from": 72,
      "candidate": 72,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.22,
      "page_to": null
     },
     {
      "collection": "liang",
      "juan": 18,
-     "page_from": null,
+     "page_from": 100,
      "candidate": 102,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.07,
      "page_to": null
     },
     {
      "collection": "liang",
      "juan": 19,
-     "page_from": null,
+     "page_from": 120,
      "candidate": 118,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.0,
      "page_to": null
     },
     {
      "collection": "liang",
      "juan": 20,
-     "page_from": null,
+     "page_from": 140,
      "candidate": 140,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.2,
      "page_to": null
     }
@@ -4950,18 +4950,18 @@
     {
      "collection": "liang",
      "juan": 22,
-     "page_from": null,
+     "page_from": 24,
      "candidate": 24,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.42,
      "page_to": null
     },
     {
      "collection": "liang",
      "juan": 23,
-     "page_from": null,
+     "page_from": 56,
      "candidate": 56,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.32,
      "page_to": null
     },
@@ -5010,9 +5010,9 @@
     {
      "collection": "liang",
      "juan": 28,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.3,
      "page_to": null
     },
@@ -5028,9 +5028,9 @@
     {
      "collection": "liang",
      "juan": 30,
-     "page_from": null,
+     "page_from": 41,
      "candidate": 41,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.32,
      "page_to": null
     },
@@ -5106,18 +5106,18 @@
     {
      "collection": "liang",
      "juan": 38,
-     "page_from": null,
+     "page_from": 40,
      "candidate": 40,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.42,
      "page_to": null
     },
     {
      "collection": "liang",
      "juan": 39,
-     "page_from": null,
+     "page_from": 60,
      "candidate": 60,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.25,
      "page_to": null
     },
@@ -5175,9 +5175,9 @@
     {
      "collection": "liang",
      "juan": 45,
-     "page_from": null,
+     "page_from": 40,
      "candidate": 40,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.38,
      "page_to": null
     },
@@ -5193,18 +5193,18 @@
     {
      "collection": "liang",
      "juan": 47,
-     "page_from": null,
+     "page_from": 84,
      "candidate": 84,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.28,
      "page_to": null
     },
     {
      "collection": "liang",
      "juan": 48,
-     "page_from": null,
+     "page_from": 106,
      "candidate": 106,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     },
@@ -5235,9 +5235,9 @@
     {
      "collection": "liang",
      "juan": 51,
-     "page_from": null,
+     "page_from": 36,
      "candidate": 36,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.43,
      "page_to": null
     },
@@ -5286,9 +5286,9 @@
     {
      "collection": "liang",
      "juan": 56,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.32,
      "page_to": null
     },
@@ -5313,18 +5313,18 @@
     {
      "collection": "liang",
      "juan": 59,
-     "page_from": null,
+     "page_from": 72,
      "candidate": 72,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.3,
      "page_to": null
     },
     {
      "collection": "liang",
      "juan": 60,
-     "page_from": null,
+     "page_from": 96,
      "candidate": 96,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.15,
      "page_to": null
     },
@@ -5346,9 +5346,9 @@
     {
      "collection": "liang",
      "juan": 62,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.31,
      "page_to": null
     },
@@ -5400,9 +5400,9 @@
     {
      "collection": "liang",
      "juan": 68,
-     "page_from": null,
+     "page_from": 146,
      "candidate": 146,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.36,
      "page_to": null
     }
@@ -5415,18 +5415,18 @@
     {
      "collection": "liang",
      "juan": 69,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.29,
      "page_to": null
     },
     {
      "collection": "liang",
      "juan": 70,
-     "page_from": null,
+     "page_from": 21,
      "candidate": 21,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.26,
      "page_to": null
     },
@@ -5442,9 +5442,9 @@
     {
      "collection": "liang",
      "juan": 72,
-     "page_from": null,
+     "page_from": 72,
      "candidate": 72,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.35,
      "page_to": null
     },
@@ -5475,9 +5475,9 @@
     {
      "collection": "chen",
      "juan": 1,
-     "page_from": null,
+     "page_from": 5,
      "candidate": 5,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.29,
      "page_to": null
     },
@@ -5493,36 +5493,36 @@
     {
      "collection": "chen",
      "juan": 3,
-     "page_from": null,
+     "page_from": 47,
      "candidate": 47,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.36,
      "page_to": null
     },
     {
      "collection": "chen",
      "juan": 4,
-     "page_from": null,
+     "page_from": 71,
      "candidate": 71,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.43,
      "page_to": null
     },
     {
      "collection": "chen",
      "juan": 5,
-     "page_from": null,
+     "page_from": 94,
      "candidate": 94,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
     {
      "collection": "chen",
      "juan": 6,
-     "page_from": null,
+     "page_from": 114,
      "candidate": 114,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     }
@@ -5535,9 +5535,9 @@
     {
      "collection": "chen",
      "juan": 7,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.24,
      "page_to": null
     },
@@ -5571,9 +5571,9 @@
     {
      "collection": "chen",
      "juan": 11,
-     "page_from": null,
+     "page_from": 91,
      "candidate": 91,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.43,
      "page_to": null
     },
@@ -5682,18 +5682,18 @@
     {
      "collection": "hwei",
      "juan": 4,
-     "page_from": null,
+     "page_from": 90,
      "candidate": 90,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.36,
      "page_to": null
     },
     {
      "collection": "hwei",
      "juan": 5,
-     "page_from": null,
+     "page_from": 111,
      "candidate": 111,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     },
@@ -5709,9 +5709,9 @@
     {
      "collection": "hwei",
      "juan": 7,
-     "page_from": null,
+     "page_from": 153,
      "candidate": 153,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.42,
      "page_to": null
     }
@@ -5724,45 +5724,45 @@
     {
      "collection": "hwei",
      "juan": 8,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     },
     {
      "collection": "hwei",
      "juan": 9,
-     "page_from": null,
+     "page_from": 21,
      "candidate": 21,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.25,
      "page_to": null
     },
     {
      "collection": "hwei",
      "juan": 10,
-     "page_from": null,
+     "page_from": 38,
      "candidate": 38,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.34,
      "page_to": null
     },
     {
      "collection": "hwei",
      "juan": 11,
-     "page_from": null,
+     "page_from": 55,
      "candidate": 55,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.27,
      "page_to": null
     },
     {
      "collection": "hwei",
      "juan": 12,
-     "page_from": null,
+     "page_from": 82,
      "candidate": 82,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.44,
      "page_to": null
     },
@@ -5787,9 +5787,9 @@
     {
      "collection": "hwei",
      "juan": 15,
-     "page_from": null,
+     "page_from": 126,
      "candidate": 126,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.29,
      "page_to": null
     },
@@ -5820,18 +5820,18 @@
     {
      "collection": "hwei",
      "juan": 18,
-     "page_from": null,
+     "page_from": 26,
      "candidate": 26,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
     {
      "collection": "hwei",
      "juan": 19,
-     "page_from": null,
+     "page_from": 40,
      "candidate": 40,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.42,
      "page_to": null
     },
@@ -5847,9 +5847,9 @@
     {
      "collection": "hwei",
      "juan": 21,
-     "page_from": null,
+     "page_from": 78,
      "candidate": 78,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.38,
      "page_to": null
     },
@@ -5874,9 +5874,9 @@
     {
      "collection": "hwei",
      "juan": 24,
-     "page_from": null,
+     "page_from": 139,
      "candidate": 139,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.21,
      "page_to": null
     },
@@ -5934,9 +5934,9 @@
     {
      "collection": "hwei",
      "juan": 30,
-     "page_from": null,
+     "page_from": 64,
      "candidate": 64,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.32,
      "page_to": null
     },
@@ -5994,27 +5994,27 @@
     {
      "collection": "hwei",
      "juan": 36,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.37,
      "page_to": null
     },
     {
      "collection": "hwei",
      "juan": 37,
-     "page_from": null,
+     "page_from": 20,
      "candidate": 20,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.31,
      "page_to": null
     },
     {
      "collection": "hwei",
      "juan": 38,
-     "page_from": null,
+     "page_from": 45,
      "candidate": 45,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     },
@@ -6048,9 +6048,9 @@
     {
      "collection": "hwei",
      "juan": 42,
-     "page_from": null,
+     "page_from": 120,
      "candidate": 120,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.22,
      "page_to": null
     },
@@ -6066,9 +6066,9 @@
     {
      "collection": "hwei",
      "juan": 44,
-     "page_from": null,
+     "page_from": 152,
      "candidate": 151,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.0,
      "page_to": null
     }
@@ -6090,36 +6090,36 @@
     {
      "collection": "hwei",
      "juan": 46,
-     "page_from": null,
+     "page_from": 18,
      "candidate": 18,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.25,
      "page_to": null
     },
     {
      "collection": "hwei",
      "juan": 47,
-     "page_from": null,
+     "page_from": 37,
      "candidate": 37,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.43,
      "page_to": null
     },
     {
      "collection": "hwei",
      "juan": 48,
-     "page_from": null,
+     "page_from": 57,
      "candidate": 57,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.43,
      "page_to": null
     },
     {
      "collection": "hwei",
      "juan": 49,
-     "page_from": null,
+     "page_from": 77,
      "candidate": 77,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.29,
      "page_to": null
     },
@@ -6153,9 +6153,9 @@
     {
      "collection": "hwei",
      "juan": 53,
-     "page_from": null,
+     "page_from": 158,
      "candidate": 158,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.41,
      "page_to": null
     }
@@ -6177,9 +6177,9 @@
     {
      "collection": "hwei",
      "juan": 55,
-     "page_from": null,
+     "page_from": 22,
      "candidate": 22,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.36,
      "page_to": null
     },
@@ -6204,9 +6204,9 @@
     {
      "collection": "hwei",
      "juan": 58,
-     "page_from": null,
+     "page_from": 82,
      "candidate": 82,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.38,
      "page_to": null
     },
@@ -6246,9 +6246,9 @@
     {
      "collection": "bqi",
      "juan": 2,
-     "page_from": null,
+     "page_from": 32,
      "candidate": 32,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     },
@@ -6264,9 +6264,9 @@
     {
      "collection": "bqi",
      "juan": 4,
-     "page_from": null,
+     "page_from": 88,
      "candidate": 88,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.23,
      "page_to": null
     }
@@ -6297,9 +6297,9 @@
     {
      "collection": "bqi",
      "juan": 7,
-     "page_from": null,
+     "page_from": 48,
      "candidate": 48,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.14,
      "page_to": null
     },
@@ -6339,9 +6339,9 @@
     {
      "collection": "hzhou",
      "juan": 1,
-     "page_from": null,
+     "page_from": 5,
      "candidate": 5,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.32,
      "page_to": null
     },
@@ -6366,18 +6366,18 @@
     {
      "collection": "hzhou",
      "juan": 4,
-     "page_from": null,
+     "page_from": 62,
      "candidate": 58,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.04,
      "page_to": null
     },
     {
      "collection": "hzhou",
      "juan": 5,
-     "page_from": null,
+     "page_from": 77,
      "candidate": 77,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.24,
      "page_to": null
     },
@@ -6417,9 +6417,9 @@
     {
      "collection": "hzhou",
      "juan": 9,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.21,
      "page_to": null
     },
@@ -6435,9 +6435,9 @@
     {
      "collection": "hzhou",
      "juan": 11,
-     "page_from": null,
+     "page_from": 42,
      "candidate": 42,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.39,
      "page_to": null
     },
@@ -6480,9 +6480,9 @@
     {
      "collection": "hzhou",
      "juan": 16,
-     "page_from": null,
+     "page_from": 134,
      "candidate": 134,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.26,
      "page_to": null
     },
@@ -6513,18 +6513,18 @@
     {
      "collection": "hzhou",
      "juan": 19,
-     "page_from": null,
+     "page_from": 18,
      "candidate": 18,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.31,
      "page_to": null
     },
     {
      "collection": "hzhou",
      "juan": 20,
-     "page_from": null,
+     "page_from": 42,
      "candidate": 42,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.37,
      "page_to": null
     },
@@ -6573,27 +6573,27 @@
     {
      "collection": "sui",
      "juan": 1,
-     "page_from": null,
+     "page_from": 10,
      "candidate": 10,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
     {
      "collection": "sui",
      "juan": 2,
-     "page_from": null,
+     "page_from": 34,
      "candidate": 34,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.2,
      "page_to": null
     },
     {
      "collection": "sui",
      "juan": 3,
-     "page_from": null,
+     "page_from": 65,
      "candidate": 65,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.44,
      "page_to": null
     },
@@ -6609,27 +6609,27 @@
     {
      "collection": "sui",
      "juan": 5,
-     "page_from": null,
+     "page_from": 108,
      "candidate": 108,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.22,
      "page_to": null
     },
     {
      "collection": "sui",
      "juan": 6,
-     "page_from": null,
+     "page_from": 128,
      "candidate": 136,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.11,
      "page_to": null
     },
     {
      "collection": "sui",
      "juan": 7,
-     "page_from": null,
+     "page_from": 160,
      "candidate": 160,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     }
@@ -6642,9 +6642,9 @@
     {
      "collection": "sui",
      "juan": 8,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     },
@@ -6660,18 +6660,18 @@
     {
      "collection": "sui",
      "juan": 10,
-     "page_from": null,
+     "page_from": 43,
      "candidate": 43,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
     {
      "collection": "sui",
      "juan": 11,
-     "page_from": null,
+     "page_from": 61,
      "candidate": 61,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.36,
      "page_to": null
     },
@@ -6729,9 +6729,9 @@
     {
      "collection": "sui",
      "juan": 17,
-     "page_from": null,
+     "page_from": 35,
      "candidate": 35,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.27,
      "page_to": null
     },
@@ -6747,9 +6747,9 @@
     {
      "collection": "sui",
      "juan": 19,
-     "page_from": null,
+     "page_from": 69,
      "candidate": 69,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.33,
      "page_to": null
     },
@@ -6765,18 +6765,18 @@
     {
      "collection": "sui",
      "juan": 21,
-     "page_from": null,
+     "page_from": 117,
      "candidate": 117,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.23,
      "page_to": null
     },
     {
      "collection": "sui",
      "juan": 22,
-     "page_from": null,
+     "page_from": 143,
      "candidate": 143,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.31,
      "page_to": null
     }
@@ -6789,9 +6789,9 @@
     {
      "collection": "sui",
      "juan": 23,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.18,
      "page_to": null
     },
@@ -6825,9 +6825,9 @@
     {
      "collection": "sui",
      "juan": 27,
-     "page_from": null,
+     "page_from": 94,
      "candidate": 94,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.4,
      "page_to": null
     },
@@ -6858,9 +6858,9 @@
     {
      "collection": "sui",
      "juan": 30,
-     "page_from": null,
+     "page_from": 2,
      "candidate": 2,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.2,
      "page_to": null
     },
@@ -6885,45 +6885,45 @@
     {
      "collection": "sui",
      "juan": 33,
-     "page_from": null,
+     "page_from": 61,
      "candidate": 61,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.36,
      "page_to": null
     },
     {
      "collection": "sui",
      "juan": 34,
-     "page_from": null,
+     "page_from": 101,
      "candidate": 115,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.06,
      "page_to": null
     },
     {
      "collection": "sui",
      "juan": 35,
-     "page_from": null,
+     "page_from": 127,
      "candidate": null,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0,
      "page_to": null
     },
     {
      "collection": "sui",
      "juan": 36,
-     "page_from": null,
+     "page_from": 153,
      "candidate": 158,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0.12,
      "page_to": null
     },
     {
      "collection": "xtw",
      "juan": 1,
-     "page_from": null,
+     "page_from": 158,
      "candidate": null,
-     "confidence": "todo",
+     "confidence": "eye",
      "ocr_score": 0,
      "page_to": null
     }
