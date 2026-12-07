@@ -4018,6 +4018,76 @@
     }
    ],
    "mulu": []
+  },
+  "23": {
+   "pages": 180,
+   "juan": [
+    {
+     "collection": "hhan",
+     "juan": 90,
+     "page_from": 2,
+     "page_to": 21,
+     "confidence": "seen"
+    },
+    {
+     "collection": "hhan",
+     "juan": 91,
+     "page_from": 22,
+     "page_to": 35,
+     "confidence": "seen"
+    },
+    {
+     "collection": "hhan",
+     "juan": 92,
+     "page_from": 36,
+     "page_to": 59,
+     "confidence": "seen"
+    },
+    {
+     "collection": "hhan",
+     "juan": 93,
+     "page_from": 60,
+     "page_to": 83,
+     "confidence": "seen"
+    },
+    {
+     "collection": "hhan",
+     "juan": 94,
+     "page_from": 84,
+     "page_to": 105,
+     "confidence": "seen"
+    },
+    {
+     "collection": "hhan",
+     "juan": 95,
+     "page_from": 106,
+     "page_to": 113,
+     "confidence": "seen"
+    },
+    {
+     "collection": "hhan",
+     "juan": 96,
+     "page_from": 114,
+     "page_to": 135,
+     "confidence": "seen"
+    },
+    {
+     "collection": "hhan",
+     "juan": 97,
+     "page_from": 136,
+     "page_to": 157,
+     "confidence": "seen"
+    },
+    {
+     "collection": "hhan",
+     "juan": 98,
+     "page_from": 158,
+     "page_to": 179,
+     "confidence": "seen"
+    }
+   ],
+   "mulu": [],
+   "note": "2026-12-07 补页会话据 SSID 同册影像（与主套逐页同序）逐卷看卷题列定位；卷九十七首叶是 p136（p134 是卷九十六内页）；p180 封底"
   }
  }
 }
