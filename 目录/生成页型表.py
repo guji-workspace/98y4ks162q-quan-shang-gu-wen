@@ -92,6 +92,7 @@ for v in tab["vol"]:
 out = {
     "note": "页型表：每册按页段声明页型与标题符骨架。001 册为落样（目测）；其余册仅骨架。kind 含义见 目录/卷首与目录叶方案.md。cv 声明：zhiming、toc、paibei 都写 roster，blank/cover 写 cover，text 按正文切、无参校 no_ref（GM1 12-07 答复）。",
     "book_id": tab["book_id"],
+    "layout_rule": "roster 类叶（职名、總目、各種目錄首叶）列位＝版心＋12 正文列＋界行外的最右标题列＝14；按页写 expected_cols_pages（border_detect／column_geometry／border_detect_gate 三处同值）。001 实测 p34/p22 用 14（标题列切 8／2 格，版心列自动不当正文）；p10 用 13 或 14 皆可标题列对（14 时版心被当 roster 多切，版心非正文可忽略）。无标题列的叶（敘、凡例、总目续叶、目錄续叶）用正文列数。標題列只出现在每個件的首叶。",
     "heading_levels": ["卷", "作者", "篇"],
     "metrics": {"nonbody_kinds": ["cover", "blank", "paibei", "zhiming", "toc"], "body_kinds": ["text", "body", "afterword"], "note": "沿用史记 round-check --body：非正文＝cv 的 roster/table/cover；afterword 等落进 body 的另算"},
     "vols": vols,
