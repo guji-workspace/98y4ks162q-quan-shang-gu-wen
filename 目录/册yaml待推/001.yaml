@@ -16,6 +16,6 @@ page_kinds:
   roster: [3, 10, 11, 12, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40, 41]
   table_cols: {22: [14], 34: [14]}   # 版心列不当正文（GM1 12-07）
 params:
-  border_detect: {expected_cols_pages: {22: 14, 34: 14}}
+  border_detect: {expected_cols_pages: {22: 14, 34: 14}, hline_hints: {22: {top: 660}, 34: {top: 655}}}
   column_geometry: {expected_cols_pages: {22: 14, 34: 14}}
   border_detect_gate: {expected_cols_pages: {22: 14, 34: 14}}

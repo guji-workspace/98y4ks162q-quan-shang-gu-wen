@@ -8,3 +8,5 @@ raw_pattern: "{page}.png"
 page_kinds:
   cover: [1, 135]
   roster: [2, 3, 4]
+params:
+  border_detect: {hline_hints: {2: {top: 596}}}

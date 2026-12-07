@@ -4,6 +4,10 @@ title: 全上古三代秦漢三國六朝文 第5冊（CADAL08000475；全漢文�
 edition: keben
 raw_dir: data_full/005
 raw_pattern: "{page}.png"
+references:
+  - file: wikisource_vol/005.plain.txt
+    quality: best
+    label: 维基文库（整篇文本，非逐列）
 # 页型声明：目录/卷首与目录叶方案.md（12-07；001 目测定稿，其余为骨架，待逐页核）
 page_kinds:
   cover: [1, 164]
