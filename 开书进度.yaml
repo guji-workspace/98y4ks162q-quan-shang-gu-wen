@@ -6,6 +6,16 @@ approvals:   # 用户 2026-12-06 授权，范围只限本书
   - guji db push（进中心库）
   - book-text 提交与推送
   - 产物包上传
+  # 用户 2026-12-07 G0 开书确认「全部同意」（新书自动推进契约 G0 清单），范围只限本书：
+  - 底本 CADAL08 黃岡王氏刻本（Book 98y4ks162q）
+  - 书仓 code/ 出新版并打 tag、升钉到统一钉
+  - guji db push / db sync / events route
+  - 先行册产物包上传、新册首跑标 main、按流程 land（不含首次发站，G2 另问）
+  - 新书首次跑带 GUJI_ALLOW_NO_EVENTS=1
+  - 国内书影压缩与 COS 上传（只存储，不对外展示）
+  - book-text、book-index 提交/PR/合并（含首次直推 book-text dev）；书仓文档 PR 自审自合
+  - 自己书仓加 GitHub Actions 取原图
+  - 付费大模型单次 ≤30 美元
 steps:
   1a: {status: done, note: "Work/Book 已在 book-index；CADAL08 挂 Book 98y4ks162q（#3344）"}
   1b: {status: done, note: "2026-12-06 db init＋push：100 册配置（books/001–100，册号 3 位）与 config/book_defaults.yaml 进中心库，db status behind 0／unpushed 空；任务库不必手登记（job submit 按书仓 origin 自动补 ws_repo，书仓名 98y4ks162q-quan-shang-gu-wen）；cv 0.10.35＋manager 0.7.38（模型资源未取，开 1e 前再 guji model fetch）"}
