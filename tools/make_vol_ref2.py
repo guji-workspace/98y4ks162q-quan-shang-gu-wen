@@ -21,7 +21,7 @@ def cn(n):
     h, r = divmod(n, 100)
     s = CN[h] + "百"
     if r == 0: return s
-    if r < 10: return s + "零" + CN[r]
+    if r < 10: return s + CN[r]      # 维基文库文件名：卷一百一（不带零）
     return s + cn(r) if r >= 20 else s + "十" + (CN[r % 10] if r % 10 else "")
 
 DROP = {"footer", "PD-old", "PD", "碑標點", "碑标点", "textquality", "Header", "西漢作品", "秦朝作品", "東漢作品", "全上古三代秦漢三國六朝文"}
@@ -73,7 +73,11 @@ def template(body, depth):
     args = [expand(x, depth) for x in a[1:]]
     if name == "*": return "〔注：" + "|".join(args) + "〕"
     if name in ("YL", "sub", "box", "碑文"): return args[0] if args else ""
-    if name in ("?", "PUA"): return "□"
+    if name in ("?", "PUA", "？"): return "□"
+    if name in ("另", "校", "Y", "参", "quote"): return args[0] if args else ""
+    if name == "font": return "".join(x for x in args if "=" not in x or "【" in x or "，" in x)
+    if name == "~": return "〔注：" + "|".join(args) + "〕"
+    if name.startswith("#lst:") or name.endswith("作品") or name in ("gap", "header", "Album header", "Album Novel-f", "Textquality", "傳統漢字", "Unihan", "正體化", "reflist", "Collection header"): return ""
     if name == "!": return args[-1] if args else ""
     if name == "參": return args[0] if args else ""
     if name in DROP: return ""
@@ -121,6 +125,7 @@ def main():
             for j in range(s["juan_from"], s["juan_to"] + 1):
                 title = zh[s["zhong"]]; CUR_ZHONG = title
                 f = raw / title / f"卷{cn(j)}.txt"
+                if not f.exists(): f = raw / title / f"卷{j}.txt"        # 全三國文用阿拉伯数字
                 if not f.exists(): f = raw / title / "全卷.txt"
                 if not f.exists(): miss.append((title, j)); continue
                 parts.append(f"#卷 {title}卷{cn(j)}\n" + render(clean_text(f.read_text(encoding="utf-8")), title))
