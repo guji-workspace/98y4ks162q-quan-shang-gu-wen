@@ -1,0 +1,1223 @@
+[
+ {
+  "vol": "011",
+  "cadal": "CADAL08000481",
+  "page": 6,
+  "zhong": "全漢文",
+  "juan": 56,
+  "juan_title": "全漢文卷五十六",
+  "leaf": 3,
+  "side": "a",
+  "reason": "为 CADAL 缺页占位或近空白",
+  "src_set": "SSID",
+  "src_file": "SSID-12341208 全上古三代秦漢三國六朝文 漢文 卷56-63.pdf",
+  "src_page": 6,
+  "frame_scale": [
+   2.2702,
+   2.1304
+  ],
+  "frame_offset": [
+   125,
+   -842
+  ],
+  "canvas": [
+   4236,
+   6000
+  ],
+  "table_rev": "r002",
+  "page_sha256": "af033d45ade5de23c20ede6513ad486a8b6b42e3b34c320bc445de6f31e1febf",
+  "src_leaf": "s2:SSID-12341208_0006.jpg",
+  "patched_size": [
+   4236,
+   6000
+  ]
+ },
+ {
+  "vol": "011",
+  "cadal": "CADAL08000481",
+  "page": 9,
+  "zhong": "全漢文",
+  "juan": 56,
+  "juan_title": "全漢文卷五十六",
+  "leaf": 4,
+  "side": "b",
+  "reason": "为 CADAL 缺页占位或近空白",
+  "src_set": "SSID",
+  "src_file": "SSID-12341208 全上古三代秦漢三國六朝文 漢文 卷56-63.pdf",
+  "src_page": 9,
+  "frame_scale": [
+   2.2699,
+   2.1315
+  ],
+  "frame_offset": [
+   -182,
+   -890
+  ],
+  "canvas": [
+   4236,
+   6000
+  ],
+  "table_rev": "r002",
+  "page_sha256": "f574cbac0fb9dacc39e92f9d0e56d8fbccc27cf40860bbedb5f93d2fa7ecbcfb",
+  "src_leaf": "s2:SSID-12341208_0009.jpg",
+  "patched_size": [
+   4236,
+   6000
+  ]
+ },
+ {
+  "vol": "011",
+  "cadal": "CADAL08000481",
+  "page": 14,
+  "zhong": "全漢文",
+  "juan": 56,
+  "juan_title": "全漢文卷五十六",
+  "leaf": 7,
+  "side": "a",
+  "reason": "为 CADAL 缺页占位或近空白",
+  "src_set": "SSID",
+  "src_file": "SSID-12341208 全上古三代秦漢三國六朝文 漢文 卷56-63.pdf",
+  "src_page": 14,
+  "frame_scale": [
+   2.276,
+   2.1571
+  ],
+  "frame_offset": [
+   74,
+   -905
+  ],
+  "canvas": [
+   4236,
+   6000
+  ],
+  "table_rev": "r002",
+  "page_sha256": "e58f1232f392c63ab0dd9ac957fac7d9c49845587dcc88082f0636bd64630fb0",
+  "src_leaf": "s2:SSID-12341208_0014.jpg",
+  "patched_size": [
+   4236,
+   6000
+  ]
+ },
+ {
+  "vol": "011",
+  "cadal": "CADAL08000481",
+  "page": 19,
+  "zhong": "全漢文",
+  "juan": 56,
+  "juan_title": "全漢文卷五十六",
+  "leaf": 9,
+  "side": "b",
+  "reason": "为 CADAL 缺页占位或近空白",
+  "src_set": "SSID",
+  "src_file": "SSID-12341208 全上古三代秦漢三國六朝文 漢文 卷56-63.pdf",
+  "src_page": 19,
+  "frame_scale": [
+   2.1476,
+   2.1564
+  ],
+  "frame_offset": [
+   -126,
+   -974
+  ],
+  "canvas": [
+   4236,
+   6000
+  ],
+  "table_rev": "r002",
+  "page_sha256": "c4c7abec4cebe5513cba504a02b5fe7d66e543e16e357b5f614f2f04b4d8ca72",
+  "src_leaf": "s2:SSID-12341208_0019.jpg",
+  "patched_size": [
+   4236,
+   6000
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 4,
+  "zhong": "全後漢文",
+  "juan": 90,
+  "juan_title": "全後漢文卷九十",
+  "leaf": 2,
+  "side": "a",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 4,
+  "frame_scale": [
+   4.3527,
+   4.013
+  ],
+  "frame_offset": [
+   191,
+   -514
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "c433593f24dcae8b0ae45e7643b217afa148c36e6dd787faf3d2c136ca0b586f",
+  "src_leaf": "s2:SSID-12341220_0004.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 5,
+  "zhong": "全後漢文",
+  "juan": 90,
+  "juan_title": "全後漢文卷九十",
+  "leaf": 2,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 5,
+  "frame_scale": [
+   4.3067,
+   4.0289
+  ],
+  "frame_offset": [
+   274,
+   -487
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "06557db513ebbb4a2679182bc6d2a7701dd478dc5137d0829f45b4273ce0ff3e",
+  "src_leaf": "s2:SSID-12341220_0005.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 9,
+  "zhong": "全後漢文",
+  "juan": 90,
+  "juan_title": "全後漢文卷九十",
+  "leaf": 4,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 9,
+  "frame_scale": [
+   4.3998,
+   3.9959
+  ],
+  "frame_offset": [
+   -87,
+   -478
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "9596dadd2b1f186221bbc9d1e3eb10fd5b4cf0e794ab82992f5ebed240234011",
+  "src_leaf": "s2:SSID-12341220_0009.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 10,
+  "zhong": "全後漢文",
+  "juan": 90,
+  "juan_title": "全後漢文卷九十",
+  "leaf": 5,
+  "side": "a",
+  "reason": "为 CADAL 缺页占位或近空白",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 10,
+  "frame_scale": [
+   4.2549,
+   4.0364
+  ],
+  "frame_offset": [
+   295,
+   -509
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "e9a615265b9d38ce6b57562ea86cc50efd2598c79d984e55436458c89330c006",
+  "src_leaf": "s2:SSID-12341220_0010.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 12,
+  "zhong": "全後漢文",
+  "juan": 90,
+  "juan_title": "全後漢文卷九十",
+  "leaf": 6,
+  "side": "a",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 12,
+  "frame_scale": [
+   5.102,
+   4.033
+  ],
+  "frame_offset": [
+   -434,
+   -520
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "8a674807c41eeec7c906181e8b65281e5fd8d8e950393e9801eab674e40121aa",
+  "src_leaf": "s2:SSID-12341220_0012.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 14,
+  "zhong": "全後漢文",
+  "juan": 90,
+  "juan_title": "全後漢文卷九十",
+  "leaf": 7,
+  "side": "a",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 14,
+  "frame_scale": [
+   4.3251,
+   4.0532
+  ],
+  "frame_offset": [
+   206,
+   -530
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "be1a34aa053ad9a7c00549d9c502b37bed4f44d849f36798435b262367f27d78",
+  "src_leaf": "s2:SSID-12341220_0014.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 15,
+  "zhong": "全後漢文",
+  "juan": 90,
+  "juan_title": "全後漢文卷九十",
+  "leaf": 7,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 15,
+  "frame_scale": [
+   3.9568,
+   4.0558
+  ],
+  "frame_offset": [
+   336,
+   -572
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "b7d6dfcdb26d202f40d23be54e3eac7b139f1dc56f23ba28ca82ab04e9a8f4a7",
+  "src_leaf": "s2:SSID-12341220_0015.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 17,
+  "zhong": "全後漢文",
+  "juan": 90,
+  "juan_title": "全後漢文卷九十",
+  "leaf": 8,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 17,
+  "frame_scale": [
+   3.9343,
+   4.0762
+  ],
+  "frame_offset": [
+   348,
+   -607
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "65df340a6d60fb882b42275e9bc1b4be798ddf32a8aa3823f36759dba70e9615",
+  "src_leaf": "s2:SSID-12341220_0017.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 55,
+  "zhong": "全後漢文",
+  "juan": 92,
+  "juan_title": "全後漢文卷九十二",
+  "leaf": 10,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 55,
+  "frame_scale": [
+   4.4055,
+   4.0223
+  ],
+  "frame_offset": [
+   -96,
+   -530
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "e32574e62c6cc0c511a422648825146e8b4c4bbd38c662b3905a1b7b7a2ec628",
+  "src_leaf": "s2:SSID-12341220_0055.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 57,
+  "zhong": "全後漢文",
+  "juan": 92,
+  "juan_title": "全後漢文卷九十二",
+  "leaf": 11,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 57,
+  "frame_scale": [
+   4.3776,
+   4.0491
+  ],
+  "frame_offset": [
+   -79,
+   -574
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "447d1f135e06ca9eb0e3fee107cea3689fe219a3e4f6fe0685f9892e60e5f8f2",
+  "src_leaf": "s2:SSID-12341220_0057.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 62,
+  "zhong": "全後漢文",
+  "juan": 93,
+  "juan_title": "全後漢文卷九十三",
+  "leaf": 2,
+  "side": "a",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 62,
+  "frame_scale": [
+   4.3416,
+   4.013
+  ],
+  "frame_offset": [
+   192,
+   -486
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "829cf9c9ec23f3dbd5ed3e8d73f8a59197c42f9f5c22c6002a5ee3d579915724",
+  "src_leaf": "s2:SSID-12341220_0062.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 63,
+  "zhong": "全後漢文",
+  "juan": 93,
+  "juan_title": "全後漢文卷九十三",
+  "leaf": 2,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 63,
+  "frame_scale": [
+   4.3887,
+   4.0123
+  ],
+  "frame_offset": [
+   -68,
+   -511
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "ca28d9126b9b19653acebce2737575fa38956db0d0868157737daa2b7caaeed1",
+  "src_leaf": "s2:SSID-12341220_0063.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 65,
+  "zhong": "全後漢文",
+  "juan": 93,
+  "juan_title": "全後漢文卷九十三",
+  "leaf": 3,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 65,
+  "frame_scale": [
+   4.3887,
+   4.0024
+  ],
+  "frame_offset": [
+   -72,
+   -480
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "d9dce36d09818330c81db79d8cded819dba03a3b8d5971752cda3b73742c4e8c",
+  "src_leaf": "s2:SSID-12341220_0065.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 121,
+  "zhong": "全後漢文",
+  "juan": 96,
+  "juan_title": "全後漢文卷九十六",
+  "leaf": 4,
+  "side": "b",
+  "reason": "为 CADAL 缺页占位或近空白",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 121,
+  "frame_scale": [
+   3.8971,
+   3.9897
+  ],
+  "frame_offset": [
+   320,
+   -511
+  ],
+  "canvas": [
+   4236,
+   6000
+  ],
+  "table_rev": "r001",
+  "page_sha256": "23863fe6121c5d2b2a57e5a21e86fcf543f58f690ca4cb906027e0618c857a14",
+  "src_leaf": "s2:SSID-12341220_0121.jpg",
+  "patched_size": [
+   4236,
+   6000
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 122,
+  "zhong": "全後漢文",
+  "juan": 96,
+  "juan_title": "全後漢文卷九十六",
+  "leaf": 5,
+  "side": "a",
+  "reason": "为 CADAL 缺页占位或近空白",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 122,
+  "frame_scale": [
+   4.1955,
+   3.9872
+  ],
+  "frame_offset": [
+   282,
+   -494
+  ],
+  "canvas": [
+   4236,
+   6000
+  ],
+  "table_rev": "r001",
+  "page_sha256": "acebb72a15b87052c0fd8c614bafa6ceaf4efa2b448ef2af4f2acd9c33394fff",
+  "src_leaf": "s2:SSID-12341220_0122.jpg",
+  "patched_size": [
+   4236,
+   6000
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 126,
+  "zhong": "全後漢文",
+  "juan": 96,
+  "juan_title": "全後漢文卷九十六",
+  "leaf": 7,
+  "side": "a",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 126,
+  "frame_scale": [
+   4.2978,
+   4.0942
+  ],
+  "frame_offset": [
+   203,
+   -563
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "9c80e08c9fb3b45a199d1a11d9748757d430f6734cecb1880b9891d746c5e623",
+  "src_leaf": "s2:SSID-12341220_0126.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 129,
+  "zhong": "全後漢文",
+  "juan": 96,
+  "juan_title": "全後漢文卷九十六",
+  "leaf": 8,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 129,
+  "frame_scale": [
+   4.6234,
+   4.0356
+  ],
+  "frame_offset": [
+   -112,
+   -526
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "8632b1eca5d0a7b7ec1877d594741eeafce1c0c6aef860d243aa6ece60481c9f",
+  "src_leaf": "s2:SSID-12341220_0129.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 143,
+  "zhong": "全後漢文",
+  "juan": 97,
+  "juan_title": "全後漢文卷九十七",
+  "leaf": 4,
+  "side": "b",
+  "reason": "为 CADAL 缺页占位或近空白",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 143,
+  "frame_scale": [
+   4.3329,
+   3.9766
+  ],
+  "frame_offset": [
+   -80,
+   -495
+  ],
+  "canvas": [
+   4236,
+   6000
+  ],
+  "table_rev": "r001",
+  "page_sha256": "0916daa37a2c7dbee2d1ee741ed2889118a1d8560e153ece3e9383eb419e5e8a",
+  "src_leaf": "s2:SSID-12341220_0143.jpg",
+  "patched_size": [
+   4236,
+   6000
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 145,
+  "zhong": "全後漢文",
+  "juan": 97,
+  "juan_title": "全後漢文卷九十七",
+  "leaf": 5,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 145,
+  "frame_scale": [
+   4.28,
+   4.0558
+  ],
+  "frame_offset": [
+   -75,
+   -568
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "2afeaef51ba36be6abc41d1ed21231c01bd6a44448668ce2736732a0f3be131b",
+  "src_leaf": "s2:SSID-12341220_0145.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 147,
+  "zhong": "全後漢文",
+  "juan": 97,
+  "juan_title": "全後漢文卷九十七",
+  "leaf": 6,
+  "side": "b",
+  "reason": "为 CADAL 缺页占位或近空白",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 147,
+  "frame_scale": [
+   4.3164,
+   3.9667
+  ],
+  "frame_offset": [
+   -39,
+   -457
+  ],
+  "canvas": [
+   4236,
+   6000
+  ],
+  "table_rev": "r001",
+  "page_sha256": "2876bb6251b3b75fc733d0aef733ea6b8b34558d4b05a7c7a897a77f70c170cd",
+  "src_leaf": "s2:SSID-12341220_0147.jpg",
+  "patched_size": [
+   4236,
+   6000
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 148,
+  "zhong": "全後漢文",
+  "juan": 97,
+  "juan_title": "全後漢文卷九十七",
+  "leaf": 7,
+  "side": "a",
+  "reason": "为 CADAL 缺页占位或近空白",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 148,
+  "frame_scale": [
+   4.2593,
+   3.9609
+  ],
+  "frame_offset": [
+   225,
+   -430
+  ],
+  "canvas": [
+   4236,
+   6000
+  ],
+  "table_rev": "r001",
+  "page_sha256": "74bc19b7757cecb083c621afa2add098b3fe70f123f64efdef014ef9ce3454b5",
+  "src_leaf": "s2:SSID-12341220_0148.jpg",
+  "patched_size": [
+   4236,
+   6000
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 150,
+  "zhong": "全後漢文",
+  "juan": 97,
+  "juan_title": "全後漢文卷九十七",
+  "leaf": 8,
+  "side": "a",
+  "reason": "为 CADAL 缺页占位或近空白",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 150,
+  "frame_scale": [
+   4.1902,
+   3.9544
+  ],
+  "frame_offset": [
+   278,
+   -441
+  ],
+  "canvas": [
+   4236,
+   6000
+  ],
+  "table_rev": "r001",
+  "page_sha256": "e7a7735c072b5bbfb60950c1a53699d50fa811325884a8463de5e7f0b6e1f073",
+  "src_leaf": "s2:SSID-12341220_0150.jpg",
+  "patched_size": [
+   4236,
+   6000
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 151,
+  "zhong": "全後漢文",
+  "juan": 97,
+  "juan_title": "全後漢文卷九十七",
+  "leaf": 8,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 151,
+  "frame_scale": [
+   4.3776,
+   4.009
+  ],
+  "frame_offset": [
+   -93,
+   -482
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "1af5c1d8c9a02e938aa7266a7bcad7c42271a523cba99d3af0b7b5f2ccb57338",
+  "src_leaf": "s2:SSID-12341220_0151.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 153,
+  "zhong": "全後漢文",
+  "juan": 97,
+  "juan_title": "全後漢文卷九十七",
+  "leaf": 9,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 153,
+  "frame_scale": [
+   4.2642,
+   4.0457
+  ],
+  "frame_offset": [
+   -94,
+   -577
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "c23bb90122d7b2df21baba561b6fe171062d60b97b891108c712409265b23f5c",
+  "src_leaf": "s2:SSID-12341220_0153.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 154,
+  "zhong": "全後漢文",
+  "juan": 97,
+  "juan_title": "全後漢文卷九十七",
+  "leaf": 10,
+  "side": "a",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 154,
+  "frame_scale": [
+   4.2076,
+   4.0702
+  ],
+  "frame_offset": [
+   301,
+   -564
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "e3c043ed463d7962fc2a1ff02c183daef9f20a3ab78fd27f276dfb695367e2d4",
+  "src_leaf": "s2:SSID-12341220_0154.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 155,
+  "zhong": "全後漢文",
+  "juan": 97,
+  "juan_title": "全後漢文卷九十七",
+  "leaf": 10,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 155,
+  "frame_scale": [
+   3.9433,
+   4.0899
+  ],
+  "frame_offset": [
+   257,
+   -616
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "cfba4e900e2064df89883a82c638135e892d4f044c89feefa4cf6892fdafdb3c",
+  "src_leaf": "s2:SSID-12341220_0155.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 159,
+  "zhong": "全後漢文",
+  "juan": 98,
+  "juan_title": "全後漢文卷九十八",
+  "leaf": 1,
+  "side": "b",
+  "reason": "为 CADAL 缺页占位或近空白",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 159,
+  "frame_scale": [
+   3.9842,
+   4.0123
+  ],
+  "frame_offset": [
+   271,
+   -535
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "b625e098ec4bcaf1105a371e1b00da71ad5b36269c087a24f1faef1e0d6c699e",
+  "src_leaf": "s2:SSID-12341220_0159.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 160,
+  "zhong": "全後漢文",
+  "juan": 98,
+  "juan_title": "全後漢文卷九十八",
+  "leaf": 2,
+  "side": "a",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 160,
+  "frame_scale": [
+   4.2978,
+   4.023
+  ],
+  "frame_offset": [
+   242,
+   -529
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "0192d72730136b300cf632c328e1154d192583411276ec9b63153a142afee6d8",
+  "src_leaf": "s2:SSID-12341220_0160.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "023",
+  "cadal": "CADAL08000493",
+  "page": 161,
+  "zhong": "全後漢文",
+  "juan": 98,
+  "juan_title": "全後漢文卷九十八",
+  "leaf": 2,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341220 全上古三代秦漢三國六朝文 後漢 卷90-98.pdf",
+  "src_page": 161,
+  "frame_scale": [
+   4.3831,
+   4.0457
+  ],
+  "frame_offset": [
+   -89,
+   -529
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "90c7e553eb079b9fab3b8f4e2d453e43638054a11b9ba8478e643b1d449c630a",
+  "src_leaf": "s2:SSID-12341220_0161.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "025",
+  "cadal": "CADAL08000495",
+  "page": 17,
+  "zhong": "全三國文",
+  "juan": 1,
+  "juan_title": "全三國文卷一",
+  "leaf": 1,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341222 全上古三代秦漢三國六朝文 全三國 卷1-7.pdf",
+  "src_page": 17,
+  "frame_scale": [
+   4.5487,
+   4.0737
+  ],
+  "frame_offset": [
+   272,
+   -587
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "3c2ce9ecce33456f0e3bd9c4e8fadea6416ef3468ee3c56e93e0a5a5d04bfcc1",
+  "src_leaf": "s2:SSID-12341222_0017.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "028",
+  "cadal": "CADAL08000498",
+  "page": 9,
+  "zhong": "全三國文",
+  "juan": 23,
+  "juan_title": "全三國文卷二十三",
+  "leaf": 4,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341225 全上古三代秦漢三國六朝文 全三國 卷23-29.pdf",
+  "src_page": 9,
+  "frame_scale": [
+   4.0621,
+   3.8431
+  ],
+  "frame_offset": [
+   -76,
+   -467
+  ],
+  "canvas": [
+   3953,
+   5859
+  ],
+  "table_rev": "r001",
+  "page_sha256": "176414d40d026820db8b1e189c5429eeaf01ab7f8b12c4748b896b46066d2600",
+  "src_leaf": "s2:SSID-12341225_0009.jpg",
+  "patched_size": [
+   3953,
+   5859
+  ]
+ },
+ {
+  "vol": "028",
+  "cadal": "CADAL08000498",
+  "page": 61,
+  "zhong": "全三國文",
+  "juan": 25,
+  "juan_title": "全三國文卷二十五",
+  "leaf": 7,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341225 全上古三代秦漢三國六朝文 全三國 卷23-29.pdf",
+  "src_page": 61,
+  "frame_scale": [
+   4.3156,
+   4.0304
+  ],
+  "frame_offset": [
+   -104,
+   -548
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "f83b5d52184da796f3884b251657211585be270e9c31cbbec2925d74b3a545c2",
+  "src_leaf": "s2:SSID-12341225_0061.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ },
+ {
+  "vol": "028",
+  "cadal": "CADAL08000498",
+  "page": 93,
+  "zhong": "全三國文",
+  "juan": 26,
+  "juan_title": "全三國文卷二十六",
+  "leaf": 10,
+  "side": "b",
+  "reason": "解码失败（文件损坏）",
+  "src_set": "SSID",
+  "src_file": "SSID-12341225 全上古三代秦漢三國六朝文 全三國 卷23-29.pdf",
+  "src_page": 93,
+  "frame_scale": [
+   3.947,
+   4.071
+  ],
+  "frame_offset": [
+   258,
+   -593
+  ],
+  "canvas": [
+   4296,
+   6064
+  ],
+  "table_rev": "r001",
+  "page_sha256": "b20bbf4622bc1bcb97ad235ddbbf4797c81c144179112ddb2d61b7b392e417ef",
+  "src_leaf": "s2:SSID-12341225_0093.jpg",
+  "patched_size": [
+   4296,
+   6064
+  ]
+ }
+]
