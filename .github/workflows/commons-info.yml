@@ -6,6 +6,9 @@ on:
       ids:
         description: "CADAL08 册号后三位，逗号分隔（473–570）"
         default: "473"
+      titles:
+        description: "另查的 Commons 文件名（不带 File:），竖线 | 分隔；结果键为文件名"
+        default: ""
 jobs:
   info:
     runs-on: ubuntu-latest
@@ -14,6 +17,7 @@ jobs:
       - name: query
         env:
           IDS: ${{ inputs.ids }}
+          TITLES: ${{ inputs.titles }}
         run: |
           mkdir -p rep
           python3 - <<'PY'
@@ -21,9 +25,9 @@ jobs:
           UA = "guji-sgw-fetch/1.0 (https://github.com/guji-workspace)"
           titles = json.load(open("目录/cadal08-commons-titles.json"))
           out = {}
-          for v in os.environ["IDS"].split(","):
-              v = v.strip()
-              t = "File:" + titles[v]
+          todo = [(v.strip(), "File:" + titles[v.strip()]) for v in os.environ["IDS"].split(",") if v.strip()]
+          todo += [(t.strip(), "File:" + t.strip()) for t in os.environ.get("TITLES", "").split("|") if t.strip()]
+          for v, t in todo:
               q = urllib.parse.urlencode({"action": "query", "format": "json", "formatversion": 2, "titles": t,
                                           "prop": "imageinfo", "iiprop": "url|sha1|size|timestamp"})
               for i in range(6):
