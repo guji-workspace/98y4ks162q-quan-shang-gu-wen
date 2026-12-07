@@ -1,0 +1,546 @@
+{
+ "note": "卷首叶表（003–012 册，2026-12-07 定位）：page_from＝卷首叶（卷题行所在叶，cv 页号＝半叶，1 起）。方法：版面特征（右端卷题列短、其下空）取候选 → 卷题列 OCR（tesseract chi_tra_vert）对册级语料卷题 → 逐卷看图核对卷题（全部 77 卷已看图确认，卷题可读）。page_to＝下一卷首叶−1，含卷末半空叶；末卷到末叶（009 册末叶 p165，p166–167 黑封底；003 卷十六止 p113，其后 p114–115 全秦文目錄）；mulu＝種目錄叶。001、002、013 起另做。",
+ "book_id": "98y4ks162q",
+ "vols": {
+  "3": {
+   "pages": 148,
+   "juan": [
+    {
+     "collection": "shang",
+     "juan": 12,
+     "page_from": 2,
+     "page_to": 23
+    },
+    {
+     "collection": "shang",
+     "juan": 13,
+     "page_from": 24,
+     "page_to": 51
+    },
+    {
+     "collection": "shang",
+     "juan": 14,
+     "page_from": 52,
+     "page_to": 67
+    },
+    {
+     "collection": "shang",
+     "juan": 15,
+     "page_from": 68,
+     "page_to": 89
+    },
+    {
+     "collection": "shang",
+     "juan": 16,
+     "page_from": 90,
+     "page_to": 113
+    },
+    {
+     "collection": "qin",
+     "juan": 1,
+     "page_from": 116,
+     "page_to": 147
+    }
+   ],
+   "mulu": [
+    {
+     "collection": "qin",
+     "page_from": 114,
+     "page_to": 115
+    }
+   ]
+  },
+  "4": {
+   "pages": 166,
+   "juan": [
+    {
+     "collection": "han",
+     "juan": 1,
+     "page_from": 16,
+     "page_to": 39
+    },
+    {
+     "collection": "han",
+     "juan": 2,
+     "page_from": 40,
+     "page_to": 59
+    },
+    {
+     "collection": "han",
+     "juan": 3,
+     "page_from": 60,
+     "page_to": 79
+    },
+    {
+     "collection": "han",
+     "juan": 4,
+     "page_from": 80,
+     "page_to": 105
+    },
+    {
+     "collection": "han",
+     "juan": 5,
+     "page_from": 106,
+     "page_to": 121
+    },
+    {
+     "collection": "han",
+     "juan": 6,
+     "page_from": 122,
+     "page_to": 141
+    },
+    {
+     "collection": "han",
+     "juan": 7,
+     "page_from": 142,
+     "page_to": 165
+    }
+   ],
+   "mulu": [
+    {
+     "collection": "han",
+     "page_from": 2,
+     "page_to": 15
+    }
+   ]
+  },
+  "5": {
+   "pages": 164,
+   "juan": [
+    {
+     "collection": "han",
+     "juan": 8,
+     "page_from": 2,
+     "page_to": 27
+    },
+    {
+     "collection": "han",
+     "juan": 9,
+     "page_from": 28,
+     "page_to": 45
+    },
+    {
+     "collection": "han",
+     "juan": 10,
+     "page_from": 46,
+     "page_to": 63
+    },
+    {
+     "collection": "han",
+     "juan": 11,
+     "page_from": 64,
+     "page_to": 83
+    },
+    {
+     "collection": "han",
+     "juan": 12,
+     "page_from": 84,
+     "page_to": 103
+    },
+    {
+     "collection": "han",
+     "juan": 13,
+     "page_from": 104,
+     "page_to": 135
+    },
+    {
+     "collection": "han",
+     "juan": 14,
+     "page_from": 136,
+     "page_to": 163
+    }
+   ],
+   "mulu": []
+  },
+  "6": {
+   "pages": 166,
+   "juan": [
+    {
+     "collection": "han",
+     "juan": 15,
+     "page_from": 2,
+     "page_to": 27
+    },
+    {
+     "collection": "han",
+     "juan": 16,
+     "page_from": 28,
+     "page_to": 49
+    },
+    {
+     "collection": "han",
+     "juan": 17,
+     "page_from": 50,
+     "page_to": 69
+    },
+    {
+     "collection": "han",
+     "juan": 18,
+     "page_from": 70,
+     "page_to": 89
+    },
+    {
+     "collection": "han",
+     "juan": 19,
+     "page_from": 90,
+     "page_to": 111
+    },
+    {
+     "collection": "han",
+     "juan": 20,
+     "page_from": 112,
+     "page_to": 129
+    },
+    {
+     "collection": "han",
+     "juan": 21,
+     "page_from": 130,
+     "page_to": 145
+    },
+    {
+     "collection": "han",
+     "juan": 22,
+     "page_from": 146,
+     "page_to": 165
+    }
+   ],
+   "mulu": []
+  },
+  "7": {
+   "pages": 176,
+   "juan": [
+    {
+     "collection": "han",
+     "juan": 23,
+     "page_from": 2,
+     "page_to": 23
+    },
+    {
+     "collection": "han",
+     "juan": 24,
+     "page_from": 24,
+     "page_to": 45
+    },
+    {
+     "collection": "han",
+     "juan": 25,
+     "page_from": 46,
+     "page_to": 71
+    },
+    {
+     "collection": "han",
+     "juan": 26,
+     "page_from": 72,
+     "page_to": 93
+    },
+    {
+     "collection": "han",
+     "juan": 27,
+     "page_from": 94,
+     "page_to": 111
+    },
+    {
+     "collection": "han",
+     "juan": 28,
+     "page_from": 112,
+     "page_to": 129
+    },
+    {
+     "collection": "han",
+     "juan": 29,
+     "page_from": 130,
+     "page_to": 153
+    },
+    {
+     "collection": "han",
+     "juan": 30,
+     "page_from": 154,
+     "page_to": 175
+    }
+   ],
+   "mulu": []
+  },
+  "8": {
+   "pages": 170,
+   "juan": [
+    {
+     "collection": "han",
+     "juan": 31,
+     "page_from": 2,
+     "page_to": 21
+    },
+    {
+     "collection": "han",
+     "juan": 32,
+     "page_from": 22,
+     "page_to": 43
+    },
+    {
+     "collection": "han",
+     "juan": 33,
+     "page_from": 44,
+     "page_to": 67
+    },
+    {
+     "collection": "han",
+     "juan": 34,
+     "page_from": 68,
+     "page_to": 93
+    },
+    {
+     "collection": "han",
+     "juan": 35,
+     "page_from": 94,
+     "page_to": 109
+    },
+    {
+     "collection": "han",
+     "juan": 36,
+     "page_from": 110,
+     "page_to": 133
+    },
+    {
+     "collection": "han",
+     "juan": 37,
+     "page_from": 134,
+     "page_to": 153
+    },
+    {
+     "collection": "han",
+     "juan": 38,
+     "page_from": 154,
+     "page_to": 169
+    }
+   ],
+   "mulu": []
+  },
+  "9": {
+   "pages": 167,
+   "juan": [
+    {
+     "collection": "han",
+     "juan": 39,
+     "page_from": 2,
+     "page_to": 23
+    },
+    {
+     "collection": "han",
+     "juan": 40,
+     "page_from": 24,
+     "page_to": 43
+    },
+    {
+     "collection": "han",
+     "juan": 41,
+     "page_from": 44,
+     "page_to": 57
+    },
+    {
+     "collection": "han",
+     "juan": 42,
+     "page_from": 58,
+     "page_to": 85
+    },
+    {
+     "collection": "han",
+     "juan": 43,
+     "page_from": 86,
+     "page_to": 107
+    },
+    {
+     "collection": "han",
+     "juan": 44,
+     "page_from": 108,
+     "page_to": 127
+    },
+    {
+     "collection": "han",
+     "juan": 45,
+     "page_from": 128,
+     "page_to": 145
+    },
+    {
+     "collection": "han",
+     "juan": 46,
+     "page_from": 146,
+     "page_to": 165
+    }
+   ],
+   "mulu": []
+  },
+  "10": {
+   "pages": 180,
+   "juan": [
+    {
+     "collection": "han",
+     "juan": 47,
+     "page_from": 2,
+     "page_to": 19
+    },
+    {
+     "collection": "han",
+     "juan": 48,
+     "page_from": 20,
+     "page_to": 39
+    },
+    {
+     "collection": "han",
+     "juan": 49,
+     "page_from": 40,
+     "page_to": 61
+    },
+    {
+     "collection": "han",
+     "juan": 50,
+     "page_from": 62,
+     "page_to": 79
+    },
+    {
+     "collection": "han",
+     "juan": 51,
+     "page_from": 80,
+     "page_to": 97
+    },
+    {
+     "collection": "han",
+     "juan": 52,
+     "page_from": 98,
+     "page_to": 117
+    },
+    {
+     "collection": "han",
+     "juan": 53,
+     "page_from": 118,
+     "page_to": 137
+    },
+    {
+     "collection": "han",
+     "juan": 54,
+     "page_from": 138,
+     "page_to": 159
+    },
+    {
+     "collection": "han",
+     "juan": 55,
+     "page_from": 160,
+     "page_to": 179
+    }
+   ],
+   "mulu": []
+  },
+  "11": {
+   "pages": 162,
+   "juan": [
+    {
+     "collection": "han",
+     "juan": 56,
+     "page_from": 2,
+     "page_to": 23
+    },
+    {
+     "collection": "han",
+     "juan": 57,
+     "page_from": 24,
+     "page_to": 51
+    },
+    {
+     "collection": "han",
+     "juan": 58,
+     "page_from": 52,
+     "page_to": 69
+    },
+    {
+     "collection": "han",
+     "juan": 59,
+     "page_from": 70,
+     "page_to": 91
+    },
+    {
+     "collection": "han",
+     "juan": 60,
+     "page_from": 92,
+     "page_to": 113
+    },
+    {
+     "collection": "han",
+     "juan": 61,
+     "page_from": 114,
+     "page_to": 131
+    },
+    {
+     "collection": "han",
+     "juan": 62,
+     "page_from": 132,
+     "page_to": 147
+    },
+    {
+     "collection": "han",
+     "juan": 63,
+     "page_from": 148,
+     "page_to": 161
+    }
+   ],
+   "mulu": []
+  },
+  "12": {
+   "pages": 179,
+   "juan": [
+    {
+     "collection": "hhan",
+     "juan": 1,
+     "page_from": 21,
+     "page_to": 41
+    },
+    {
+     "collection": "hhan",
+     "juan": 2,
+     "page_from": 42,
+     "page_to": 59
+    },
+    {
+     "collection": "hhan",
+     "juan": 3,
+     "page_from": 60,
+     "page_to": 80
+    },
+    {
+     "collection": "hhan",
+     "juan": 4,
+     "page_from": 81,
+     "page_to": 96
+    },
+    {
+     "collection": "hhan",
+     "juan": 5,
+     "page_from": 97,
+     "page_to": 112
+    },
+    {
+     "collection": "hhan",
+     "juan": 6,
+     "page_from": 113,
+     "page_to": 140
+    },
+    {
+     "collection": "hhan",
+     "juan": 7,
+     "page_from": 141,
+     "page_to": 162
+    },
+    {
+     "collection": "hhan",
+     "juan": 8,
+     "page_from": 163,
+     "page_to": 178
+    }
+   ],
+   "mulu": [
+    {
+     "collection": "hhan",
+     "page_from": 2,
+     "page_to": 20
+    }
+   ]
+  }
+ }
+}
