@@ -1,0 +1,5 @@
+{
+  "permissions": {
+    "allow": ["Bash(bookget fetch:*)", "Bash(gh api:*)"]
+  }
+}
