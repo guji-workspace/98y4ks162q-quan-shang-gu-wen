@@ -1,0 +1,3627 @@
+{
+ "note": "页型表：每册按页段声明页型与标题符骨架。001 册为落样（目测）；其余册仅骨架。kind 含义见 目录/卷首与目录叶方案.md。公共规格依赖：cv 的 page_kinds 目前只有 roster/table/cover，zhiming→roster、toc→roster、text/body→正文、blank/paibei→cover 或 roster，见方案 §三。",
+ "book_id": "98y4ks162q",
+ "heading_levels": [
+  "部",
+  "卷",
+  "作者",
+  "篇"
+ ],
+ "vols": [
+  {
+   "vol": 1,
+   "pages": 176,
+   "status": "目测定稿（待钉位再核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣（題簽「第壹類共三冊／上古三代文 卷一至五」）"
+    },
+    {
+     "pages": [
+      2,
+      2
+     ],
+     "kind": "cover",
+     "label": "篆書扉页（total 书名）"
+    },
+    {
+     "pages": [
+      3,
+      3
+     ],
+     "kind": "paibei",
+     "label": "牌记「光緒戊子季春黃岡王氏栞記」"
+    },
+    {
+     "pages": [
+      4,
+      6
+     ],
+     "kind": "text",
+     "label": "敘（義甯陳寶箴）"
+    },
+    {
+     "pages": [
+      7,
+      7
+     ],
+     "kind": "blank",
+     "label": ""
+    },
+    {
+     "pages": [
+      8,
+      9
+     ],
+     "kind": "text",
+     "label": "敘（黃岡王毓藻，光緒十九年）"
+    },
+    {
+     "pages": [
+      10,
+      12
+     ],
+     "kind": "zhiming",
+     "label": "刊全上古三代秦漢三國六朝文提調收掌校各銜名"
+    },
+    {
+     "pages": [
+      13,
+      13
+     ],
+     "kind": "blank",
+     "label": ""
+    },
+    {
+     "pages": [
+      14,
+      15
+     ],
+     "kind": "text",
+     "label": "全上古三代秦漢三國六朝文敘（嚴可均）"
+    },
+    {
+     "pages": [
+      16,
+      21
+     ],
+     "kind": "text",
+     "label": "凡例"
+    },
+    {
+     "pages": [
+      22,
+      23
+     ],
+     "kind": "toc",
+     "label": "總目"
+    },
+    {
+     "pages": [
+      24,
+      32
+     ],
+     "kind": "toc",
+     "label": "附目（附見／集目錄、各朝紀目錄、附張溥百三家集目錄；p27 空叶）"
+    },
+    {
+     "pages": [
+      33,
+      33
+     ],
+     "kind": "blank",
+     "label": ""
+    },
+    {
+     "pages": [
+      34,
+      41
+     ],
+     "kind": "toc",
+     "label": "全上古三代文目錄"
+    },
+    {
+     "pages": [
+      42,
+      43
+     ],
+     "kind": "blank",
+     "label": ""
+    },
+    {
+     "pages": [
+      44,
+      175
+     ],
+     "kind": "body",
+     "label": "卷一至卷五（p175「卷五終」）"
+    },
+    {
+     "pages": [
+      176,
+      176
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "牌記",
+     "page": 3,
+     "note": ""
+    },
+    {
+     "level": 1,
+     "label": "敘（陳寶箴）",
+     "page": 4,
+     "note": ""
+    },
+    {
+     "level": 1,
+     "label": "敘（王毓藻）",
+     "page": 8,
+     "note": ""
+    },
+    {
+     "level": 1,
+     "label": "職名",
+     "page": 10,
+     "note": "標題行「刊全上古三代秦漢三國六朝文提調收掌校各銜名」"
+    },
+    {
+     "level": 1,
+     "label": "敘（嚴可均）",
+     "page": 14,
+     "note": ""
+    },
+    {
+     "level": 1,
+     "label": "凡例",
+     "page": 16,
+     "note": ""
+    },
+    {
+     "level": 1,
+     "label": "總目",
+     "page": 22,
+     "note": ""
+    },
+    {
+     "level": 1,
+     "label": "附目",
+     "page": 24,
+     "note": "子件（附見、各朝紀目錄、百三家集目錄）待逐页核后补 2 级"
+    },
+    {
+     "level": 1,
+     "label": "全上古三代文",
+     "page": 34,
+     "note": "種标题符锚在目錄页首字；目錄叶不另立标题"
+    },
+    {
+     "level": 2,
+     "label": "卷一",
+     "page": 44,
+     "note": "全上古三代文卷一／烏程嚴可均校輯"
+    },
+    {
+     "level": 2,
+     "label": "卷二",
+     "page": null,
+     "note": "卷首页待钉位"
+    },
+    {
+     "level": 2,
+     "label": "卷三",
+     "page": null,
+     "note": "卷首页待钉位（p100 疑为卷三卷首，见开书经验）"
+    },
+    {
+     "level": 2,
+     "label": "卷四",
+     "page": null,
+     "note": "卷首页待钉位"
+    },
+    {
+     "level": 2,
+     "label": "卷五",
+     "page": null,
+     "note": "卷首页待钉位"
+    }
+   ]
+  },
+  {
+   "vol": 2,
+   "pages": 168,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      167
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      168,
+      168
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 3,
+   "pages": 148,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      113
+     ],
+     "kind": "body",
+     "label": "上一种卷末（shang）"
+    },
+    {
+     "pages": [
+      114,
+      115
+     ],
+     "kind": "toc",
+     "label": "全秦文目錄（看图确认…）"
+    },
+    {
+     "pages": [
+      116,
+      147
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      148,
+      148
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "全秦文",
+     "page": 114,
+     "note": "種标题符锚目錄页首字"
+    }
+   ]
+  },
+  {
+   "vol": 4,
+   "pages": 166,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      15
+     ],
+     "kind": "toc",
+     "label": "全漢文目錄（按整叶墨量由低（约0.0…）"
+    },
+    {
+     "pages": [
+      16,
+      165
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      166,
+      166
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "全漢文",
+     "page": 2,
+     "note": "種标题符锚目錄页首字"
+    }
+   ]
+  },
+  {
+   "vol": 5,
+   "pages": 164,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      163
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      164,
+      164
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 6,
+   "pages": 166,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      165
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      166,
+      166
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 7,
+   "pages": 176,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      175
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      176,
+      176
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 8,
+   "pages": 170,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      169
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      170,
+      170
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 9,
+   "pages": 167,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      166
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      167,
+      167
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 10,
+   "pages": 180,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      179
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      180,
+      180
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 11,
+   "pages": 162,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      161
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      162,
+      162
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 12,
+   "pages": 179,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      20
+     ],
+     "kind": "toc",
+     "label": "全後漢文目錄（按整叶墨量由低（约0.0…）"
+    },
+    {
+     "pages": [
+      21,
+      178
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      179,
+      179
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "全後漢文",
+     "page": 2,
+     "note": "種标题符锚目錄页首字"
+    }
+   ]
+  },
+  {
+   "vol": 13,
+   "pages": 159,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      158
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      159,
+      159
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 14,
+   "pages": 167,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      166
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      167,
+      167
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 15,
+   "pages": 179,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      178
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      179,
+      179
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 16,
+   "pages": 168,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      167
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      168,
+      168
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 17,
+   "pages": 161,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      160
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      161,
+      161
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 18,
+   "pages": 164,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      163
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      164,
+      164
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 19,
+   "pages": 162,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      161
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      162,
+      162
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 20,
+   "pages": 167,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      166
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      167,
+      167
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 21,
+   "pages": 172,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      171
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      172,
+      172
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 22,
+   "pages": 189,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      188
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      189,
+      189
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 23,
+   "pages": 180,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      179
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      180,
+      180
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 24,
+   "pages": 178,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      177
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      178,
+      178
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 25,
+   "pages": 166,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      15
+     ],
+     "kind": "toc",
+     "label": "全三國文目錄（按整叶墨量由低（约0.0…）"
+    },
+    {
+     "pages": [
+      16,
+      165
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      166,
+      166
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "全三國文",
+     "page": 2,
+     "note": "種标题符锚目錄页首字"
+    }
+   ]
+  },
+  {
+   "vol": 26,
+   "pages": 154,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      153
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      154,
+      154
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 27,
+   "pages": 168,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      167
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      168,
+      168
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 28,
+   "pages": 162,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      161
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      162,
+      162
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 29,
+   "pages": 154,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      153
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      154,
+      154
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 30,
+   "pages": 167,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      166
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      167,
+      167
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 31,
+   "pages": 162,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      161
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      162,
+      162
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 32,
+   "pages": 153,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      152
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      153,
+      153
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 33,
+   "pages": 146,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      145
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      146,
+      146
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 34,
+   "pages": 163,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      162
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      163,
+      163
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 35,
+   "pages": 174,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      35
+     ],
+     "kind": "toc",
+     "label": "全晉文目錄（按整叶墨量由低（约0.0…）"
+    },
+    {
+     "pages": [
+      36,
+      173
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      174,
+      174
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "全晉文",
+     "page": 2,
+     "note": "種标题符锚目錄页首字"
+    }
+   ]
+  },
+  {
+   "vol": 36,
+   "pages": 156,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      155
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      156,
+      156
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 37,
+   "pages": 154,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      153
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      154,
+      154
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 38,
+   "pages": 156,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      155
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      156,
+      156
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 39,
+   "pages": 169,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      168
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      169,
+      169
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 40,
+   "pages": 168,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      167
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      168,
+      168
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 41,
+   "pages": 169,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      168
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      169,
+      169
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 42,
+   "pages": 172,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      171
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      172,
+      172
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 43,
+   "pages": 163,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      162
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      163,
+      163
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 44,
+   "pages": 154,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      153
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      154,
+      154
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 45,
+   "pages": 161,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      160
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      161,
+      161
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 46,
+   "pages": 160,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      159
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      160,
+      160
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 47,
+   "pages": 163,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      162
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      163,
+      163
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 48,
+   "pages": 174,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      173
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      174,
+      174
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 49,
+   "pages": 158,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      157
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      158,
+      158
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 50,
+   "pages": 164,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      163
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      164,
+      164
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 51,
+   "pages": 157,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      156
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      157,
+      157
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 52,
+   "pages": 182,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      181
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      182,
+      182
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 53,
+   "pages": 165,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      164
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      165,
+      165
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 54,
+   "pages": 161,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      160
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      161,
+      161
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 55,
+   "pages": 162,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      161
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      162,
+      162
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 56,
+   "pages": 184,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      183
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      184,
+      184
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 57,
+   "pages": 173,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      172
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      173,
+      173
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 58,
+   "pages": 186,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      13
+     ],
+     "kind": "toc",
+     "label": "全宋文目錄（按整叶墨量由低（约0.0…）"
+    },
+    {
+     "pages": [
+      14,
+      185
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      186,
+      186
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "全宋文",
+     "page": 2,
+     "note": "種标题符锚目錄页首字"
+    }
+   ]
+  },
+  {
+   "vol": 59,
+   "pages": 169,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      168
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      169,
+      169
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 60,
+   "pages": 161,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      160
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      161,
+      161
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 61,
+   "pages": 175,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      174
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      175,
+      175
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 62,
+   "pages": 181,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      180
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      181,
+      181
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 63,
+   "pages": 168,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      167
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      168,
+      168
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 64,
+   "pages": 163,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      162
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      163,
+      163
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 65,
+   "pages": 161,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      160
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      161,
+      161
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 66,
+   "pages": 148,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      7
+     ],
+     "kind": "toc",
+     "label": "全齊文目錄（按整叶墨量由低（约0.0…）"
+    },
+    {
+     "pages": [
+      8,
+      147
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      148,
+      148
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "全齊文",
+     "page": 2,
+     "note": "種标题符锚目錄页首字"
+    }
+   ]
+  },
+  {
+   "vol": 67,
+   "pages": 137,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      136
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      137,
+      137
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 68,
+   "pages": 141,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      140
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      141,
+      141
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 69,
+   "pages": 159,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      158
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      159,
+      159
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 70,
+   "pages": 162,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      10
+     ],
+     "kind": "toc",
+     "label": "全梁文目錄（按整叶墨量由低（约0.0…）"
+    },
+    {
+     "pages": [
+      11,
+      161
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      162,
+      162
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "全梁文",
+     "page": 2,
+     "note": "種标题符锚目錄页首字"
+    }
+   ]
+  },
+  {
+   "vol": 71,
+   "pages": 161,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      160
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      161,
+      161
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 72,
+   "pages": 162,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      161
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      162,
+      162
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 73,
+   "pages": 164,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      163
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      164,
+      164
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 74,
+   "pages": 169,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      168
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      169,
+      169
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 75,
+   "pages": 152,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      151
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      152,
+      152
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 76,
+   "pages": 152,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      151
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      152,
+      152
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 77,
+   "pages": 173,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      172
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      173,
+      173
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 78,
+   "pages": 155,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      154
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      155,
+      155
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 79,
+   "pages": 168,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      167
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      168,
+      168
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 80,
+   "pages": 153,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      152
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      153,
+      153
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 81,
+   "pages": 135,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      4
+     ],
+     "kind": "toc",
+     "label": "全陳文目錄（按整叶墨量由低（约0.0…）"
+    },
+    {
+     "pages": [
+      5,
+      134
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      135,
+      135
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "全陳文",
+     "page": 2,
+     "note": "種标题符锚目錄页首字"
+    }
+   ]
+  },
+  {
+   "vol": 82,
+   "pages": 143,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      142
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      143,
+      143
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 83,
+   "pages": 123,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      122
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      123,
+      123
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 84,
+   "pages": 181,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      14
+     ],
+     "kind": "toc",
+     "label": "全後魏文目錄（按整叶墨量由低（约0.0…）"
+    },
+    {
+     "pages": [
+      15,
+      180
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      181,
+      181
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "全後魏文",
+     "page": 2,
+     "note": "種标题符锚目錄页首字"
+    }
+   ]
+  },
+  {
+   "vol": 85,
+   "pages": 160,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      159
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      160,
+      160
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 86,
+   "pages": 198,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      197
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      198,
+      198
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 87,
+   "pages": 177,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      176
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      177,
+      177
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 88,
+   "pages": 169,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      168
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      169,
+      169
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 89,
+   "pages": 179,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      178
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      179,
+      179
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 90,
+   "pages": 164,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      163
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      164,
+      164
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 91,
+   "pages": 115,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      5
+     ],
+     "kind": "toc",
+     "label": "全北齊文目錄（按整叶墨量由低（约0.0…）"
+    },
+    {
+     "pages": [
+      6,
+      114
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      115,
+      115
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "全北齊文",
+     "page": 2,
+     "note": "種标题符锚目錄页首字"
+    }
+   ]
+  },
+  {
+   "vol": 92,
+   "pages": 121,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      120
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      121,
+      121
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 93,
+   "pages": 159,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      4
+     ],
+     "kind": "toc",
+     "label": "全後周文目錄（按整叶墨量由低（约0.0…）"
+    },
+    {
+     "pages": [
+      5,
+      158
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      159,
+      159
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "全後周文",
+     "page": 2,
+     "note": "種标题符锚目錄页首字"
+    }
+   ]
+  },
+  {
+   "vol": 94,
+   "pages": 165,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      164
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      165,
+      165
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 95,
+   "pages": 176,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      175
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      176,
+      176
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 96,
+   "pages": 176,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      9
+     ],
+     "kind": "toc",
+     "label": "全隋文目錄（按整叶墨量由低（约0.0…）"
+    },
+    {
+     "pages": [
+      10,
+      175
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      176,
+      176
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "全隋文",
+     "page": 2,
+     "note": "種标题符锚目錄页首字"
+    }
+   ]
+  },
+  {
+   "vol": 97,
+   "pages": 192,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      191
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      192,
+      192
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 98,
+   "pages": 175,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      174
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      175,
+      175
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 99,
+   "pages": 175,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      174
+     ],
+     "kind": "body",
+     "label": "正文（空叶、種界、卷首页、跋待普查）"
+    },
+    {
+     "pages": [
+      175,
+      175
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": []
+  },
+  {
+   "vol": 100,
+   "pages": 191,
+   "status": "骨架（自册卷表机器生成，未逐页核）",
+   "segments": [
+    {
+     "pages": [
+      1,
+      1
+     ],
+     "kind": "cover",
+     "label": "书衣"
+    },
+    {
+     "pages": [
+      2,
+      189
+     ],
+     "kind": "body",
+     "label": "正文（含先唐文约 p175–p189）"
+    },
+    {
+     "pages": [
+      190,
+      190
+     ],
+     "kind": "afterword",
+     "label": "先唐文之后的跋／附记（待核内容）"
+    },
+    {
+     "pages": [
+      191,
+      191
+     ],
+     "kind": "cover",
+     "label": "封底"
+    }
+   ],
+   "headings": [
+    {
+     "level": 1,
+     "label": "先唐文",
+     "page": null,
+     "note": "无種名页／目錄叶，约 p175 起，待核"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""由 册卷表.json ＋ 001 册人工页型表 生成 目录/页型表.json。
+用法：python3 目录/生成页型表.py
+规则见 目录/卷首与目录叶方案.md。001 册为目测定稿（见 页型段-001-002.md，再经 12-07 接触图复核）；
+其余册只落「书衣／種目錄叶／正文／封底」骨架，目錄叶范围取自册卷表 zhong[].mulu（多为墨量推定，confidence 照抄），
+空叶、卷首件、跋等待逐页普查补。
+"""
+import json
+from pathlib import Path
+
+HERE = Path(__file__).parent
+tab = json.load(open(HERE / "册卷表.json", encoding="utf-8"))
+zh = {z["code"]: z for z in tab["zhong"]}
+
+# kind 取值见方案：cover 书衣封底扉页 / blank 全空叶 / text 卷首文字件（敘、凡例，按正文版式）
+# zhiming 職名 / toc 總目附目目錄（后两者 cv 都走 roster 分支）/ paibei 牌记 / body 正文 / afterword 跋
+V1 = [  # 001 册，页号＝cv 页号（半叶，1 起）
+    (1, 1, "cover", "书衣（題簽「第壹類共三冊／上古三代文 卷一至五」）"),
+    (2, 2, "cover", "篆書扉页（total 书名）"),
+    (3, 3, "paibei", "牌记「光緒戊子季春黃岡王氏栞記」"),
+    (4, 6, "text", "敘（義甯陳寶箴）"),
+    (7, 7, "blank", ""),
+    (8, 9, "text", "敘（黃岡王毓藻，光緒十九年）"),
+    (10, 12, "zhiming", "刊全上古三代秦漢三國六朝文提調收掌校各銜名"),
+    (13, 13, "blank", ""),
+    (14, 15, "text", "全上古三代秦漢三國六朝文敘（嚴可均）"),
+    (16, 21, "text", "凡例"),
+    (22, 23, "toc", "總目"),
+    (24, 32, "toc", "附目（附見／集目錄、各朝紀目錄、附張溥百三家集目錄；p27 空叶）"),
+    (33, 33, "blank", ""),
+    (34, 41, "toc", "全上古三代文目錄"),
+    (42, 43, "blank", ""),
+    (44, 175, "body", "卷一至卷五（p175「卷五終」）"),
+    (176, 176, "cover", "封底"),
+]
+H1 = [  # 001 册标题符骨架：(层级, 标签, 页, 说明)
+    (1, "牌記", 3, ""),
+    (1, "敘（陳寶箴）", 4, ""),
+    (1, "敘（王毓藻）", 8, ""),
+    (1, "職名", 10, "標題行「刊全上古三代秦漢三國六朝文提調收掌校各銜名」"),
+    (1, "敘（嚴可均）", 14, ""),
+    (1, "凡例", 16, ""),
+    (1, "總目", 22, ""),
+    (1, "附目", 24, "子件（附見、各朝紀目錄、百三家集目錄）待逐页核后补 2 级"),
+    (1, "全上古三代文", 34, "種标题符锚在目錄页首字；目錄叶不另立标题"),
+    (2, "卷一", 44, "全上古三代文卷一／烏程嚴可均校輯"),
+    (2, "卷二", None, "卷首页待钉位"),
+    (2, "卷三", None, "卷首页待钉位（p100 疑为卷三卷首，见开书经验）"),
+    (2, "卷四", None, "卷首页待钉位"),
+    (2, "卷五", None, "卷首页待钉位"),
+]
+
+
+def seg(a, b, kind, label=""):
+    return {"pages": [a, b], "kind": kind, "label": label}
+
+
+vols = []
+for v in tab["vol"]:
+    n, pages = v["vol"], v["pages"]
+    if n == 1:
+        segs = [seg(*x) for x in V1]
+        vols.append({"vol": n, "pages": pages, "status": "目测定稿（待钉位再核）",
+                     "segments": segs, "headings": [
+                         {"level": l, "label": t, "page": p, "note": s} for l, t, p, s in H1]})
+        continue
+    segs = [seg(1, 1, "cover", "书衣")]
+    cur = 2
+    heads = []
+    for s in v["segments"]:
+        z = zh[s["zhong"]]
+        m = z.get("mulu")
+        # 本册内種的第一卷＝种首卷才会有種目錄叶
+        if s["juan_from"] == 1 and m and str(m["vol_cadal"]) == v["cadal"][-3:]:
+            a, b = m["page_from"], m["page_to"]
+            if a > cur:
+                segs.append(seg(cur, a - 1, "body", f"上一种卷末（{'/'.join(x['zhong'] for x in v['segments'][:1])}）"))
+            segs.append(seg(a, b, "toc", f"{z['title']}目錄（{m['confidence'][:12]}…）"))
+            heads.append({"level": 1, "label": z["title"], "page": a, "note": "種标题符锚目錄页首字"})
+            cur = b + 1
+        elif s["juan_from"] == 1 and s["zhong"] == "xtw":
+            heads.append({"level": 1, "label": z["title"], "page": None, "note": "无種名页／目錄叶，约 p175 起，待核"})
+    if n == 100:  # 册 570：p190 为先唐文之后另一叶跋／附记长文（册卷表 last_leaf）
+        segs.append(seg(cur, pages - 2, "body", "正文（含先唐文约 p175–p189）"))
+        segs.append(seg(pages - 1, pages - 1, "afterword", "先唐文之后的跋／附记（待核内容）"))
+    else:
+        segs.append(seg(cur, pages - 1, "body", "正文（空叶、種界、卷首页、跋待普查）"))
+    segs.append(seg(pages, pages, "cover", "封底"))
+    vols.append({"vol": n, "pages": pages, "status": "骨架（自册卷表机器生成，未逐页核）",
+                 "segments": segs, "headings": heads})
+
+out = {
+    "note": "页型表：每册按页段声明页型与标题符骨架。001 册为落样（目测）；其余册仅骨架。kind 含义见 目录/卷首与目录叶方案.md。"
+            "公共规格依赖：cv 的 page_kinds 目前只有 roster/table/cover，zhiming→roster、toc→roster、text/body→正文、blank/paibei→cover 或 roster，见方案 §三。",
+    "book_id": tab["book_id"],
+    "heading_levels": ["部", "卷", "作者", "篇"],
+    "vols": vols,
+}
+(HERE / "页型表.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+print("ok", len(vols), "册")
