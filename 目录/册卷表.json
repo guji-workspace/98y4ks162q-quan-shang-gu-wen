@@ -1,95 +1,155 @@
 {
- "note": "版本层册卷表：Book 98y4ks162q（黃岡王氏廣州刻本）的影像套 CADAL-08，100 册（vol）对应种 Work 与种内卷号。由 CADAL08册卷对照.md 机器生成，已校验：14 种 740 卷每卷恰落在 1 册；册序 vol=1..100 即 CADAL08000470+ce；页码范围待填 先唐文（d59gqeetp6v4，第15种，1卷）已建（book-index #3349）；它的卷在 CADAL08000570（册标题「全隋文：卷三十至卷三十六／先唐文」，已核对册卷对照表），已补入 vol 100。 【12-06 逐页检查补】每册 pages＝DjVu 实际页数（473–570 已用 djvused 核）；第 1 页封面、末页封底，正文叶＝2..pages-1；page_from/page_to（每卷首叶）待钉位后填。",
+ "note": "版本层册卷表：Book 98y4ks162q（黃岡王氏廣州刻本）的影像套 CADAL-08，100 册（vol）对应种 Work 与种内卷号。由 CADAL08册卷对照.md 机器生成，已校验：14 种 740 卷每卷恰落在 1 册；册序 vol=1..100 即 CADAL08000470+ce；页码范围待填 先唐文（d59gqeetp6v4，第15种，1卷）已建（book-index #3349）；它的卷在 CADAL08000570（册标题「全隋文：卷三十至卷三十六／先唐文」，已核对册卷对照表），已补入 vol 100。 【12-06 逐页检查补】每册 pages＝DjVu 实际页数（473–570 已用 djvused 核）；第 1 页封面、末页封底，正文叶＝2..pages-1；page_from/page_to（每卷首叶）待钉位后填。 【12-07】zhong 增 first_vol／last_vol／first_leaf／last_leaf（据各册 p2 与 p(n-1) 原图核）。",
  "zhong": [
   {
    "code": "shang",
    "title": "全上古三代文",
    "work_id": "d59gdzjpxyww",
-   "juan": 16
+   "juan": 16,
+   "first_vol": 1,
+   "last_vol": 3,
+   "first_leaf": "册471 p2 篆书总书名页、p3 牌记页；目錄叶未核（p4 起）",
+   "last_leaf": "册473 卷十六終叶在 p136 之前（未定位）"
   },
   {
    "code": "qin",
    "title": "全秦文",
    "work_id": "d59gdzjpxywx",
-   "juan": 1
+   "juan": 1,
+   "first_vol": 3,
+   "last_vol": 3,
+   "first_leaf": "册473 卷一首叶在 p136 或更前（p136 版心已为全秦文卷一；未定位）",
+   "last_leaf": "册473 p147「全秦文卷一終」"
   },
   {
    "code": "han",
    "title": "全漢文",
    "work_id": "d59gdzjpxywy",
-   "juan": 63
+   "juan": 63,
+   "first_vol": 4,
+   "last_vol": 11,
+   "first_leaf": "册474 p2 全漢文目錄叶（卷一首叶在目錄叶之后，未定位）",
+   "last_leaf": "册481 p161 末卷（卷63）終叶，带「賜進士出身…黃岡王毓藻校刊」行"
   },
   {
    "code": "hhan",
    "title": "全後漢文",
    "work_id": "d59gdzjpxywz",
-   "juan": 106
+   "juan": 106,
+   "first_vol": 12,
+   "last_vol": 24,
+   "first_leaf": "册482 p2 全後漢文目錄叶（卷一首叶在目錄叶之后，未定位）",
+   "last_leaf": "册494 p177 末卷（卷106）終叶，带「賜進士出身…黃岡王毓藻校刊」行"
   },
   {
    "code": "sanguo",
    "title": "全三國文",
    "work_id": "d59gdzjpxyx0",
-   "juan": 75
+   "juan": 75,
+   "first_vol": 25,
+   "last_vol": 34,
+   "first_leaf": "册495 p2 全三國文目錄叶（卷一首叶在目錄叶之后，未定位）",
+   "last_leaf": "册504 p162 末卷（卷75）終叶，带「賜進士出身…黃岡王毓藻校刊」行"
   },
   {
    "code": "jin",
    "title": "全晉文",
    "work_id": "d59gdzjpxyx1",
-   "juan": 167
+   "juan": 167,
+   "first_vol": 35,
+   "last_vol": 57,
+   "first_leaf": "册505 p2 全晉文目錄叶（卷一首叶在目錄叶之后，未定位）",
+   "last_leaf": "册527 p172 末卷（卷167）終叶，带「賜進士出身…黃岡王毓藻校刊」行"
   },
   {
    "code": "song",
    "title": "全宋文",
    "work_id": "d59gdzjpxyx2",
-   "juan": 64
+   "juan": 64,
+   "first_vol": 58,
+   "last_vol": 65,
+   "first_leaf": "册528 p2 全宋文目錄叶（卷一首叶在目錄叶之后，未定位）",
+   "last_leaf": "册535 p160 末卷（卷64）終叶，带「賜進士出身…黃岡王毓藻校刊」行"
   },
   {
    "code": "qi",
    "title": "全齊文",
    "work_id": "d59gdzjpxyx3",
-   "juan": 26
+   "juan": 26,
+   "first_vol": 66,
+   "last_vol": 69,
+   "first_leaf": "册536 p2 全齊文目錄叶（卷一首叶在目錄叶之后，未定位）",
+   "last_leaf": "册539 p158 末卷（卷26）終叶，带「賜進士出身…黃岡王毓藻校刊」行"
   },
   {
    "code": "liang",
    "title": "全梁文",
    "work_id": "d59gdzjpxyx4",
-   "juan": 74
+   "juan": 74,
+   "first_vol": 70,
+   "last_vol": 80,
+   "first_leaf": "册540 p2 全梁文目錄叶（卷一首叶在目錄叶之后，未定位）",
+   "last_leaf": "册550 p152 末卷（卷74）終叶，带「賜進士出身…黃岡王毓藻校刊」行"
   },
   {
    "code": "chen",
    "title": "全陳文",
    "work_id": "d59gdzjpxyx5",
-   "juan": 18
+   "juan": 18,
+   "first_vol": 81,
+   "last_vol": 83,
+   "first_leaf": "册551 p2 全陳文目錄叶（卷一首叶在目錄叶之后，未定位）",
+   "last_leaf": "册553 p122 末卷（卷18）終叶，带「賜進士出身…黃岡王毓藻校刊」行"
   },
   {
    "code": "hwei",
    "title": "全後魏文",
    "work_id": "d59gdzjpxyx6",
-   "juan": 60
+   "juan": 60,
+   "first_vol": 84,
+   "last_vol": 90,
+   "first_leaf": "册554 p2 全後魏文目錄叶（卷一首叶在目錄叶之后，未定位）",
+   "last_leaf": "册560 p163 末卷（卷60）終叶，带「賜進士出身…黃岡王毓藻校刊」行"
   },
   {
    "code": "bqi",
    "title": "全北齊文",
    "work_id": "d59gdzjpxyx7",
-   "juan": 10
+   "juan": 10,
+   "first_vol": 91,
+   "last_vol": 92,
+   "first_leaf": "册561 p2 全北齊文目錄叶（卷一首叶在目錄叶之后，未定位）",
+   "last_leaf": "册562 p120 末卷（卷10）終叶，带「賜進士出身…黃岡王毓藻校刊」行"
   },
   {
    "code": "hzhou",
    "title": "全後周文",
    "work_id": "d59gdzjpxyx8",
-   "juan": 24
+   "juan": 24,
+   "first_vol": 93,
+   "last_vol": 95,
+   "first_leaf": "册563 p2 全後周文目錄叶（卷一首叶在目錄叶之后，未定位）",
+   "last_leaf": "册565 p175 末卷（卷24）終叶，带「賜進士出身…黃岡王毓藻校刊」行"
   },
   {
    "code": "sui",
    "title": "全隋文",
    "work_id": "d59gdzjpxyx9",
-   "juan": 36
+   "juan": 36,
+   "first_vol": 96,
+   "last_vol": 100,
+   "first_leaf": "册566 p2 全隋文目錄",
+   "last_leaf": "册570 卷三十六終叶在 p175 之前（先唐文自约 p175 起；未精确定位）"
   },
   {
    "code": "xtw",
    "title": "先唐文",
    "work_id": "d59gqeetp6v4",
-   "juan": 1
+   "juan": 1,
+   "first_vol": 100,
+   "last_vol": 100,
+   "first_leaf": "册570 约 p175（版心「先唐文一卷」；其前未见种名页／目錄叶）",
+   "last_leaf": "册570 p189「先唐文一卷終」；其后 p190 另有一叶跋／附记长文"
   }
  ],
  "vol": [
