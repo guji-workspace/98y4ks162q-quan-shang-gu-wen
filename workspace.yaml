@@ -82,3 +82,9 @@ text_layout:
     work_id: d59gqeetp6v4
     juan: 1
     vols: [100]
+
+# 借库（1f 冷启动）：本书字形库为空，借全唐文＋四库总目的人裁刻例作备选（manager 0.7.106 起能拉字形库）
+glyph_lib:
+  borrow:
+    - {from: 995ejelvk0, scope: human}
+    - {from: siku-zongmu, scope: human}
