@@ -1,0 +1,21 @@
+id: '001'
+volume: 1
+title: 全上古三代秦漢三國六朝文 第1冊（CADAL08000471；全上古三代文卷1–5）
+edition: keben
+raw_dir: data_full/001
+raw_pattern: "{page}.png"
+expected_cols: 13        # 12 列正文＋1 列版心（用户 12-07 定）
+chars_per_line: 25
+references:
+  - file: wikisource_vol/001.plain.txt
+    quality: best
+    label: 维基文库（整篇文本，非逐列）
+# 页型声明：目录/卷首与目录叶方案.md（12-07；001 目测定稿，其余为骨架，待逐页核）
+page_kinds:
+  cover: [1, 2, 7, 13, 33, 42, 43, 176]
+  roster: [3, 10, 11, 12, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40, 41]
+  table_cols: {22: [14], 34: [14]}   # 版心列不当正文（GM1 12-07）
+params:
+  border_detect: {expected_cols_pages: {22: 14, 34: 14}}
+  column_geometry: {expected_cols_pages: {22: 14, 34: 14}}
+  border_detect_gate: {expected_cols_pages: {22: 14, 34: 14}}

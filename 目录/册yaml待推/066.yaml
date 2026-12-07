@@ -1,0 +1,10 @@
+id: '066'
+volume: 66
+title: 全上古三代秦漢三國六朝文 第66冊（CADAL08000536；全齊文卷1–7）
+edition: keben
+raw_dir: data_full/066
+raw_pattern: "{page}.png"
+# 页型声明：目录/卷首与目录叶方案.md（12-07；001 目测定稿，其余为骨架，待逐页核）
+page_kinds:
+  cover: [1, 148]
+  roster: [2, 3, 4, 5, 6, 7]

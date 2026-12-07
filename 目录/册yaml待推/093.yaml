@@ -1,0 +1,10 @@
+id: '093'
+volume: 93
+title: 全上古三代秦漢三國六朝文 第93冊（CADAL08000563；全後周文卷1–8）
+edition: keben
+raw_dir: data_full/093
+raw_pattern: "{page}.png"
+# 页型声明：目录/卷首与目录叶方案.md（12-07；001 目测定稿，其余为骨架，待逐页核）
+page_kinds:
+  cover: [1, 159]
+  roster: [2, 3, 4]

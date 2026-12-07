@@ -1,0 +1,9 @@
+id: '006'
+volume: 6
+title: 全上古三代秦漢三國六朝文 第6冊（CADAL08000476；全漢文卷15–22）
+edition: keben
+raw_dir: data_full/006
+raw_pattern: "{page}.png"
+# 页型声明：目录/卷首与目录叶方案.md（12-07；001 目测定稿，其余为骨架，待逐页核）
+page_kinds:
+  cover: [1, 166]

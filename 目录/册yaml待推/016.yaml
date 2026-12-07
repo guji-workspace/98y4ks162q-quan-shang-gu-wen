@@ -1,0 +1,9 @@
+id: '016'
+volume: 16
+title: 全上古三代秦漢三國六朝文 第16冊（CADAL08000486；全後漢文卷32–39）
+edition: keben
+raw_dir: data_full/016
+raw_pattern: "{page}.png"
+# 页型声明：目录/卷首与目录叶方案.md（12-07；001 目测定稿，其余为骨架，待逐页核）
+page_kinds:
+  cover: [1, 168]

@@ -1,0 +1,9 @@
+id: '024'
+volume: 24
+title: 全上古三代秦漢三國六朝文 第24冊（CADAL08000494；全後漢文卷99–106）
+edition: keben
+raw_dir: data_full/024
+raw_pattern: "{page}.png"
+# 页型声明：目录/卷首与目录叶方案.md（12-07；001 目测定稿，其余为骨架，待逐页核）
+page_kinds:
+  cover: [1, 178]

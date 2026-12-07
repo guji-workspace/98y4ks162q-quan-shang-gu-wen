@@ -1,0 +1,15 @@
+id: '002'
+volume: 2
+title: 全上古三代秦漢三國六朝文 第2冊（CADAL08000472；全上古三代文卷6–11）
+edition: keben
+raw_dir: data_full/002
+raw_pattern: "{page}.png"
+expected_cols: 13        # 12 列正文＋1 列版心（用户 12-07 定）
+chars_per_line: 25
+references:
+  - file: wikisource_vol/002.plain.txt
+    quality: best
+    label: 维基文库（整篇文本，非逐列）
+# 页型声明：目录/卷首与目录叶方案.md（12-07；001 目测定稿，其余为骨架，待逐页核）
+page_kinds:
+  cover: [1, 168]
