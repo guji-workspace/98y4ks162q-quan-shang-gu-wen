@@ -29,7 +29,7 @@ waiting_on_user: []   # 493 册已解决：坏页用 SSID 补配（见 1c-patch�
 
 # 1f 新字形库重跑（12-07，SGW 记）
 rerun_1f:
-  jobs: {"001": 23056, "002": 23057}   # GM2 代交 12-08，cv 0.10.36 + glyph_pin 1 + max_raised_hint 0 整册；22989/22990 为旧切分基线，23039/23041 已取消
+  jobs: {"001": 23059, "002": 23060}   # GM2 代交 12-08，cv 0.10.38 + glyph_pin 1 + max_raised_hint 0 + mem_gb 4，整册带包；23056/23057、23039/23041 已取消，22989/22990 为旧切分基线
   glyph_snapshot: "g1（689 例 AI 级＋借库），清单已 push 中心库；快照上传由 GM2 后台代传，传完 pin-verify"
   waiting_on: "GM2 快照 g1 上传＋pin-verify；之后带 glyph_pin 从识字步重跑，量放行率出 G1 数字"
   # 12-08 CV2 机检：现包 59% 列切成 26 格（列闸抬头 hint）。已写 params.column_gate.max_raised_hint:0 进 100 册 yaml 并推库(rev 2205207)；#23039/#23041 作废，请 GM2 取消并从 column_geometry 带 glyph_pin 1 重交。002 p55/p59/p62 row_segment 报错待 cv 补丁，p31/p98/p105 整页24格待看。
