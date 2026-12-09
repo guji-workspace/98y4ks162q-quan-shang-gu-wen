@@ -9,6 +9,9 @@ on:
       zoom:
         description: "可选：放大页，如 473=2,5;490=33（填了就只出放大图）"
         default: ""
+      big:
+        description: "可选：只出这些页的较大整页图，格式同 win"
+        default: ""
       win:
         description: "可选：只出这些页的右上卷题区表，如 490=2-10,40-50;473=3（册号后三位=页段）"
         default: ""
@@ -36,6 +39,7 @@ jobs:
           IDS: ${{ matrix.g }}
           ZOOM: ${{ inputs.zoom }}
           WIN: ${{ inputs.win }}
+          BIG: ${{ inputs.big }}
         run: |
           mkdir -p dl rep
           UA="guji-sgw-fetch/1.0 (https://github.com/guji-workspace)"
@@ -52,7 +56,14 @@ jobs:
             got=$(sha1sum "$f" | cut -d' ' -f1)
             echo "$v sha1 want=$sha1 got=$got" | tee -a rep/sha1.txt
             [ "$got" = "$sha1" ] || { echo "sha1 不一致 $v"; continue; }
-            if [ -n "$WIN" ]; then
+            if [ -n "$BIG" ]; then
+              pg=$(python3 -c "
+          import os,sys
+          for part in os.environ['BIG'].split(';'):
+              k,v=part.split('=')
+              if k==sys.argv[1]: print('big='+v)" "$v")
+              [ -n "$pg" ] && python3 tools/census_sheets.py "$f" rep "$pg"
+            elif [ -n "$WIN" ]; then
               pg=$(python3 -c "
           import os,sys
           for part in os.environ['WIN'].split(';'):

@@ -14,6 +14,7 @@ def prange(t):
     return out
 zoom = prange(sys.argv[3][5:]) if len(sys.argv) > 3 and sys.argv[3].startswith('zoom=') else None
 win = prange(sys.argv[3][4:]) if len(sys.argv) > 3 and sys.argv[3].startswith('win=') else None
+big = prange(sys.argv[3][4:]) if len(sys.argv) > 3 and sys.argv[3].startswith('big=') else None
 vid = os.path.basename(src)[10:13]
 os.makedirs(outdir, exist_ok=True)
 n = int(subprocess.check_output(['djvused', src, '-e', 'n']))
@@ -29,6 +30,19 @@ def label(im, text):
     d = ImageDraw.Draw(im); d.rectangle((0, 0, 30 + 8 * len(text), 16), fill=255); d.text((2, 2), text, fill=0)
     return im
 
+if big:
+    ims = []
+    for p in big:
+        if p > n: continue
+        im = render(p, (800, 1600))
+        im = im.resize((240, 340), Image.LANCZOS) if im is not None else Image.new('L', (240, 340), 128)
+        d = ImageDraw.Draw(im); d.rectangle((0, 0, 40, 16), fill=255); d.text((2, 2), str(p), fill=0)
+        ims.append(im)
+    for k in range(0, len(ims), 32):
+        sh = Image.new('L', (8 * 240, 4 * 340), 255)
+        for i, it in enumerate(ims[k:k + 32]): sh.paste(it, ((i % 8) * 240, (i // 8) * 340))
+        sh.save(f'{outdir}/v{vid}_big_{k // 32 + 1}.jpg', quality=70)
+    sys.exit()
 if zoom:
     for p in zoom:
         im = render(p, (1600, 3200))
