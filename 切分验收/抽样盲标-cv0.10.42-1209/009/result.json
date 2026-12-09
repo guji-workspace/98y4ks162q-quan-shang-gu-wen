@@ -1,0 +1,156 @@
+{
+ "summary": {
+  "columns": 17,
+  "scored": 11,
+  "agree": 11,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "unsure": 6,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "46:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.9,
+   "max_inner_dev": 0.063,
+   "max_outer_dev": 0.042,
+   "verdict": "agree"
+  },
+  {
+   "key": "74:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.4,
+   "max_inner_dev": 0.05,
+   "max_outer_dev": 0.265,
+   "verdict": "agree"
+  },
+  {
+   "key": "88:9",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "char13 is single-bar 一 (3016-3033), neighbors gap wide"
+  },
+  {
+   "key": "136:13",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "char2 tall (幾?) split vs 之 uncertain; seg b/c y mismatch near 2230"
+  },
+  {
+   "key": "146:13",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "char9 tall (季 vs 2 chars) and 言/季 boundary uncertain"
+  },
+  {
+   "key": "153:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.1,
+   "max_inner_dev": 0.072,
+   "max_outer_dev": 0.047,
+   "verdict": "agree"
+  },
+  {
+   "key": "62:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.0,
+   "max_inner_dev": 0.087,
+   "max_outer_dev": 0.259,
+   "verdict": "agree"
+  },
+  {
+   "key": "76:9",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "鬻/甯/戚区段字形难辨，字界略不确定"
+  },
+  {
+   "key": "100:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 192.3,
+   "max_inner_dev": 0.147,
+   "max_outer_dev": 0.174,
+   "verdict": "agree"
+  },
+  {
+   "key": "139:5",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 24,
+   "note": "末字被框底截断，仅见上部"
+  },
+  {
+   "key": "149:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.2,
+   "max_inner_dev": 0.049,
+   "max_outer_dev": 0.067,
+   "verdict": "agree"
+  },
+  {
+   "key": "157:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.2,
+   "max_inner_dev": 0.073,
+   "max_outer_dev": 0.22,
+   "verdict": "agree"
+  },
+  {
+   "key": "69:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.7,
+   "max_inner_dev": 0.132,
+   "max_outer_dev": 0.047,
+   "verdict": "agree"
+  },
+  {
+   "key": "77:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 181.1,
+   "max_inner_dev": 0.066,
+   "max_outer_dev": 0.17,
+   "verdict": "agree"
+  },
+  {
+   "key": "105:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.3,
+   "max_inner_dev": 0.087,
+   "max_outer_dev": 0.044,
+   "verdict": "agree"
+  },
+  {
+   "key": "139:6",
+   "verdict": "unsure",
+   "n_ai": 24,
+   "n_ref": 24,
+   "note": "last char cut at panel end (y5243); last bound is stem end of 孚 estimate, another char starts ~5225"
+  },
+  {
+   "key": "150:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.7,
+   "max_inner_dev": 0.136,
+   "max_outer_dev": 0.046,
+   "verdict": "agree"
+  }
+ ]
+}

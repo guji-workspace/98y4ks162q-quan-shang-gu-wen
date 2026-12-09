@@ -1,0 +1,160 @@
+{
+ "summary": {
+  "columns": 17,
+  "scored": 15,
+  "agree": 15,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "unsure": 0,
+  "skip": 2,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "47:7",
+   "verdict": "skip",
+   "why": "食与禾之间y830-1065有约一字位空白(疑缺字/空格),字数不确定"
+  },
+  {
+   "key": "50:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.7,
+   "max_inner_dev": 0.067,
+   "max_outer_dev": 0.071,
+   "verdict": "agree"
+  },
+  {
+   "key": "78:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.9,
+   "max_inner_dev": 0.08,
+   "max_outer_dev": 0.168,
+   "verdict": "agree"
+  },
+  {
+   "key": "131:1",
+   "verdict": "skip",
+   "why": "裁图为紧贴页边的窄条，字被左侧裁切且右侧大片黑边，无法数完整单字"
+  },
+  {
+   "key": "141:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.6,
+   "max_inner_dev": 0.089,
+   "max_outer_dev": 0.223,
+   "verdict": "agree"
+  },
+  {
+   "key": "169:11",
+   "n_ai": 18,
+   "n_ref": 18,
+   "pitch": 184.8,
+   "max_inner_dev": 0.027,
+   "max_outer_dev": 0.068,
+   "verdict": "agree"
+  },
+  {
+   "key": "48:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.4,
+   "max_inner_dev": 0.038,
+   "max_outer_dev": 0.344,
+   "verdict": "agree"
+  },
+  {
+   "key": "69:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.9,
+   "max_inner_dev": 0.094,
+   "max_outer_dev": 0.33,
+   "verdict": "agree"
+  },
+  {
+   "key": "93:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.2,
+   "max_inner_dev": 0.045,
+   "max_outer_dev": 0.277,
+   "verdict": "agree"
+  },
+  {
+   "key": "132:12",
+   "n_ai": 19,
+   "n_ref": 19,
+   "pitch": 186.2,
+   "max_inner_dev": 0.061,
+   "max_outer_dev": 0.116,
+   "verdict": "agree"
+  },
+  {
+   "key": "144:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.7,
+   "max_inner_dev": 0.029,
+   "max_outer_dev": 0.054,
+   "verdict": "agree"
+  },
+  {
+   "key": "172:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.8,
+   "max_inner_dev": 0.059,
+   "max_outer_dev": 0.051,
+   "verdict": "agree"
+  },
+  {
+   "key": "49:6",
+   "n_ai": 24,
+   "n_ref": 24,
+   "pitch": 185.0,
+   "max_inner_dev": 0.241,
+   "max_outer_dev": 0.209,
+   "verdict": "agree"
+  },
+  {
+   "key": "70:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.9,
+   "max_inner_dev": 0.06,
+   "max_outer_dev": 0.377,
+   "verdict": "agree"
+  },
+  {
+   "key": "103:9",
+   "n_ai": 19,
+   "n_ref": 19,
+   "pitch": 184.0,
+   "max_inner_dev": 0.055,
+   "max_outer_dev": 0.09,
+   "verdict": "agree"
+  },
+  {
+   "key": "134:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.7,
+   "max_inner_dev": 0.061,
+   "max_outer_dev": 0.503,
+   "verdict": "agree"
+  },
+  {
+   "key": "160:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.9,
+   "max_inner_dev": 0.052,
+   "max_outer_dev": 0.068,
+   "verdict": "agree"
+  }
+ ]
+}

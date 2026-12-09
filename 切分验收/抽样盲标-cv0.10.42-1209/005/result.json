@@ -1,0 +1,154 @@
+{
+ "summary": {
+  "columns": 17,
+  "scored": 11,
+  "agree": 9,
+  "cut_diff": 1,
+  "count_diff": 1,
+  "unsure": 6,
+  "skip": 0,
+  "agree_rate": 0.818,
+  "count_agree_rate": 0.909
+ },
+ "rows": [
+  {
+   "key": "47:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.1,
+   "max_inner_dev": 0.099,
+   "max_outer_dev": 0.37,
+   "verdict": "agree"
+  },
+  {
+   "key": "70:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.7,
+   "max_inner_dev": 0.066,
+   "max_outer_dev": 0.037,
+   "verdict": "agree"
+  },
+  {
+   "key": "106:12",
+   "n_ai": 24,
+   "n_ref": 25,
+   "pitch": 191.3,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "126:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 193.7,
+   "max_inner_dev": 0.244,
+   "max_outer_dev": 0.268,
+   "verdict": "agree"
+  },
+  {
+   "key": "134:10",
+   "verdict": "unsure",
+   "n_ai": 34,
+   "n_ref": 25,
+   "note": "dense 34 chars"
+  },
+  {
+   "key": "159:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.9,
+   "max_inner_dev": 0.2,
+   "max_outer_dev": 0.483,
+   "verdict": "agree"
+  },
+  {
+   "key": "59:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.5,
+   "max_inner_dev": 0.05,
+   "max_outer_dev": 0.406,
+   "verdict": "agree"
+  },
+  {
+   "key": "71:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 192.1,
+   "max_inner_dev": 0.133,
+   "max_outer_dev": 0.16,
+   "verdict": "agree"
+  },
+  {
+   "key": "109:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.0,
+   "max_inner_dev": 0.056,
+   "max_outer_dev": 0.368,
+   "verdict": "agree"
+  },
+  {
+   "key": "131:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.8,
+   "max_inner_dev": 0.085,
+   "max_outer_dev": 0.469,
+   "verdict": "agree"
+  },
+  {
+   "key": "146:2",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "图像噪点多，个别字(燔/日)辨认和边界精度较低"
+  },
+  {
+   "key": "161:13",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "之(与后)字上沿较难定，边界±15"
+  },
+  {
+   "key": "68:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.2,
+   "max_inner_dev": 0.082,
+   "max_outer_dev": 0.418,
+   "verdict": "agree"
+  },
+  {
+   "key": "72:3",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "樂上沿与作交界不确定"
+  },
+  {
+   "key": "121:5",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "末字于上沿可能含畫底横；于字形存疑"
+  },
+  {
+   "key": "133:2",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "二字间隙大，界线取中"
+  },
+  {
+   "key": "157:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.6,
+   "max_inner_dev": 0.481,
+   "max_outer_dev": 0.48,
+   "verdict": "cut_diff"
+  }
+ ]
+}

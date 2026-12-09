@@ -1,0 +1,150 @@
+{
+ "summary": {
+  "columns": 17,
+  "scored": 10,
+  "agree": 8,
+  "cut_diff": 0,
+  "count_diff": 2,
+  "unsure": 7,
+  "skip": 0,
+  "agree_rate": 0.8,
+  "count_agree_rate": 0.8
+ },
+ "rows": [
+  {
+   "key": "48:2",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "其(15)中间有空隙,字高约190,疑为单字"
+  },
+  {
+   "key": "80:13",
+   "n_ai": 25,
+   "n_ref": 21,
+   "pitch": 240.5,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "95:8",
+   "verdict": "unsure",
+   "n_ai": 24,
+   "n_ref": 25,
+   "note": "末字仅露出顶部约43px,被图底截断"
+  },
+  {
+   "key": "102:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.0,
+   "max_inner_dev": 0.091,
+   "max_outer_dev": 0.071,
+   "verdict": "agree"
+  },
+  {
+   "key": "133:11",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "第17字'而'上沿约3399,精度稍低"
+  },
+  {
+   "key": "166:4",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "第9字'保'上沿(约2310)精度稍低"
+  },
+  {
+   "key": "62:4",
+   "n_ai": 24,
+   "n_ref": 25,
+   "pitch": 188.0,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "86:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.8,
+   "max_inner_dev": 0.293,
+   "max_outer_dev": 0.627,
+   "verdict": "agree"
+  },
+  {
+   "key": "101:2",
+   "verdict": "unsure",
+   "n_ai": 23,
+   "n_ref": 25,
+   "note": "末字盛后在页框边被截仅露约26px，未计"
+  },
+  {
+   "key": "110:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.4,
+   "max_inner_dev": 0.071,
+   "max_outer_dev": 0.224,
+   "verdict": "agree"
+  },
+  {
+   "key": "162:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.8,
+   "max_inner_dev": 0.079,
+   "max_outer_dev": 0.049,
+   "verdict": "agree"
+  },
+  {
+   "key": "176:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.2,
+   "max_inner_dev": 0.07,
+   "max_outer_dev": 0.097,
+   "verdict": "agree"
+  },
+  {
+   "key": "67:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.7,
+   "max_inner_dev": 0.041,
+   "max_outer_dev": 0.32,
+   "verdict": "agree"
+  },
+  {
+   "key": "90:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.8,
+   "max_inner_dev": 0.085,
+   "max_outer_dev": 0.492,
+   "verdict": "agree"
+  },
+  {
+   "key": "101:8",
+   "verdict": "unsure",
+   "n_ai": 24,
+   "n_ref": 25,
+   "note": "last char cut at panel end (4743-4783); 21st char tall"
+  },
+  {
+   "key": "122:4",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "seg boundaries approximate by ~20px"
+  },
+  {
+   "key": "166:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.1,
+   "max_inner_dev": 0.077,
+   "max_outer_dev": 0.139,
+   "verdict": "agree"
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "summary": {
+  "columns": 17,
+  "scored": 12,
+  "agree": 12,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "unsure": 4,
+  "skip": 1,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "48:8",
+   "verdict": "skip",
+   "why": "列中勝與流之間有約190px整字空白（空格/缺字），無法確定字數"
+  },
+  {
+   "key": "70:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.2,
+   "max_inner_dev": 0.151,
+   "max_outer_dev": 0.08,
+   "verdict": "agree"
+  },
+  {
+   "key": "88:4",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 24,
+   "note": "第與子之間兩小字(七八?)字數/位置不確定"
+  },
+  {
+   "key": "116:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.4,
+   "max_inner_dev": 0.03,
+   "max_outer_dev": 0.016,
+   "verdict": "agree"
+  },
+  {
+   "key": "128:2",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "不/乘交界與工字上下間隙略不確定"
+  },
+  {
+   "key": "152:6",
+   "n_ai": 24,
+   "n_ref": 24,
+   "pitch": 187.3,
+   "max_inner_dev": 0.078,
+   "max_outer_dev": 0.067,
+   "verdict": "agree"
+  },
+  {
+   "key": "67:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.0,
+   "max_inner_dev": 0.136,
+   "max_outer_dev": 0.102,
+   "verdict": "agree"
+  },
+  {
+   "key": "71:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.5,
+   "max_inner_dev": 0.108,
+   "max_outer_dev": 0.312,
+   "verdict": "agree"
+  },
+  {
+   "key": "103:13",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "第13字(y2939-3140)偏高,边界不确定"
+  },
+  {
+   "key": "119:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.0,
+   "max_inner_dev": 0.066,
+   "max_outer_dev": 0.263,
+   "verdict": "agree"
+  },
+  {
+   "key": "131:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.7,
+   "max_inner_dev": 0.059,
+   "max_outer_dev": 0.431,
+   "verdict": "agree"
+  },
+  {
+   "key": "155:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 183.9,
+   "max_inner_dev": 0.075,
+   "max_outer_dev": 0.101,
+   "verdict": "agree"
+  },
+  {
+   "key": "69:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.3,
+   "max_inner_dev": 0.052,
+   "max_outer_dev": 0.091,
+   "verdict": "agree"
+  },
+  {
+   "key": "83:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.2,
+   "max_inner_dev": 0.048,
+   "max_outer_dev": 0.101,
+   "verdict": "agree"
+  },
+  {
+   "key": "111:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.4,
+   "max_inner_dev": 0.079,
+   "max_outer_dev": 0.187,
+   "verdict": "agree"
+  },
+  {
+   "key": "122:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.7,
+   "max_inner_dev": 0.06,
+   "max_outer_dev": 0.13,
+   "verdict": "agree"
+  },
+  {
+   "key": "149:10",
+   "verdict": "unsure",
+   "n_ai": 24,
+   "n_ref": 25,
+   "note": "第4字疑为单横画“一”，占位较大；其余清楚"
+  }
+ ]
+}

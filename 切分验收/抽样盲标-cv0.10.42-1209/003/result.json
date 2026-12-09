@@ -1,0 +1,164 @@
+{
+ "summary": {
+  "columns": 17,
+  "scored": 15,
+  "agree": 15,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "unsure": 2,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "61:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.7,
+   "max_inner_dev": 0.106,
+   "max_outer_dev": 0.167,
+   "verdict": "agree"
+  },
+  {
+   "key": "87:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.4,
+   "max_inner_dev": 0.067,
+   "max_outer_dev": 0.016,
+   "verdict": "agree"
+  },
+  {
+   "key": "101:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.3,
+   "max_inner_dev": 0.196,
+   "max_outer_dev": 0.29,
+   "verdict": "agree"
+  },
+  {
+   "key": "106:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.2,
+   "max_inner_dev": 0.202,
+   "max_outer_dev": 0.187,
+   "verdict": "agree"
+  },
+  {
+   "key": "121:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.3,
+   "max_inner_dev": 0.068,
+   "max_outer_dev": 0.097,
+   "verdict": "agree"
+  },
+  {
+   "key": "131:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.0,
+   "max_inner_dev": 0.04,
+   "max_outer_dev": 0.069,
+   "verdict": "agree"
+  },
+  {
+   "key": "80:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.2,
+   "max_inner_dev": 0.06,
+   "max_outer_dev": 0.185,
+   "verdict": "agree"
+  },
+  {
+   "key": "89:10",
+   "verdict": "unsure",
+   "n_ai": 34,
+   "n_ref": 25,
+   "note": "char6 二 (1519-1605) and tall 4505-4640 char / 4645-4760 split judged"
+  },
+  {
+   "key": "101:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.5,
+   "max_inner_dev": 0.05,
+   "max_outer_dev": 0.141,
+   "verdict": "agree"
+  },
+  {
+   "key": "111:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.7,
+   "max_inner_dev": 0.284,
+   "max_outer_dev": 0.033,
+   "verdict": "agree"
+  },
+  {
+   "key": "123:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.6,
+   "max_inner_dev": 0.043,
+   "max_outer_dev": 0.128,
+   "verdict": "agree"
+  },
+  {
+   "key": "133:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.2,
+   "max_inner_dev": 0.055,
+   "max_outer_dev": 0.036,
+   "verdict": "agree"
+  },
+  {
+   "key": "81:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.6,
+   "max_inner_dev": 0.076,
+   "max_outer_dev": 0.054,
+   "verdict": "agree"
+  },
+  {
+   "key": "100:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.0,
+   "max_inner_dev": 0.053,
+   "max_outer_dev": 0.083,
+   "verdict": "agree"
+  },
+  {
+   "key": "103:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.2,
+   "max_inner_dev": 0.27,
+   "max_outer_dev": 0.021,
+   "verdict": "agree"
+  },
+  {
+   "key": "116:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.1,
+   "max_inner_dev": 0.074,
+   "max_outer_dev": 0.022,
+   "verdict": "agree"
+  },
+  {
+   "key": "127:3",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "天字顶部与徇/天界线读数有约20px分歧"
+  }
+ ]
+}

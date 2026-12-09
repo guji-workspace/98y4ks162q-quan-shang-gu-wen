@@ -1,0 +1,156 @@
+{
+ "summary": {
+  "columns": 17,
+  "scored": 12,
+  "agree": 12,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "unsure": 4,
+  "skip": 1,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "46:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.8,
+   "max_inner_dev": 0.044,
+   "max_outer_dev": 0.063,
+   "verdict": "agree"
+  },
+  {
+   "key": "57:10",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "部分字形难辨/个别界线±20"
+  },
+  {
+   "key": "83:4",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "部分字形难辨/个别界线±20"
+  },
+  {
+   "key": "109:7",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "144:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.3,
+   "max_inner_dev": 0.066,
+   "max_outer_dev": 0.067,
+   "verdict": "agree"
+  },
+  {
+   "key": "156:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 181.6,
+   "max_inner_dev": 0.112,
+   "max_outer_dev": 0.069,
+   "verdict": "agree"
+  },
+  {
+   "key": "51:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.4,
+   "max_inner_dev": 0.117,
+   "max_outer_dev": 0.064,
+   "verdict": "agree"
+  },
+  {
+   "key": "65:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.0,
+   "max_inner_dev": 0.052,
+   "max_outer_dev": 0.07,
+   "verdict": "agree"
+  },
+  {
+   "key": "92:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.7,
+   "max_inner_dev": 0.082,
+   "max_outer_dev": 0.059,
+   "verdict": "agree"
+  },
+  {
+   "key": "123:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.9,
+   "max_inner_dev": 0.075,
+   "max_outer_dev": 0.097,
+   "verdict": "agree"
+  },
+  {
+   "key": "148:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 193.9,
+   "max_inner_dev": 0.079,
+   "max_outer_dev": 0.364,
+   "verdict": "agree"
+  },
+  {
+   "key": "161:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.1,
+   "max_inner_dev": 0.075,
+   "max_outer_dev": 0.029,
+   "verdict": "agree"
+  },
+  {
+   "key": "55:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.1,
+   "max_inner_dev": 0.242,
+   "max_outer_dev": 0.366,
+   "verdict": "agree"
+  },
+  {
+   "key": "65:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.6,
+   "max_inner_dev": 0.121,
+   "max_outer_dev": 0.293,
+   "verdict": "agree"
+  },
+  {
+   "key": "108:11",
+   "verdict": "unsure",
+   "n_ai": 24,
+   "n_ref": 24,
+   "note": "末字者下沿被裁到图底，末界为估计"
+  },
+  {
+   "key": "138:10",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "兵/六界、二字(两横)界、守首为估计"
+  },
+  {
+   "key": "149:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.1,
+   "max_inner_dev": 0.07,
+   "max_outer_dev": 0.088,
+   "verdict": "agree"
+  }
+ ]
+}
