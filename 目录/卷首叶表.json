@@ -201,7 +201,7 @@
      "collection": "han",
      "juan": 22,
      "page_from": 146,
-     "page_to": 165
+     "page_to": 164
     }
    ],
    "mulu": []
@@ -255,7 +255,7 @@
      "collection": "han",
      "juan": 30,
      "page_from": 154,
-     "page_to": 175
+     "page_to": 174
     }
    ],
    "mulu": []
@@ -363,7 +363,7 @@
      "collection": "han",
      "juan": 46,
      "page_from": 146,
-     "page_to": 165
+     "page_to": 164
     }
    ],
    "mulu": []
@@ -423,7 +423,7 @@
      "collection": "han",
      "juan": 55,
      "page_from": 160,
-     "page_to": 179
+     "page_to": 178
     }
    ],
    "mulu": []
@@ -1543,7 +1543,7 @@
      "candidate": 142,
      "confidence": "review",
      "ocr_score": 0.35,
-     "page_to": 165
+     "page_to": 164
     }
    ],
    "mulu": []
@@ -5147,7 +5147,7 @@
      "candidate": null,
      "confidence": "ocr",
      "ocr_score": 0.7,
-     "page_to": 151
+     "page_to": 150
     }
    ],
    "mulu": []
@@ -5216,7 +5216,7 @@
      "candidate": null,
      "confidence": "ocr",
      "ocr_score": 0.59,
-     "page_to": 151
+     "page_to": 150
     }
    ],
    "mulu": []
@@ -5405,7 +5405,7 @@
      "candidate": 146,
      "confidence": "review",
      "ocr_score": 0.36,
-     "page_to": 167
+     "page_to": 166
     }
    ],
    "mulu": []
@@ -6926,7 +6926,7 @@
      "candidate": null,
      "confidence": "review",
      "ocr_score": 0,
-     "page_to": 189
+     "page_to": 188
     }
    ],
    "mulu": []

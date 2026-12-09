@@ -105,6 +105,8 @@ def manual_vol(n, pages):
     for p in m["blank"]: kind[p] = "blank"
     for a, b in m["toc"]:
         for p in range(a, b + 1): kind[p] = "toc"
+    for a, b in m.get("afterword", []):
+        for p in range(a, b + 1): kind[p] = "afterword"
     juan = sht[str(n)]["juan"]
     def body_label(a, b):
         hit = [j for j in juan if j["page_from"] <= b and j["page_to"] >= a]
@@ -121,11 +123,11 @@ def manual_vol(n, pages):
     segs.append(cur)
     out = []
     for a, b, k in segs:
-        lab = body_label(a, b) if k == "body" else {"cover": "书衣／黑封底", "blank": "全空叶（版框空白）", "toc": "目錄叶"}[k]
+        lab = body_label(a, b) if k == "body" else {"cover": "书衣／黑封底", "blank": "全空叶（版框空白）", "toc": "目錄叶", "afterword": "跋"}[k]
         if k == "toc":
             z = [j["collection"] for j in juan][0] if n != 3 else "qin"
             lab = f"{ZT[z]}目錄"
-        if a == b and str(a) in m["notes"] and k != "body": lab = m["notes"][str(a)]
+        if str(a) in m["notes"] and k not in ("body",) and (a == b or k == "afterword"): lab = m["notes"][str(a)]
         out.append(seg(a, b, k, lab))
     heads = []
     for a, b in m["toc"]:
