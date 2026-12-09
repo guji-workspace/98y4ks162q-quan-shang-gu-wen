@@ -32,10 +32,12 @@ jobs:
                       pages = []
                       for m in md:
                           if m["name"] == "data":
-                              for p in m["value"]:
-                                  d = {x["name"]: x["value"] for x in p["value"]} if isinstance(p["value"], list) else p
-                                  pages.append([d.get("width"), d.get("height")])
-                      out.setdefault("_raw", {})[v] = json.dumps([[m["name"], json.dumps(m["value"])[:600]] for m in md if m["name"] != "text"], ensure_ascii=False)
+                              for e in m["value"]:
+                                  if e["name"] == "pages":
+                                      for p in e["value"]:
+                                          d = {x["name"]: x["value"] for x in p["value"]}
+                                          pages.append([d.get("width"), d.get("height")])
+                      out.setdefault("_raw", {})[v] = ""
                       ws = [p[0] for p in pages if p[0]]
                       out[v] = {"n": len(pages), "w_median": statistics.median(ws) if ws else None, "widths": ws}
                       break
