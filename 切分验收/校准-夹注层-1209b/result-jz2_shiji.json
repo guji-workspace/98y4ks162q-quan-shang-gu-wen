@@ -1,0 +1,100 @@
+{
+ "summary": {
+  "columns": 12,
+  "scored": 12,
+  "agree": 12,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 0,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "3:4",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "18:5",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "18:6",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "33:6",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "38:3",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "66:7",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "70:4",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "70:5",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "117:6",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "117:8",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "120:3",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "120:8",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  }
+ ]
+}

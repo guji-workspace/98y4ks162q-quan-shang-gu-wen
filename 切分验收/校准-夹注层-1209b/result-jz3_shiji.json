@@ -1,0 +1,37 @@
+{
+ "summary": {
+  "columns": 3,
+  "scored": 3,
+  "agree": 3,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 0,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "7:3",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "17:4",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "106:5",
+   "n_seg_ai": 8,
+   "n_seg_ref": 8,
+   "verdict": "agree",
+   "diff": []
+  }
+ ]
+}
