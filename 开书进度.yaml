@@ -1,6 +1,6 @@
 book_id: 98y4ks162q
 work_id: d59f2nqql5hc
-updated: 2026-12-07
+updated: 2026-12-09
 approvals:   # 用户 2026-12-06 授权，范围只限本书
   - 建工作区仓
   - guji db push（进中心库）
@@ -13,7 +13,7 @@ approvals:   # 用户 2026-12-06 授权，范围只限本书
   - 先行册产物包上传、新册首跑标 main、按流程 land（不含首次发站，G2 另问）
   - 新书首次跑带 GUJI_ALLOW_NO_EVENTS=1
   - 国内书影压缩与 COS 上传（只存储，不对外展示）
-  - book-text、book-index 提交/PR/合并（含首次直推 book-text dev）；书仓文档 PR 自审自合
+  - 按《仓库操作规范》（ai-team 通用/仓库操作规范.md，唯一真源 12-09）：流程内一律自动批准、事后一行报；书仓/guji-agent/ai-team/dataset 直推，cv/manager/book-text 推 dev；只有花钱、改方案本身、新增混用字组、首发新书、不可恢复批量永久删除才问用户
   - 自己书仓加 GitHub Actions 取原图
   - 付费大模型单次 ≤30 美元
 steps:
@@ -30,9 +30,9 @@ waiting_on_user: []   # 493 册已解决：坏页用 SSID 补配（见 1c-patch�
 # 1f 新字形库重跑（12-07，SGW 记）
 rerun_1f:
   jobs: {"001": 23059, "002": 23060}   # GM2 代交 12-08，cv 0.10.38 + glyph_pin 1 + max_raised_hint 0 + mem_gb 4，整册带包；23056/23057、23039/23041 已取消，22989/22990 为旧切分基线
-  glyph_snapshot: "g1（689 例 AI 级＋借库），清单已 push 中心库；快照上传由 GM2 后台代传，传完 pin-verify"
+  glyph_snapshot: "g2（12-09，自有 17,482 例/2,459 字：人裁 689＋AI 级 16,793，批号 H-g2-1209＋借库），已推中心库、upload、pin-verify 通过；001–012 钉 pin 2 重跑"
   jobs_v2corpus: {"001": 23167, "002": 23168}   # 12-09 GM2 代交：cv 0.10.38 pin g1 从 align_ref，只换 v2 语料，对照 23059/23060
-  waiting_on: "CV2 补 grid_track 算法（约 12-09，PR＋A/B 数字，给 params grid_track:true）与 seg_screen edge_ink 修复；拿到后试跑 001/002 整册，按原因码报放行率。12-08 第1轮：001 正文81.5%、002 正文82.0%，主因是 column_grid 与界行相位错开（001 正文40页、002 38页）"
+  waiting_on: "不再等 CV2（用户 12-09 新规：切分问题各书自己研究、自己找本书办法做完再交经验）。当前：g2 钉 pin2 整册对照 #23406–23417；T8 剩余坏列（首部错相/右端阴影偏列/界线压笔画/题署小字）自己做 A/B。"
   # 12-08 CV2 机检：现包 59% 列切成 26 格（列闸抬头 hint）。已写 params.column_gate.max_raised_hint:0 进 100 册 yaml 并推库(rev 2205207)；#23039/#23041 作废，请 GM2 取消并从 column_geometry 带 glyph_pin 1 重交。002 p55/p59/p62 row_segment 报错待 cv 补丁，p31/p98/p105 整页24格待看。
 
   jobs_baseline_0940: {"001": 23226, "002": 23228}   # 12-09 cv0.10.40 新基线
