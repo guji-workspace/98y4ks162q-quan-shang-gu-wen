@@ -1,0 +1,51 @@
+name: commons-pagesize
+# 取 CADAL08 各册 DjVu 每页宽高（Commons imageinfo metadata），只传小 json，不下 djvu。
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "CADAL08 册号后三位，逗号分隔（470–570）"
+        default: "474"
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: query
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          mkdir -p rep
+          python3 - <<'PY'
+          import json, os, time, urllib.parse, urllib.request, statistics
+          UA = "guji-sgw-fetch/1.0 (https://github.com/guji-workspace)"
+          titles = json.load(open("目录/cadal08-commons-titles.json"))
+          out = {}
+          for v in [x.strip() for x in os.environ["IDS"].split(",") if x.strip()]:
+              q = urllib.parse.urlencode({"action": "query", "format": "json", "formatversion": 2,
+                                          "titles": "File:" + titles[v], "prop": "imageinfo", "iiprop": "metadata"})
+              for i in range(6):
+                  try:
+                      req = urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + q, headers={"User-Agent": UA})
+                      page = json.load(urllib.request.urlopen(req, timeout=120))["query"]["pages"][0]
+                      md = page["imageinfo"][0]["metadata"]
+                      pages = []
+                      for m in md:
+                          if m["name"] == "data":
+                              for p in m["value"]:
+                                  d = {x["name"]: x["value"] for x in p["value"]} if isinstance(p["value"], list) else p
+                                  pages.append([d.get("width"), d.get("height")])
+                      ws = [p[0] for p in pages if p[0]]
+                      out[v] = {"n": len(pages), "w_median": statistics.median(ws) if ws else None, "widths": ws}
+                      break
+                  except Exception as e:
+                      print(v, "retry", i, repr(e)[:200]); time.sleep(15 * (i + 1))
+              time.sleep(2)
+          json.dump(out, open("rep/pagesize.json", "w"), ensure_ascii=False)
+          print({k: (x["n"], x["w_median"]) for k, x in out.items()})
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pagesize-${{ github.run_id }}
+          path: rep/
+          retention-days: 2
