@@ -1,0 +1,24 @@
+{
+ "summary": {
+  "columns": 1,
+  "scored": 1,
+  "agree": 1,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "unsure": 0,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "102:6",
+   "n_ai": 21,
+   "n_ref": 21,
+   "pitch": 114.6,
+   "max_inner_dev": 0.128,
+   "max_outer_dev": 0.219,
+   "verdict": "agree"
+  }
+ ]
+}

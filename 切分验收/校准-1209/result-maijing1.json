@@ -1,0 +1,51 @@
+{
+ "summary": {
+  "columns": 4,
+  "scored": 4,
+  "agree": 4,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "unsure": 0,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "6:10",
+   "n_ai": 7,
+   "n_ref": 7,
+   "pitch": 164.6,
+   "max_inner_dev": 0.082,
+   "max_outer_dev": 0.258,
+   "verdict": "agree"
+  },
+  {
+   "key": "31:9",
+   "n_ai": 20,
+   "n_ref": 20,
+   "pitch": 159.5,
+   "max_inner_dev": 0.098,
+   "max_outer_dev": 0.155,
+   "verdict": "agree"
+  },
+  {
+   "key": "43:4",
+   "n_ai": 7,
+   "n_ref": 7,
+   "pitch": 158.6,
+   "max_inner_dev": 0.066,
+   "max_outer_dev": 0.106,
+   "verdict": "agree"
+  },
+  {
+   "key": "62:7",
+   "n_ai": 20,
+   "n_ref": 20,
+   "pitch": 160.8,
+   "max_inner_dev": 0.078,
+   "max_outer_dev": 0.128,
+   "verdict": "agree"
+  }
+ ]
+}

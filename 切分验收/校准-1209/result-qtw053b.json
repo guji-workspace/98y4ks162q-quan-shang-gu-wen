@@ -1,0 +1,33 @@
+{
+ "summary": {
+  "columns": 2,
+  "scored": 2,
+  "agree": 2,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "unsure": 0,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "154:8",
+   "n_ai": 22,
+   "n_ref": 22,
+   "pitch": 197.0,
+   "max_inner_dev": 0.177,
+   "max_outer_dev": 0.238,
+   "verdict": "agree"
+  },
+  {
+   "key": "159:4",
+   "n_ai": 22,
+   "n_ref": 22,
+   "pitch": 200.9,
+   "max_inner_dev": 0.147,
+   "max_outer_dev": 0.059,
+   "verdict": "agree"
+  }
+ ]
+}
