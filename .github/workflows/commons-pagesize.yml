@@ -43,7 +43,7 @@ jobs:
                       print(v, "retry", i, repr(e)[:200]); time.sleep(15 * (i + 1))
               time.sleep(2)
           json.dump(out, open("rep/pagesize.json", "w"), ensure_ascii=False)
-          print({k: (x["n"], x["w_median"]) for k, x in out.items()})
+          print({k: (x["n"], x["w_median"]) for k, x in out.items() if k != "_raw"})
           PY
       - uses: actions/upload-artifact@v4
         with:
