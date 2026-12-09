@@ -31,5 +31,6 @@ waiting_on_user: []   # 493 册已解决：坏页用 SSID 补配（见 1c-patch�
 rerun_1f:
   jobs: {"001": 23059, "002": 23060}   # GM2 代交 12-08，cv 0.10.38 + glyph_pin 1 + max_raised_hint 0 + mem_gb 4，整册带包；23056/23057、23039/23041 已取消，22989/22990 为旧切分基线
   glyph_snapshot: "g1（689 例 AI 级＋借库），清单已 push 中心库；快照上传由 GM2 后台代传，传完 pin-verify"
+  jobs_v2corpus: {"001": 23167, "002": 23168}   # 12-09 GM2 代交：cv 0.10.38 pin g1 从 align_ref，只换 v2 语料，对照 23059/23060
   waiting_on: "CV2 补 grid_track 算法（约 12-09，PR＋A/B 数字，给 params grid_track:true）与 seg_screen edge_ink 修复；拿到后试跑 001/002 整册，按原因码报放行率。12-08 第1轮：001 正文81.5%、002 正文82.0%，主因是 column_grid 与界行相位错开（001 正文40页、002 38页）"
   # 12-08 CV2 机检：现包 59% 列切成 26 格（列闸抬头 hint）。已写 params.column_gate.max_raised_hint:0 进 100 册 yaml 并推库(rev 2205207)；#23039/#23041 作废，请 GM2 取消并从 column_geometry 带 glyph_pin 1 重交。002 p55/p59/p62 row_segment 报错待 cv 补丁，p31/p98/p105 整页24格待看。
