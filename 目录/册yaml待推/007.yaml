@@ -8,6 +8,6 @@ references:
   - file: wikisource_vol/007.plain.txt
     quality: best
     label: 维基文库（整篇文本，非逐列）
-# 页型声明：目录/卷首与目录叶方案.md（12-07；001 目测定稿，其余为骨架，待逐页核）
+# 页型声明：目录/卷首与目录叶方案.md；本册 12-09 看图核定（目录/页型人工核定.json），cover 含书衣、封底与全空叶
 page_kinds:
-  cover: [1, 176]
+  cover: [1, 23, 153, 175, 176]

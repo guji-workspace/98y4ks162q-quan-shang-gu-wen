@@ -89,8 +89,57 @@ for v in tab["vol"]:
     vols.append({"vol": n, "pages": pages, "status": "骨架（自册卷表机器生成，未逐页核）",
                  "segments": segs, "headings": heads})
 
+# ---- 003–012 册：人工核定（看图），见 页型人工核定.json ----
+CN = "零一二三四五六七八九"
+def cn(n):
+    if n < 10: return CN[n]
+    if n < 20: return "十" + (CN[n - 10] if n > 10 else "")
+    if n < 100: return CN[n // 10] + "十" + (CN[n % 10] if n % 10 else "")
+    return CN[n // 100] + "百" + ("" if n % 100 == 0 else (CN[0] + CN[n % 100] if n % 100 < 10 else cn(n % 100) if n % 100 >= 20 else "一" + cn(n % 100)))
+rev = json.load(open(HERE / "页型人工核定.json", encoding="utf-8"))["vols"]
+sht = json.load(open(HERE / "卷首叶表.json", encoding="utf-8"))["vols"]
+ZT = {z["code"]: z["title"] for z in tab["zhong"]}
+def manual_vol(n, pages):
+    m = rev[str(n)]; kind = {}
+    for p in m["cover"]: kind[p] = "cover"
+    for p in m["blank"]: kind[p] = "blank"
+    for a, b in m["toc"]:
+        for p in range(a, b + 1): kind[p] = "toc"
+    juan = sht[str(n)]["juan"]
+    def body_label(a, b):
+        hit = [j for j in juan if j["page_from"] <= b and j["page_to"] >= a]
+        if not hit: return "正文"
+        names = [f'{ZT[j["collection"]]}卷{cn(j["juan"])}' for j in hit]
+        return "正文：" + (names[0] if len(names) == 1 else names[0] + "至" + names[-1])
+    segs, cur = [], None
+    for p in range(1, pages + 1):
+        k = kind.get(p, "body")
+        if cur and cur[2] == k: cur[1] = p
+        else:
+            if cur: segs.append(cur)
+            cur = [p, p, k]
+    segs.append(cur)
+    out = []
+    for a, b, k in segs:
+        lab = body_label(a, b) if k == "body" else {"cover": "书衣／黑封底", "blank": "全空叶（版框空白）", "toc": "目錄叶"}[k]
+        if k == "toc":
+            z = [j["collection"] for j in juan][0] if n != 3 else "qin"
+            lab = f"{ZT[z]}目錄"
+        if a == b and str(a) in m["notes"] and k != "body": lab = m["notes"][str(a)]
+        out.append(seg(a, b, k, lab))
+    heads = []
+    for a, b in m["toc"]:
+        z = "qin" if n == 3 else juan[0]["collection"]
+        heads.append({"level": 1, "label": ZT[z] + "目錄", "page": a, "note": "目錄叶自成 L1，種不立标题"})
+    for j in juan:
+        heads.append({"level": 1, "label": f'卷{cn(j["juan"])}', "page": j["page_from"], "note": f'{ZT[j["collection"]]}卷{cn(j["juan"])}卷首叶（看图核对）'})
+    heads.sort(key=lambda h: h["page"])
+    notes = {int(k): v for k, v in m["notes"].items()}
+    return {"vol": n, "pages": pages, "status": "看图定稿（接触图＋疑难页大图；待钉位再核）", "segments": out, "headings": heads, "page_notes": {str(k): notes[k] for k in sorted(notes)}}
+vols = [manual_vol(v["vol"], v["pages"]) if str(v["vol"]) in rev else v for v in vols]
+
 out = {
-    "note": "页型表：每册按页段声明页型与标题符骨架。001 册为落样（目测）；其余册仅骨架。kind 含义见 目录/卷首与目录叶方案.md。cv 声明：zhiming、toc、paibei 都写 roster，blank/cover 写 cover，text 按正文切、无参校 no_ref（GM1 12-07 答复）。",
+    "note": "页型表：每册按页段声明页型与标题符骨架。001 册为落样（目测）；003–012 册看图核定（目录/页型人工核定.json）；其余册仅骨架。kind 含义见 目录/卷首与目录叶方案.md。cv 声明：zhiming、toc、paibei 都写 roster，blank/cover 写 cover，text 按正文切、无参校 no_ref（GM1 12-07 答复）。",
     "book_id": tab["book_id"],
     "layout_rule": "roster 类叶（职名、總目、各種目錄首叶）列位＝版心＋12 正文列＋界行外的最右标题列＝14；按页写 expected_cols_pages（border_detect／column_geometry／border_detect_gate 三处同值）。001 实测 p34/p22 用 14（标题列切 8／2 格，版心列自动不当正文）；p10 用 13 或 14 皆可标题列对（14 时版心被当 roster 多切，版心非正文可忽略）。无标题列的叶（敘、凡例、总目续叶、目錄续叶）用正文列数。標題列只出现在每個件的首叶。",
     "heading_levels": ["卷", "作者", "篇"],
