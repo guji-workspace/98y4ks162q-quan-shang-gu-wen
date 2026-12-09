@@ -1,0 +1,68 @@
+name: census
+# 普查接触图：下 djvu，出整页缩略图表＋右上卷题区表＋墨量（或指定页的右上放大图），只传小图。
+on:
+  workflow_dispatch:
+    inputs:
+      groups:
+        description: 'JSON 数组，每项一个 job 的册号（后三位）逗号串，如 ["473,474","475"]'
+        default: '["473"]'
+      zoom:
+        description: "可选：放大页，如 473=2,5;490=33（填了就只出放大图）"
+        default: ""
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        env:
+          G: ${{ inputs.groups }}
+        run: echo "matrix=$(python3 -c "import json,os;print(json.dumps({'g':json.loads(os.environ['G'])}))")" >> "$GITHUB_OUTPUT"
+  run:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q djvulibre-bin python3-numpy python3-pil
+      - name: fetch and render
+        env:
+          IDS: ${{ matrix.g }}
+          ZOOM: ${{ inputs.zoom }}
+        run: |
+          mkdir -p dl rep
+          UA="guji-sgw-fetch/1.0 (https://github.com/guji-workspace)"
+          for v in $(echo "$IDS" | tr ',' ' '); do
+            title=$(python3 -c "import json,sys;print(json.load(open('目录/cadal08-commons-titles.json'))[sys.argv[1]])" "$v")
+            enc=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote('File:'+sys.argv[1]))" "$title")
+            for i in 1 2 3 4 5; do
+              api=$(curl -sS -A "$UA" "https://commons.wikimedia.org/w/api.php?action=query&titles=${enc}&prop=imageinfo&iiprop=url|sha1|size&format=json") && url=$(echo "$api" | python3 -c "import sys,json;d=json.load(sys.stdin);print(list(d['query']['pages'].values())[0]['imageinfo'][0]['url'])") && break
+              sleep $((i*20))
+            done
+            sha1=$(echo "$api" | python3 -c "import sys,json;d=json.load(sys.stdin);print(list(d['query']['pages'].values())[0]['imageinfo'][0]['sha1'])")
+            f="dl/CADAL08000${v}.djvu"
+            for i in 1 2 3 4 5; do curl -sS -L -A "$UA" -o "$f" "$url" && break; sleep $((i*20)); done
+            got=$(sha1sum "$f" | cut -d' ' -f1)
+            echo "$v sha1 want=$sha1 got=$got" | tee -a rep/sha1.txt
+            [ "$got" = "$sha1" ] || { echo "sha1 不一致 $v"; continue; }
+            if [ -n "$ZOOM" ]; then
+              pg=$(python3 -c "
+          import os,sys
+          for part in os.environ['ZOOM'].split(';'):
+              k,v=part.split('=')
+              if k==sys.argv[1]: print('zoom='+v)" "$v")
+              [ -n "$pg" ] && python3 tools/census_sheets.py "$f" rep "$pg"
+            else
+              python3 tools/census_sheets.py "$f" rep
+            fi
+            rm -f "$f"
+            sleep 3
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: census-${{ strategy.job-index }}-${{ github.run_id }}
+          path: rep/
+          retention-days: 2
