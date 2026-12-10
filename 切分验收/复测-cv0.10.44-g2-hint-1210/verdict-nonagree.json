@@ -1,38 +1,260 @@
 {
- "002:88:4": "product_ok(目视0.3倍叠线)",
- "002:128:2": "product_bad(沿用旧裁决,几何同旧)",
- "002:103:13": "product_ok(目视0.3倍叠线)",
- "002:149:10": "product_ok(目视0.3倍叠线)",
- "003:89:10": "product_bad",
- "003:127:3": "product_ok(目视0.3倍叠线)",
- "004:57:10": "product_ok(目视0.3倍叠线)",
- "004:83:4": "product_ok(目视0.3倍叠线)",
- "004:108:11": "product_ok(目视0.3倍叠线)",
- "004:138:10": "product_ok(目视0.3倍叠线)",
- "005:134:10": "product_bad",
- "005:146:2": "product_ok(目视0.3倍叠线)",
- "005:161:13": "product_ok(目视0.3倍叠线)",
- "005:72:3": "product_ok(目视0.3倍叠线)",
- "005:121:5": "product_ok(目视0.3倍叠线)",
- "005:133:2": "product_ok(沿用旧裁决,几何同旧)",
- "007:87:2": "product_ok(目视0.3倍叠线)",
- "007:105:13": "product_ok(目视0.3倍叠线)",
- "007:118:8": "product_ok(目视0.3倍叠线)",
- "007:123:13": "product_ok(目视0.3倍叠线)",
- "007:135:9": "product_ok(目视0.3倍叠线)",
- "010:48:2": "product_ok(目视0.3倍叠线)",
- "010:80:13": "product_bad(沿用旧裁决,几何同旧)",
- "010:95:8": "product_ok(目视0.3倍叠线)",
- "010:133:11": "product_ok(目视0.3倍叠线)",
- "010:166:4": "product_ok(目视0.3倍叠线)",
- "010:101:2": "product_ok(目视0.3倍叠线)",
- "010:101:8": "product_ok(目视0.3倍叠线)",
- "010:122:4": "product_ok(目视0.3倍叠线)",
- "011:135:11": "product_ok(沿用旧裁决,几何同旧)",
- "011:52:9": "product_ok(目视0.3倍叠线)",
- "011:73:12": "product_bad",
- "011:105:10": "product_ok(目视0.3倍叠线)",
- "011:118:3": "product_bad(沿用旧裁决,几何同旧)",
- "011:53:5": "product_bad(沿用旧裁决,几何同旧)",
- "011:128:1": "product_ok(目视0.3倍叠线)"
+ "002:88:4": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "002:128:2": {
+  "verdict": "product_bad(沿用旧裁决,几何同旧)",
+  "scale": "沿用旧裁决"
+ },
+ "002:103:13": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "002:149:10": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [
+   18,
+   23
+  ],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "003:89:10": {
+  "verdict": "product_bad",
+  "scale": 1,
+  "flagged_checked": [
+   1,
+   3,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   20,
+   22,
+   23
+  ],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "003:127:3": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "004:57:10": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "004:83:4": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [
+   15
+  ],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "004:108:11": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "004:138:10": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "005:134:10": {
+  "verdict": "product_bad",
+  "scale": 1,
+  "flagged_checked": [
+   2,
+   7,
+   8,
+   9,
+   11,
+   13,
+   14,
+   15,
+   17,
+   22
+  ],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "005:146:2": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "005:161:13": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "005:72:3": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [
+   1,
+   7,
+   23
+  ],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "005:121:5": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "005:133:2": {
+  "verdict": "product_ok(沿用旧裁决,几何同旧)",
+  "scale": "沿用旧裁决"
+ },
+ "007:87:2": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "007:105:13": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "007:118:8": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "007:123:13": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "007:135:9": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [
+   23
+  ],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "010:48:2": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [
+   22
+  ],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "010:80:13": {
+  "verdict": "product_bad(沿用旧裁决,几何同旧)",
+  "scale": "沿用旧裁决"
+ },
+ "010:95:8": {
+  "verdict": "product_bad",
+  "scale": 1,
+  "flagged_checked": [
+   19,
+   21,
+   22,
+   23,
+   24
+  ],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "010:133:11": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [
+   13
+  ],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "010:166:4": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "010:101:2": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "010:101:8": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "010:122:4": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "011:135:11": {
+  "verdict": "product_ok(沿用旧裁决,几何同旧)",
+  "scale": "沿用旧裁决"
+ },
+ "011:52:9": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "011:73:12": {
+  "verdict": "product_bad",
+  "scale": 1,
+  "flagged_checked": [
+   17,
+   18
+  ],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "011:105:10": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [
+   6
+  ],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ },
+ "011:118:3": {
+  "verdict": "product_bad(沿用旧裁决,几何同旧)",
+  "scale": "沿用旧裁决"
+ },
+ "011:53:5": {
+  "verdict": "product_bad(沿用旧裁决,几何同旧)",
+  "scale": "沿用旧裁决"
+ },
+ "011:128:1": {
+  "verdict": "product_ok",
+  "scale": 1,
+  "flagged_checked": [],
+  "note": "≥1倍原图逐 flagged 线复核（12-10）；未 flagged 的线墨占比<0.25 落在间隙"
+ }
 }
