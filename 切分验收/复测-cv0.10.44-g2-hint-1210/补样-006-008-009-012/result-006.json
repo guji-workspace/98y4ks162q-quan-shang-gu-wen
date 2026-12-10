@@ -1,0 +1,161 @@
+{
+ "summary": {
+  "columns": 17,
+  "scored": 15,
+  "agree": 13,
+  "cut_diff": 0,
+  "count_diff": 2,
+  "seg_diff": 0,
+  "unsure": 2,
+  "skip": 0,
+  "agree_rate": 0.867,
+  "count_agree_rate": 0.867
+ },
+ "rows": [
+  {
+   "key": "54:13",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "夏九...重 25字; 即/泄 间隙很小"
+  },
+  {
+   "key": "59:2",
+   "n_ai": 23,
+   "n_ref": 24,
+   "pitch": 187.8,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "62:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.9,
+   "max_inner_dev": 0.077,
+   "max_outer_dev": 0.046,
+   "verdict": "agree"
+  },
+  {
+   "key": "71:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.7,
+   "max_inner_dev": 0.071,
+   "max_outer_dev": 0.419,
+   "verdict": "agree"
+  },
+  {
+   "key": "75:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.1,
+   "max_inner_dev": 0.064,
+   "max_outer_dev": 0.075,
+   "verdict": "agree"
+  },
+  {
+   "key": "79:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.0,
+   "max_inner_dev": 0.066,
+   "max_outer_dev": 0.364,
+   "verdict": "agree"
+  },
+  {
+   "key": "87:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.2,
+   "max_inner_dev": 0.053,
+   "max_outer_dev": 0.284,
+   "verdict": "agree"
+  },
+  {
+   "key": "94:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.0,
+   "max_inner_dev": 0.069,
+   "max_outer_dev": 0.417,
+   "verdict": "agree"
+  },
+  {
+   "key": "97:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.8,
+   "max_inner_dev": 0.079,
+   "max_outer_dev": 0.379,
+   "verdict": "agree"
+  },
+  {
+   "key": "100:1",
+   "n_ai": 24,
+   "n_ref": 24,
+   "pitch": 184.9,
+   "max_inner_dev": 0.073,
+   "max_outer_dev": 0.318,
+   "verdict": "agree"
+  },
+  {
+   "key": "102:8",
+   "n_ai": 24,
+   "n_ref": 24,
+   "pitch": 187.9,
+   "max_inner_dev": 0.039,
+   "max_outer_dev": 0.368,
+   "verdict": "agree"
+  },
+  {
+   "key": "107:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.5,
+   "max_inner_dev": 0.05,
+   "max_outer_dev": 0.497,
+   "verdict": "agree"
+  },
+  {
+   "key": "118:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.2,
+   "max_inner_dev": 0.046,
+   "max_outer_dev": 0.362,
+   "verdict": "agree"
+  },
+  {
+   "key": "119:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.6,
+   "max_inner_dev": 0.082,
+   "max_outer_dev": 0.515,
+   "verdict": "agree"
+  },
+  {
+   "key": "131:8",
+   "n_ai": 25,
+   "n_ref": 21,
+   "pitch": 232.0,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "137:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.5,
+   "max_inner_dev": 0.085,
+   "max_outer_dev": 0.441,
+   "verdict": "agree"
+  },
+  {
+   "key": "153:10",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "宇/宙 与 括/宇 交界处笔画粘连，位置不确定"
+  }
+ ]
+}

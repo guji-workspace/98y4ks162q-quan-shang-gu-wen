@@ -1,0 +1,155 @@
+{
+ "summary": {
+  "columns": 17,
+  "scored": 12,
+  "agree": 10,
+  "cut_diff": 0,
+  "count_diff": 2,
+  "seg_diff": 0,
+  "unsure": 5,
+  "skip": 0,
+  "agree_rate": 0.833,
+  "count_agree_rate": 0.833
+ },
+ "rows": [
+  {
+   "key": "44:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.3,
+   "max_inner_dev": 0.114,
+   "max_outer_dev": 0.07,
+   "verdict": "agree"
+  },
+  {
+   "key": "46:6",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "第21格疑为单横字(一/二)，位置不确定"
+  },
+  {
+   "key": "53:12",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "第10格为单横'一'，格界按槽位估"
+  },
+  {
+   "key": "58:12",
+   "n_ai": 25,
+   "n_ref": 24,
+   "pitch": 181.1,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "63:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.0,
+   "max_inner_dev": 0.084,
+   "max_outer_dev": 0.135,
+   "verdict": "agree"
+  },
+  {
+   "key": "70:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.0,
+   "max_inner_dev": 0.084,
+   "max_outer_dev": 0.218,
+   "verdict": "agree"
+  },
+  {
+   "key": "72:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 182.8,
+   "max_inner_dev": 0.039,
+   "max_outer_dev": 0.059,
+   "verdict": "agree"
+  },
+  {
+   "key": "88:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.4,
+   "max_inner_dev": 0.063,
+   "max_outer_dev": 0.203,
+   "verdict": "agree"
+  },
+  {
+   "key": "94:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.8,
+   "max_inner_dev": 0.067,
+   "max_outer_dev": 0.045,
+   "verdict": "agree"
+  },
+  {
+   "key": "101:10",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "第16格为单横'一'，格界按槽位估"
+  },
+  {
+   "key": "106:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.9,
+   "max_inner_dev": 0.147,
+   "max_outer_dev": 0.161,
+   "verdict": "agree"
+  },
+  {
+   "key": "110:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 192.4,
+   "max_inner_dev": 0.086,
+   "max_outer_dev": 0.174,
+   "verdict": "agree"
+  },
+  {
+   "key": "115:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.5,
+   "max_inner_dev": 0.179,
+   "max_outer_dev": 0.098,
+   "verdict": "agree"
+  },
+  {
+   "key": "130:6",
+   "n_ai": 25,
+   "n_ref": 24,
+   "pitch": 191.7,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "135:4",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "第17格'二'两横相距大，格界按槽位估"
+  },
+  {
+   "key": "161:9",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "第1格与第8格为单横'一'，格界按槽位估"
+  },
+  {
+   "key": "172:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.2,
+   "max_inner_dev": 0.076,
+   "max_outer_dev": 0.045,
+   "verdict": "agree"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "summary": {
+  "columns": 17,
+  "scored": 14,
+  "agree": 13,
+  "cut_diff": 0,
+  "count_diff": 1,
+  "seg_diff": 0,
+  "unsure": 2,
+  "skip": 1,
+  "agree_rate": 0.929,
+  "count_agree_rate": 0.929
+ },
+ "rows": [
+  {
+   "key": "45:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.1,
+   "max_inner_dev": 0.079,
+   "max_outer_dev": 0.079,
+   "verdict": "agree"
+  },
+  {
+   "key": "76:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.1,
+   "max_inner_dev": 0.077,
+   "max_outer_dev": 0.271,
+   "verdict": "agree"
+  },
+  {
+   "key": "88:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.2,
+   "max_inner_dev": 0.056,
+   "max_outer_dev": 0.308,
+   "verdict": "agree"
+  },
+  {
+   "key": "91:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.9,
+   "max_inner_dev": 0.059,
+   "max_outer_dev": 0.129,
+   "verdict": "agree"
+  },
+  {
+   "key": "95:5",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "相/持处两图坐标差约30px"
+  },
+  {
+   "key": "101:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.4,
+   "max_inner_dev": 0.079,
+   "max_outer_dev": 0.391,
+   "verdict": "agree"
+  },
+  {
+   "key": "108:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.3,
+   "max_inner_dev": 0.084,
+   "max_outer_dev": 0.076,
+   "verdict": "agree"
+  },
+  {
+   "key": "124:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.7,
+   "max_inner_dev": 0.07,
+   "max_outer_dev": 0.071,
+   "verdict": "agree"
+  },
+  {
+   "key": "127:2",
+   "n_ai": 25,
+   "n_ref": 24,
+   "pitch": 188.4,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "135:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.5,
+   "max_inner_dev": 0.121,
+   "max_outer_dev": 0.172,
+   "verdict": "agree"
+  },
+  {
+   "key": "143:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.9,
+   "max_inner_dev": 0.095,
+   "max_outer_dev": 0.432,
+   "verdict": "agree"
+  },
+  {
+   "key": "150:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.1,
+   "max_inner_dev": 0.046,
+   "max_outer_dev": 0.226,
+   "verdict": "agree"
+  },
+  {
+   "key": "156:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.8,
+   "max_inner_dev": 0.095,
+   "max_outer_dev": 0.037,
+   "verdict": "agree"
+  },
+  {
+   "key": "158:9",
+   "verdict": "unsure",
+   "n_ai": 24,
+   "n_ref": 24,
+   "note": "二十三篇/十一篇 数字笔画少，格界按等距估计"
+  },
+  {
+   "key": "159:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.5,
+   "max_inner_dev": 0.075,
+   "max_outer_dev": 0.024,
+   "verdict": "agree"
+  },
+  {
+   "key": "161:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.2,
+   "max_inner_dev": 0.078,
+   "max_outer_dev": 0.285,
+   "verdict": "agree"
+  },
+  {
+   "key": "169:10",
+   "verdict": "skip",
+   "why": "列下半(约y4500起)墨污糊成一片，字数无法确定"
+  }
+ ]
+}
