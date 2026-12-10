@@ -12,3 +12,9 @@
 ## 不用补库的
 - 毋母：g4 补毋后剩余 39 格看图是有点的母，参校用毋，库判母是对的，走照刻。
 - 飮飲、苟茍、横橫：字形看不出区别或库没错，不补。
+
+## 发布（pin 6）
+- 入库 45 例（批次 H-g6-1210，3 例被框线裁掉未入）。库 19,946 例 / 2,479 字。
+- 同批快审：g2 的 `v2:010:122:2:19` 原标窒，看图是室，已 ai-audit relabel（ai 级，B 档）。
+- 教训：ai-audit 要 `--apply` 才真改（`--execute` 不认）；清单行要带 `ruling.conf`，否则过不了闸。relabel 之后才能出快照，否则快照登记的账本文本与本机不符，需删 g6 目录重出。
+- 流程：db push --with-glyph → snapshot --pin 6 → snapshot-upload --execute → pin-verify（50 取 50 通过）→ 普通 db push。
