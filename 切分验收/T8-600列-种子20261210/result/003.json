@@ -1,0 +1,452 @@
+{
+ "summary": {
+  "columns": 50,
+  "scored": 44,
+  "agree": 42,
+  "cut_diff": 1,
+  "count_diff": 1,
+  "seg_diff": 0,
+  "unsure": 6,
+  "skip": 0,
+  "agree_rate": 0.955,
+  "count_agree_rate": 0.977
+ },
+ "rows": [
+  {
+   "key": "2:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.0,
+   "max_inner_dev": 0.063,
+   "max_outer_dev": 0.076,
+   "verdict": "agree"
+  },
+  {
+   "key": "3:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 183.0,
+   "max_inner_dev": 0.034,
+   "max_outer_dev": 0.051,
+   "verdict": "agree"
+  },
+  {
+   "key": "3:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 183.1,
+   "max_inner_dev": 0.073,
+   "max_outer_dev": 0.081,
+   "verdict": "agree"
+  },
+  {
+   "key": "4:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.8,
+   "max_inner_dev": 0.052,
+   "max_outer_dev": 0.096,
+   "verdict": "agree"
+  },
+  {
+   "key": "4:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.2,
+   "max_inner_dev": 0.084,
+   "max_outer_dev": 0.252,
+   "verdict": "agree"
+  },
+  {
+   "key": "5:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.8,
+   "max_inner_dev": 0.089,
+   "max_outer_dev": 0.219,
+   "verdict": "agree"
+  },
+  {
+   "key": "5:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.2,
+   "max_inner_dev": 0.078,
+   "max_outer_dev": 0.015,
+   "verdict": "agree"
+  },
+  {
+   "key": "8:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.3,
+   "max_inner_dev": 0.044,
+   "max_outer_dev": 0.037,
+   "verdict": "agree"
+  },
+  {
+   "key": "8:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.0,
+   "max_inner_dev": 0.061,
+   "max_outer_dev": 0.088,
+   "verdict": "agree"
+  },
+  {
+   "key": "10:4",
+   "n_ai": 17,
+   "n_ref": 17,
+   "pitch": 186.2,
+   "max_inner_dev": 0.064,
+   "max_outer_dev": 0.075,
+   "verdict": "agree"
+  },
+  {
+   "key": "10:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.3,
+   "max_inner_dev": 0.054,
+   "max_outer_dev": 0.097,
+   "verdict": "agree"
+  },
+  {
+   "key": "25:5",
+   "verdict": "unsure",
+   "n_ai": 17,
+   "n_ref": 17,
+   "note": "末格为并排两字(鼎/錄)占一格,按一格计;其余16字清楚"
+  },
+  {
+   "key": "25:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 182.1,
+   "max_inner_dev": 0.086,
+   "max_outer_dev": 0.272,
+   "verdict": "agree"
+  },
+  {
+   "key": "26:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.2,
+   "max_inner_dev": 0.091,
+   "max_outer_dev": 0.027,
+   "verdict": "agree"
+  },
+  {
+   "key": "31:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.4,
+   "max_inner_dev": 0.063,
+   "max_outer_dev": 0.06,
+   "verdict": "agree"
+  },
+  {
+   "key": "31:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.5,
+   "max_inner_dev": 0.067,
+   "max_outer_dev": 0.092,
+   "verdict": "agree"
+  },
+  {
+   "key": "40:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.0,
+   "max_inner_dev": 0.043,
+   "max_outer_dev": 0.076,
+   "verdict": "agree"
+  },
+  {
+   "key": "47:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.9,
+   "max_inner_dev": 0.057,
+   "max_outer_dev": 0.059,
+   "verdict": "agree"
+  },
+  {
+   "key": "52:4",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "末格为并排两字(语/囘)占一格,按一格计;其余清楚"
+  },
+  {
+   "key": "52:12",
+   "verdict": "unsure",
+   "n_ai": 17,
+   "n_ref": 25,
+   "note": "仅标到3922(室字下沿)的17个大字;其后约3940-5420为双行夹注小字(左右两行),未标"
+  },
+  {
+   "key": "53:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.8,
+   "max_inner_dev": 0.051,
+   "max_outer_dev": 0.016,
+   "verdict": "agree"
+  },
+  {
+   "key": "60:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.5,
+   "max_inner_dev": 0.057,
+   "max_outer_dev": 0.019,
+   "verdict": "agree"
+  },
+  {
+   "key": "60:13",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "末格为并排两字(先/稽类)占一格,按一格计;其余清楚"
+  },
+  {
+   "key": "65:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.6,
+   "max_inner_dev": 0.081,
+   "max_outer_dev": 0.019,
+   "verdict": "agree"
+  },
+  {
+   "key": "66:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.6,
+   "max_inner_dev": 0.097,
+   "max_outer_dev": 0.015,
+   "verdict": "agree"
+  },
+  {
+   "key": "71:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.4,
+   "max_inner_dev": 0.084,
+   "max_outer_dev": 0.418,
+   "verdict": "agree"
+  },
+  {
+   "key": "72:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.0,
+   "max_inner_dev": 0.052,
+   "max_outer_dev": 0.037,
+   "verdict": "agree"
+  },
+  {
+   "key": "72:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.1,
+   "max_inner_dev": 0.127,
+   "max_outer_dev": 0.048,
+   "verdict": "agree"
+  },
+  {
+   "key": "84:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.1,
+   "max_inner_dev": 0.098,
+   "max_outer_dev": 0.09,
+   "verdict": "agree"
+  },
+  {
+   "key": "84:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.7,
+   "max_inner_dev": 0.076,
+   "max_outer_dev": 0.033,
+   "verdict": "agree"
+  },
+  {
+   "key": "90:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.0,
+   "max_inner_dev": 0.15,
+   "max_outer_dev": 0.225,
+   "verdict": "agree"
+  },
+  {
+   "key": "90:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.0,
+   "max_inner_dev": 0.134,
+   "max_outer_dev": 0.044,
+   "verdict": "agree"
+  },
+  {
+   "key": "93:4",
+   "n_ai": 25,
+   "n_ref": 24,
+   "pitch": 184.1,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "93:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.1,
+   "max_inner_dev": 0.075,
+   "max_outer_dev": 0.009,
+   "verdict": "agree"
+  },
+  {
+   "key": "106:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.0,
+   "max_inner_dev": 0.084,
+   "max_outer_dev": 0.19,
+   "verdict": "agree"
+  },
+  {
+   "key": "106:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.5,
+   "max_inner_dev": 0.099,
+   "max_outer_dev": 0.204,
+   "verdict": "agree"
+  },
+  {
+   "key": "116:4",
+   "verdict": "unsure",
+   "n_ai": 24,
+   "n_ref": 25,
+   "note": "bottom area (last 1-2 chars after char 23 位) is in faint bleed-through/halftone; last char (ink only at ~5250 and ~5345, looks like 土/二) uncertain, n may be 24 or less"
+  },
+  {
+   "key": "116:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.4,
+   "max_inner_dev": 0.058,
+   "max_outer_dev": 0.018,
+   "verdict": "agree"
+  },
+  {
+   "key": "127:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.7,
+   "max_inner_dev": 0.034,
+   "max_outer_dev": 0.312,
+   "verdict": "agree"
+  },
+  {
+   "key": "127:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.0,
+   "max_inner_dev": 0.131,
+   "max_outer_dev": 0.094,
+   "verdict": "agree"
+  },
+  {
+   "key": "137:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.5,
+   "max_inner_dev": 1.139,
+   "max_outer_dev": 0.48,
+   "verdict": "cut_diff"
+  },
+  {
+   "key": "137:9",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 24,
+   "note": "last char (25th, top ~5295) is cut off by the panel end at 5383; end bound is just the panel edge"
+  },
+  {
+   "key": "139:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.2,
+   "max_inner_dev": 0.065,
+   "max_outer_dev": 0.144,
+   "verdict": "agree"
+  },
+  {
+   "key": "139:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.8,
+   "max_inner_dev": 0.063,
+   "max_outer_dev": 0.046,
+   "verdict": "agree"
+  },
+  {
+   "key": "140:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.1,
+   "max_inner_dev": 0.103,
+   "max_outer_dev": 0.076,
+   "verdict": "agree"
+  },
+  {
+   "key": "140:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.8,
+   "max_inner_dev": 0.06,
+   "max_outer_dev": 0.187,
+   "verdict": "agree"
+  },
+  {
+   "key": "143:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.4,
+   "max_inner_dev": 0.05,
+   "max_outer_dev": 0.15,
+   "verdict": "agree"
+  },
+  {
+   "key": "143:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.8,
+   "max_inner_dev": 0.099,
+   "max_outer_dev": 0.073,
+   "verdict": "agree"
+  },
+  {
+   "key": "145:10",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 186.3,
+   "max_inner_dev": 0.033,
+   "max_outer_dev": 0.085,
+   "verdict": "agree"
+  },
+  {
+   "key": "145:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 183.4,
+   "max_inner_dev": 0.151,
+   "max_outer_dev": 0.03,
+   "verdict": "agree"
+  }
+ ]
+}

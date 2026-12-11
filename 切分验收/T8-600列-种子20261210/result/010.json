@@ -1,0 +1,444 @@
+{
+ "summary": {
+  "columns": 50,
+  "scored": 44,
+  "agree": 39,
+  "cut_diff": 0,
+  "count_diff": 5,
+  "seg_diff": 0,
+  "unsure": 6,
+  "skip": 0,
+  "agree_rate": 0.886,
+  "count_agree_rate": 0.886
+ },
+ "rows": [
+  {
+   "key": "3:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.3,
+   "max_inner_dev": 0.129,
+   "max_outer_dev": 0.042,
+   "verdict": "agree"
+  },
+  {
+   "key": "3:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.9,
+   "max_inner_dev": 0.09,
+   "max_outer_dev": 0.023,
+   "verdict": "agree"
+  },
+  {
+   "key": "13:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.5,
+   "max_inner_dev": 0.171,
+   "max_outer_dev": 0.023,
+   "verdict": "agree"
+  },
+  {
+   "key": "13:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.9,
+   "max_inner_dev": 0.151,
+   "max_outer_dev": 0.3,
+   "verdict": "agree"
+  },
+  {
+   "key": "14:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.1,
+   "max_inner_dev": 0.078,
+   "max_outer_dev": 0.029,
+   "verdict": "agree"
+  },
+  {
+   "key": "14:12",
+   "n_ai": 24,
+   "n_ref": 24,
+   "pitch": 188.3,
+   "max_inner_dev": 0.065,
+   "max_outer_dev": 0.162,
+   "verdict": "agree"
+  },
+  {
+   "key": "19:10",
+   "n_ai": 34,
+   "n_ref": 25,
+   "pitch": 177.4,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "23:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.5,
+   "max_inner_dev": 0.087,
+   "max_outer_dev": 0.294,
+   "verdict": "agree"
+  },
+  {
+   "key": "23:7",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "一/二为少笔画字,格位按间距估计"
+  },
+  {
+   "key": "29:9",
+   "n_ai": 24,
+   "n_ref": 24,
+   "pitch": 189.4,
+   "max_inner_dev": 0.127,
+   "max_outer_dev": 0.264,
+   "verdict": "agree"
+  },
+  {
+   "key": "29:12",
+   "n_ai": 24,
+   "n_ref": 24,
+   "pitch": 191.1,
+   "max_inner_dev": 0.077,
+   "max_outer_dev": 0.233,
+   "verdict": "agree"
+  },
+  {
+   "key": "38:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.8,
+   "max_inner_dev": 0.058,
+   "max_outer_dev": 0.048,
+   "verdict": "agree"
+  },
+  {
+   "key": "38:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.5,
+   "max_inner_dev": 0.07,
+   "max_outer_dev": 0.119,
+   "verdict": "agree"
+  },
+  {
+   "key": "46:3",
+   "n_ai": 25,
+   "n_ref": 23,
+   "pitch": 193.8,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "46:10",
+   "n_ai": 25,
+   "n_ref": 23,
+   "pitch": 198.1,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "53:5",
+   "n_ai": 24,
+   "n_ref": 24,
+   "pitch": 191.7,
+   "max_inner_dev": 0.054,
+   "max_outer_dev": 0.303,
+   "verdict": "agree"
+  },
+  {
+   "key": "53:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.4,
+   "max_inner_dev": 0.062,
+   "max_outer_dev": 0.211,
+   "verdict": "agree"
+  },
+  {
+   "key": "54:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.7,
+   "max_inner_dev": 0.338,
+   "max_outer_dev": 0.424,
+   "verdict": "agree"
+  },
+  {
+   "key": "54:13",
+   "n_ai": 19,
+   "n_ref": 20,
+   "pitch": 188.5,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "57:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.5,
+   "max_inner_dev": 0.101,
+   "max_outer_dev": 0.233,
+   "verdict": "agree"
+  },
+  {
+   "key": "57:8",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "一字格位按间距估计;意/并交界有笔画重叠"
+  },
+  {
+   "key": "67:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.1,
+   "max_inner_dev": 0.074,
+   "max_outer_dev": 0.263,
+   "verdict": "agree"
+  },
+  {
+   "key": "67:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.6,
+   "max_inner_dev": 0.05,
+   "max_outer_dev": 0.285,
+   "verdict": "agree"
+  },
+  {
+   "key": "72:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.0,
+   "max_inner_dev": 0.062,
+   "max_outer_dev": 0.246,
+   "verdict": "agree"
+  },
+  {
+   "key": "72:7",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "一字格位按间距估计"
+  },
+  {
+   "key": "74:4",
+   "verdict": "unsure",
+   "n_ai": 26,
+   "n_ref": 23,
+   "note": "first 6 chars cells ambiguous"
+  },
+  {
+   "key": "74:9",
+   "n_ai": 25,
+   "n_ref": 23,
+   "pitch": 198.8,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "82:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.5,
+   "max_inner_dev": 0.274,
+   "max_outer_dev": 0.486,
+   "verdict": "agree"
+  },
+  {
+   "key": "82:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.0,
+   "max_inner_dev": 0.252,
+   "max_outer_dev": 0.403,
+   "verdict": "agree"
+  },
+  {
+   "key": "93:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.8,
+   "max_inner_dev": 0.072,
+   "max_outer_dev": 0.054,
+   "verdict": "agree"
+  },
+  {
+   "key": "93:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.9,
+   "max_inner_dev": 0.055,
+   "max_outer_dev": 0.226,
+   "verdict": "agree"
+  },
+  {
+   "key": "109:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.4,
+   "max_inner_dev": 0.069,
+   "max_outer_dev": 0.371,
+   "verdict": "agree"
+  },
+  {
+   "key": "109:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.9,
+   "max_inner_dev": 0.097,
+   "max_outer_dev": 0.436,
+   "verdict": "agree"
+  },
+  {
+   "key": "113:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.9,
+   "max_inner_dev": 0.071,
+   "max_outer_dev": 0.06,
+   "verdict": "agree"
+  },
+  {
+   "key": "113:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.9,
+   "max_inner_dev": 0.099,
+   "max_outer_dev": 0.013,
+   "verdict": "agree"
+  },
+  {
+   "key": "114:1",
+   "verdict": "unsure",
+   "n_ai": 26,
+   "n_ref": 25,
+   "note": "chars 18-19 (y~3960-4200) faint/damaged, count uncertain"
+  },
+  {
+   "key": "114:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.9,
+   "max_inner_dev": 0.07,
+   "max_outer_dev": 0.049,
+   "verdict": "agree"
+  },
+  {
+   "key": "123:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.0,
+   "max_inner_dev": 0.165,
+   "max_outer_dev": 0.27,
+   "verdict": "agree"
+  },
+  {
+   "key": "123:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.4,
+   "max_inner_dev": 0.138,
+   "max_outer_dev": 0.315,
+   "verdict": "agree"
+  },
+  {
+   "key": "128:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.5,
+   "max_inner_dev": 0.076,
+   "max_outer_dev": 0.112,
+   "verdict": "agree"
+  },
+  {
+   "key": "128:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.4,
+   "max_inner_dev": 0.11,
+   "max_outer_dev": 0.066,
+   "verdict": "agree"
+  },
+  {
+   "key": "131:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.6,
+   "max_inner_dev": 0.049,
+   "max_outer_dev": 0.082,
+   "verdict": "agree"
+  },
+  {
+   "key": "131:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.1,
+   "max_inner_dev": 0.086,
+   "max_outer_dev": 0.084,
+   "verdict": "agree"
+  },
+  {
+   "key": "137:11",
+   "verdict": "unsure",
+   "n_ai": 34,
+   "n_ref": 25,
+   "note": "title-like line with irregular cell sizes; char 6 (一/二) boundaries approximate; segment overlap rulers disagree ~30px near y1900"
+  },
+  {
+   "key": "138:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.9,
+   "max_inner_dev": 0.121,
+   "max_outer_dev": 0.197,
+   "verdict": "agree"
+  },
+  {
+   "key": "138:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.0,
+   "max_inner_dev": 0.051,
+   "max_outer_dev": 0.273,
+   "verdict": "agree"
+  },
+  {
+   "key": "158:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.8,
+   "max_inner_dev": 0.067,
+   "max_outer_dev": 0.027,
+   "verdict": "agree"
+  },
+  {
+   "key": "158:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.6,
+   "max_inner_dev": 0.09,
+   "max_outer_dev": 0.076,
+   "verdict": "agree"
+  },
+  {
+   "key": "160:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.9,
+   "max_inner_dev": 0.108,
+   "max_outer_dev": 0.082,
+   "verdict": "agree"
+  },
+  {
+   "key": "160:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.4,
+   "max_inner_dev": 0.072,
+   "max_outer_dev": 0.101,
+   "verdict": "agree"
+  }
+ ]
+}

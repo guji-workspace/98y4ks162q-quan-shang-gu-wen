@@ -1,0 +1,440 @@
+{
+ "summary": {
+  "columns": 50,
+  "scored": 44,
+  "agree": 37,
+  "cut_diff": 0,
+  "count_diff": 7,
+  "seg_diff": 0,
+  "unsure": 6,
+  "skip": 0,
+  "agree_rate": 0.841,
+  "count_agree_rate": 0.841
+ },
+ "rows": [
+  {
+   "key": "24:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.0,
+   "max_inner_dev": 0.059,
+   "max_outer_dev": 0.006,
+   "verdict": "agree"
+  },
+  {
+   "key": "24:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 183.6,
+   "max_inner_dev": 0.083,
+   "max_outer_dev": 0.104,
+   "verdict": "agree"
+  },
+  {
+   "key": "32:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.1,
+   "max_inner_dev": 0.042,
+   "max_outer_dev": 0.09,
+   "verdict": "agree"
+  },
+  {
+   "key": "32:13",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "crop含两列大字，取偏中间一列(不豫具今乃調度…)，右侧另一列未标"
+  },
+  {
+   "key": "38:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.4,
+   "max_inner_dev": 0.104,
+   "max_outer_dev": 0.021,
+   "verdict": "agree"
+  },
+  {
+   "key": "38:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.2,
+   "max_inner_dev": 0.097,
+   "max_outer_dev": 0.127,
+   "verdict": "agree"
+  },
+  {
+   "key": "39:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.9,
+   "max_inner_dev": 0.056,
+   "max_outer_dev": 0.057,
+   "verdict": "agree"
+  },
+  {
+   "key": "39:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.0,
+   "max_inner_dev": 0.049,
+   "max_outer_dev": 0.231,
+   "verdict": "agree"
+  },
+  {
+   "key": "40:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.3,
+   "max_inner_dev": 0.049,
+   "max_outer_dev": 0.225,
+   "verdict": "agree"
+  },
+  {
+   "key": "40:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 183.6,
+   "max_inner_dev": 0.075,
+   "max_outer_dev": 0.063,
+   "verdict": "agree"
+  },
+  {
+   "key": "59:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 182.8,
+   "max_inner_dev": 0.046,
+   "max_outer_dev": 0.165,
+   "verdict": "agree"
+  },
+  {
+   "key": "59:11",
+   "verdict": "unsure",
+   "n_ai": 34,
+   "n_ref": 25,
+   "note": "字密n=34，部分界线±15px"
+  },
+  {
+   "key": "70:1",
+   "n_ai": 26,
+   "n_ref": 25,
+   "pitch": 184.1,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "70:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.0,
+   "max_inner_dev": 0.122,
+   "max_outer_dev": 0.192,
+   "verdict": "agree"
+  },
+  {
+   "key": "72:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 182.8,
+   "max_inner_dev": 0.071,
+   "max_outer_dev": 0.062,
+   "verdict": "agree"
+  },
+  {
+   "key": "72:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 182.9,
+   "max_inner_dev": 0.082,
+   "max_outer_dev": 0.272,
+   "verdict": "agree"
+  },
+  {
+   "key": "73:2",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "首字被裁切(面板起于479)，上沿425为估计"
+  },
+  {
+   "key": "73:9",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "首字被裁切(面板起于479)，上沿430为估计"
+  },
+  {
+   "key": "81:10",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "字形较难辨(仿宋/篆体笔画)，边界约±20px"
+  },
+  {
+   "key": "81:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.1,
+   "max_inner_dev": 0.176,
+   "max_outer_dev": 0.061,
+   "verdict": "agree"
+  },
+  {
+   "key": "90:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.9,
+   "max_inner_dev": 0.085,
+   "max_outer_dev": 0.039,
+   "verdict": "agree"
+  },
+  {
+   "key": "90:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.2,
+   "max_inner_dev": 0.067,
+   "max_outer_dev": 0.1,
+   "verdict": "agree"
+  },
+  {
+   "key": "94:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.8,
+   "max_inner_dev": 0.069,
+   "max_outer_dev": 0.035,
+   "verdict": "agree"
+  },
+  {
+   "key": "94:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.1,
+   "max_inner_dev": 0.115,
+   "max_outer_dev": 0.025,
+   "verdict": "agree"
+  },
+  {
+   "key": "95:5",
+   "n_ai": 25,
+   "n_ref": 24,
+   "pitch": 192.7,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "95:9",
+   "n_ai": 25,
+   "n_ref": 24,
+   "pitch": 192.3,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "110:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 192.4,
+   "max_inner_dev": 0.079,
+   "max_outer_dev": 0.174,
+   "verdict": "agree"
+  },
+  {
+   "key": "110:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.2,
+   "max_inner_dev": 0.084,
+   "max_outer_dev": 0.202,
+   "verdict": "agree"
+  },
+  {
+   "key": "114:6",
+   "n_ai": 25,
+   "n_ref": 24,
+   "pitch": 191.6,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "114:10",
+   "n_ai": 25,
+   "n_ref": 24,
+   "pitch": 190.9,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "125:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 194.3,
+   "max_inner_dev": 0.055,
+   "max_outer_dev": 0.134,
+   "verdict": "agree"
+  },
+  {
+   "key": "125:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.8,
+   "max_inner_dev": 0.097,
+   "max_outer_dev": 0.052,
+   "verdict": "agree"
+  },
+  {
+   "key": "127:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.9,
+   "max_inner_dev": 0.091,
+   "max_outer_dev": 0.067,
+   "verdict": "agree"
+  },
+  {
+   "key": "127:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 192.0,
+   "max_inner_dev": 0.062,
+   "max_outer_dev": 0.212,
+   "verdict": "agree"
+  },
+  {
+   "key": "128:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.7,
+   "max_inner_dev": 0.297,
+   "max_outer_dev": 0.317,
+   "verdict": "agree"
+  },
+  {
+   "key": "128:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.8,
+   "max_inner_dev": 0.068,
+   "max_outer_dev": 0.218,
+   "verdict": "agree"
+  },
+  {
+   "key": "136:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.8,
+   "max_inner_dev": 0.039,
+   "max_outer_dev": 0.049,
+   "verdict": "agree"
+  },
+  {
+   "key": "136:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.0,
+   "max_inner_dev": 0.101,
+   "max_outer_dev": 0.059,
+   "verdict": "agree"
+  },
+  {
+   "key": "140:10",
+   "n_ai": 34,
+   "n_ref": 25,
+   "pitch": 176.3,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "147:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.2,
+   "max_inner_dev": 0.282,
+   "max_outer_dev": 0.005,
+   "verdict": "agree"
+  },
+  {
+   "key": "147:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 192.2,
+   "max_inner_dev": 0.162,
+   "max_outer_dev": 0.075,
+   "verdict": "agree"
+  },
+  {
+   "key": "162:10",
+   "n_ai": 34,
+   "n_ref": 25,
+   "pitch": 169.3,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "165:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.0,
+   "max_inner_dev": 0.117,
+   "max_outer_dev": 0.044,
+   "verdict": "agree"
+  },
+  {
+   "key": "165:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.4,
+   "max_inner_dev": 0.055,
+   "max_outer_dev": 0.063,
+   "verdict": "agree"
+  },
+  {
+   "key": "168:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.1,
+   "max_inner_dev": 0.052,
+   "max_outer_dev": 0.15,
+   "verdict": "agree"
+  },
+  {
+   "key": "168:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.1,
+   "max_inner_dev": 0.05,
+   "max_outer_dev": 0.028,
+   "verdict": "agree"
+  },
+  {
+   "key": "172:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.3,
+   "max_inner_dev": 0.053,
+   "max_outer_dev": 0.052,
+   "verdict": "agree"
+  },
+  {
+   "key": "172:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.1,
+   "max_inner_dev": 0.08,
+   "max_outer_dev": 0.04,
+   "verdict": "agree"
+  },
+  {
+   "key": "178:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.4,
+   "max_inner_dev": 0.044,
+   "max_outer_dev": 0.004,
+   "verdict": "agree"
+  },
+  {
+   "key": "178:10",
+   "verdict": "unsure",
+   "n_ai": 34,
+   "n_ref": 25,
+   "note": "版面污损、笔画断续；34字(…事務黃岡王毓藻校刊)，界线按字距估计"
+  }
+ ]
+}

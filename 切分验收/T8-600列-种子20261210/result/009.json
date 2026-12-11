@@ -1,0 +1,448 @@
+{
+ "summary": {
+  "columns": 50,
+  "scored": 46,
+  "agree": 41,
+  "cut_diff": 0,
+  "count_diff": 5,
+  "seg_diff": 0,
+  "unsure": 4,
+  "skip": 0,
+  "agree_rate": 0.891,
+  "count_agree_rate": 0.891
+ },
+ "rows": [
+  {
+   "key": "11:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.8,
+   "max_inner_dev": 0.106,
+   "max_outer_dev": 0.04,
+   "verdict": "agree"
+  },
+  {
+   "key": "11:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.0,
+   "max_inner_dev": 0.059,
+   "max_outer_dev": 0.005,
+   "verdict": "agree"
+  },
+  {
+   "key": "12:9",
+   "n_ai": 25,
+   "n_ref": 24,
+   "pitch": 191.1,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "12:11",
+   "n_ai": 25,
+   "n_ref": 24,
+   "pitch": 190.9,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "16:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.3,
+   "max_inner_dev": 0.047,
+   "max_outer_dev": 0.059,
+   "verdict": "agree"
+  },
+  {
+   "key": "16:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.2,
+   "max_inner_dev": 0.095,
+   "max_outer_dev": 0.03,
+   "verdict": "agree"
+  },
+  {
+   "key": "22:10",
+   "n_ai": 34,
+   "n_ref": 25,
+   "pitch": 179.2,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "27:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.8,
+   "max_inner_dev": 0.14,
+   "max_outer_dev": 0.167,
+   "verdict": "agree"
+  },
+  {
+   "key": "27:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.0,
+   "max_inner_dev": 0.059,
+   "max_outer_dev": 0.033,
+   "verdict": "agree"
+  },
+  {
+   "key": "28:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.2,
+   "max_inner_dev": 0.057,
+   "max_outer_dev": 0.031,
+   "verdict": "agree"
+  },
+  {
+   "key": "28:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.1,
+   "max_inner_dev": 0.137,
+   "max_outer_dev": 0.091,
+   "verdict": "agree"
+  },
+  {
+   "key": "38:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.1,
+   "max_inner_dev": 0.069,
+   "max_outer_dev": 0.087,
+   "verdict": "agree"
+  },
+  {
+   "key": "38:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.7,
+   "max_inner_dev": 0.077,
+   "max_outer_dev": 0.061,
+   "verdict": "agree"
+  },
+  {
+   "key": "44:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.6,
+   "max_inner_dev": 0.117,
+   "max_outer_dev": 0.034,
+   "verdict": "agree"
+  },
+  {
+   "key": "44:12",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "第4字和第15字为单横'一'，界线为估计"
+  },
+  {
+   "key": "47:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.9,
+   "max_inner_dev": 0.068,
+   "max_outer_dev": 0.069,
+   "verdict": "agree"
+  },
+  {
+   "key": "55:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.3,
+   "max_inner_dev": 0.044,
+   "max_outer_dev": 0.094,
+   "verdict": "agree"
+  },
+  {
+   "key": "59:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.2,
+   "max_inner_dev": 0.193,
+   "max_outer_dev": 0.019,
+   "verdict": "agree"
+  },
+  {
+   "key": "59:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.7,
+   "max_inner_dev": 0.055,
+   "max_outer_dev": 0.048,
+   "verdict": "agree"
+  },
+  {
+   "key": "64:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.9,
+   "max_inner_dev": 0.075,
+   "max_outer_dev": 0.062,
+   "verdict": "agree"
+  },
+  {
+   "key": "64:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.5,
+   "max_inner_dev": 0.062,
+   "max_outer_dev": 0.088,
+   "verdict": "agree"
+  },
+  {
+   "key": "77:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 182.6,
+   "max_inner_dev": 0.065,
+   "max_outer_dev": 0.041,
+   "verdict": "agree"
+  },
+  {
+   "key": "77:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 180.2,
+   "max_inner_dev": 0.168,
+   "max_outer_dev": 0.02,
+   "verdict": "agree"
+  },
+  {
+   "key": "81:1",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "第16字三、第18字一为简单横画，界线为估计"
+  },
+  {
+   "key": "81:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.5,
+   "max_inner_dev": 0.122,
+   "max_outer_dev": 0.019,
+   "verdict": "agree"
+  },
+  {
+   "key": "88:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.5,
+   "max_inner_dev": 0.1,
+   "max_outer_dev": 0.131,
+   "verdict": "agree"
+  },
+  {
+   "key": "88:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.5,
+   "max_inner_dev": 0.07,
+   "max_outer_dev": 0.057,
+   "verdict": "agree"
+  },
+  {
+   "key": "93:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 192.3,
+   "max_inner_dev": 0.067,
+   "max_outer_dev": 0.028,
+   "verdict": "agree"
+  },
+  {
+   "key": "93:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.8,
+   "max_inner_dev": 0.062,
+   "max_outer_dev": 0.039,
+   "verdict": "agree"
+  },
+  {
+   "key": "96:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.6,
+   "max_inner_dev": 0.107,
+   "max_outer_dev": 0.118,
+   "verdict": "agree"
+  },
+  {
+   "key": "96:2",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "4th char (y1238-1448) is ~210 tall, looks like a single char 多/夕-like; could be two"
+  },
+  {
+   "key": "98:11",
+   "n_ai": 18,
+   "n_ref": 18,
+   "pitch": 188.5,
+   "max_inner_dev": 0.054,
+   "max_outer_dev": 0.064,
+   "verdict": "agree"
+  },
+  {
+   "key": "98:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.8,
+   "max_inner_dev": 0.107,
+   "max_outer_dev": 0.061,
+   "verdict": "agree"
+  },
+  {
+   "key": "99:1",
+   "n_ai": 25,
+   "n_ref": 24,
+   "pitch": 191.0,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "99:5",
+   "n_ai": 25,
+   "n_ref": 24,
+   "pitch": 193.4,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "104:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.1,
+   "max_inner_dev": 0.093,
+   "max_outer_dev": 0.078,
+   "verdict": "agree"
+  },
+  {
+   "key": "104:11",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 190.8,
+   "max_inner_dev": 0.05,
+   "max_outer_dev": 0.022,
+   "verdict": "agree"
+  },
+  {
+   "key": "107:10",
+   "verdict": "unsure",
+   "n_ai": 34,
+   "n_ref": 25,
+   "note": "dense small chars, some blurry (y1923-2160 and 4326-4452 chars hard to read); count 34 is best estimate"
+  },
+  {
+   "key": "112:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.9,
+   "max_inner_dev": 0.04,
+   "max_outer_dev": 0.301,
+   "verdict": "agree"
+  },
+  {
+   "key": "112:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.1,
+   "max_inner_dev": 0.044,
+   "max_outer_dev": 0.225,
+   "verdict": "agree"
+  },
+  {
+   "key": "115:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.0,
+   "max_inner_dev": 0.065,
+   "max_outer_dev": 0.028,
+   "verdict": "agree"
+  },
+  {
+   "key": "115:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.1,
+   "max_inner_dev": 0.062,
+   "max_outer_dev": 0.145,
+   "verdict": "agree"
+  },
+  {
+   "key": "121:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.9,
+   "max_inner_dev": 0.067,
+   "max_outer_dev": 0.126,
+   "verdict": "agree"
+  },
+  {
+   "key": "121:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.6,
+   "max_inner_dev": 0.13,
+   "max_outer_dev": 0.014,
+   "verdict": "agree"
+  },
+  {
+   "key": "125:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.5,
+   "max_inner_dev": 0.063,
+   "max_outer_dev": 0.096,
+   "verdict": "agree"
+  },
+  {
+   "key": "125:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.9,
+   "max_inner_dev": 0.097,
+   "max_outer_dev": 0.044,
+   "verdict": "agree"
+  },
+  {
+   "key": "135:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.2,
+   "max_inner_dev": 0.08,
+   "max_outer_dev": 0.009,
+   "verdict": "agree"
+  },
+  {
+   "key": "135:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.5,
+   "max_inner_dev": 0.091,
+   "max_outer_dev": 0.026,
+   "verdict": "agree"
+  },
+  {
+   "key": "159:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.5,
+   "max_inner_dev": 0.061,
+   "max_outer_dev": 0.224,
+   "verdict": "agree"
+  },
+  {
+   "key": "159:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.3,
+   "max_inner_dev": 0.085,
+   "max_outer_dev": 0.17,
+   "verdict": "agree"
+  }
+ ]
+}
