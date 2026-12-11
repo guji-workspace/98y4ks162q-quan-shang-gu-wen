@@ -1,0 +1,290 @@
+[
+ {
+  "vol": "002",
+  "page": 117,
+  "first": "002:117:1:21",
+  "last": "002:117:1:23",
+  "n_book_cells": 3,
+  "machine": "崖㦧慨",
+  "left": [
+   "盤",
+   "equal",
+   1
+  ],
+  "right": [
+   "振",
+   "equal",
+   1
+  ]
+ },
+ {
+  "vol": "002",
+  "page": 62,
+  "first": "002:62:11:3",
+  "last": "002:62:11:4",
+  "n_book_cells": 2,
+  "machine": "陰盪",
+  "left": [
+   "亂",
+   "equal",
+   3
+  ],
+  "right": [
+   "於",
+   "equal",
+   2
+  ]
+ },
+ {
+  "vol": "002",
+  "page": 105,
+  "first": "002:105:8:21",
+  "last": "002:105:8:23",
+  "n_book_cells": 3,
+  "machine": "坐置之",
+  "left": [
+   "精",
+   "equal",
+   1
+  ],
+  "right": [
+   "榮",
+   "equal",
+   8
+  ]
+ },
+ {
+  "vol": "002",
+  "page": 100,
+  "first": "002:100:11:6a",
+  "last": "002:100:11:6b",
+  "n_book_cells": 2,
+  "machine": "日戔",
+  "left": [
+   "垂",
+   "equal",
+   14
+  ],
+  "right": [
+   "此",
+   "replace",
+   1
+  ]
+ },
+ {
+  "vol": "002",
+  "page": 54,
+  "first": "002:54:2:24",
+  "last": "002:54:2:25",
+  "n_book_cells": 2,
+  "machine": "雎蠶",
+  "left": [
+   "臣",
+   "equal",
+   1
+  ],
+  "right": [
+   "野",
+   "equal",
+   1
+  ]
+ },
+ {
+  "vol": "002",
+  "page": 135,
+  "first": "002:135:3:24",
+  "last": "002:135:3:25",
+  "n_book_cells": 2,
+  "machine": "歸兮",
+  "left": [
+   "來",
+   "equal",
+   1
+  ],
+  "right": [
+   "反",
+   "equal",
+   1
+  ]
+ },
+ {
+  "vol": "002",
+  "page": 30,
+  "first": "002:30:10:25",
+  "last": "002:30:11:4",
+  "n_book_cells": 5,
+  "machine": "八四聞錄嘉",
+  "left": [
+   "人",
+   "equal",
+   3
+  ],
+  "right": [
+   "者",
+   "equal",
+   8
+  ]
+ },
+ {
+  "vol": "002",
+  "page": 93,
+  "first": "002:93:7:21a",
+  "last": "002:93:7:22a",
+  "n_book_cells": 3,
+  "machine": "喜修言",
+  "left": [
+   "矣",
+   "equal",
+   9
+  ],
+  "right": [
+   "政",
+   "equal",
+   3
+  ]
+ },
+ {
+  "vol": "003",
+  "page": 35,
+  "first": "003:35:4:1",
+  "last": "003:35:4:9",
+  "n_book_cells": 6,
+  "machine": "弄于蔣釋京彊",
+  "left": [
+   "割",
+   "equal",
+   1
+  ],
+  "right": [
+   "右",
+   "equal",
+   2
+  ]
+ },
+ {
+  "vol": "003",
+  "page": 33,
+  "first": "003:33:11:15",
+  "last": "003:33:11:5a",
+  "n_book_cells": 4,
+  "machine": "頤翼彝巂",
+  "left": [
+   "王",
+   "equal",
+   2
+  ],
+  "right": [
+   "衞",
+   "equal",
+   4
+  ]
+ },
+ {
+  "vol": "003",
+  "page": 20,
+  "first": "003:20:3:18",
+  "last": "003:20:3:19",
+  "n_book_cells": 2,
+  "machine": "騶麟",
+  "left": [
+   "福",
+   "equal",
+   3
+  ],
+  "right": [
+   "龢",
+   "replace",
+   1
+  ]
+ },
+ {
+  "vol": "003",
+  "page": 90,
+  "first": "003:90:9:6",
+  "last": "003:90:9:9",
+  "n_book_cells": 4,
+  "machine": "魔旌繹統",
+  "left": [
+   "神",
+   "equal",
+   4
+  ],
+  "right": [
+   "由",
+   "equal",
+   3
+  ]
+ },
+ {
+  "vol": "003",
+  "page": 36,
+  "first": "003:36:2:23",
+  "last": "003:36:2:24a",
+  "n_book_cells": 2,
+  "machine": "弼折",
+  "left": [
+   "中",
+   "equal",
+   5
+  ],
+  "right": [
+   "本",
+   "equal",
+   3
+  ]
+ },
+ {
+  "vol": "003",
+  "page": 43,
+  "first": "003:43:11:2",
+  "last": "003:43:11:4",
+  "n_book_cells": 3,
+  "machine": "胍嗣騶",
+  "left": [
+   "父",
+   "equal",
+   3
+  ],
+  "right": [
+   "人",
+   "equal",
+   2
+  ]
+ },
+ {
+  "vol": "003",
+  "page": 64,
+  "first": "003:64:4:3b",
+  "last": "003:64:5:1",
+  "n_book_cells": 2,
+  "machine": "祖鳯",
+  "left": [
+   "周",
+   "equal",
+   4
+  ],
+  "right": [
+   "皇",
+   "equal",
+   7
+  ]
+ },
+ {
+  "vol": "003",
+  "page": 21,
+  "first": "003:21:13:14",
+  "last": "003:21:13:17",
+  "n_book_cells": 4,
+  "machine": "三奮冊盲",
+  "left": [
+   "孫",
+   "equal",
+   15
+  ],
+  "right": [
+   "二",
+   "equal",
+   15
+  ]
+ }
+]
