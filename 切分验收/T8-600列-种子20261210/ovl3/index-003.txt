@@ -1,0 +1,7 @@
+003 25:5 unsure product n=17 blind n=17 segs=2
+003 52:4 unsure product n=25 blind n=25 segs=3
+003 52:12 unsure product n=25 blind n=17 segs=3
+003 60:13 unsure product n=25 blind n=25 segs=3
+003 116:4 unsure product n=25 blind n=24 segs=3
+003 137:1 cut_diff product n=25 blind n=25 segs=3
+003 137:9 unsure product n=25 blind n=25 segs=3

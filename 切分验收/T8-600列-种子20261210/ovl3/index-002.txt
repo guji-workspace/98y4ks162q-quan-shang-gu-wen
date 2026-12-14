@@ -1,0 +1,6 @@
+002 5:5 unsure product n=25 blind n=25 segs=3
+002 30:12 unsure product n=25 blind n=25 segs=3
+002 45:4 unsure product n=24 blind n=24 segs=3
+002 45:6 unsure product n=23 blind n=23 segs=3
+002 116:2 unsure product n=25 blind n=25 segs=3
+002 167:10 unsure product n=29 blind n=34 segs=3
