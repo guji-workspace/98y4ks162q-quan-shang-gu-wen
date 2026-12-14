@@ -1,0 +1,8 @@
+007 71:2 unsure product n=24 blind n=25 segs=3
+007 71:3 unsure product n=24 blind n=25 segs=3
+007 77:13 unsure product n=25 blind n=25 segs=3
+007 88:11 unsure product n=25 blind n=25 segs=3
+007 94:9 unsure product n=25 blind n=25 segs=3
+007 104:6 unsure product n=25 blind n=25 segs=3
+007 145:6 unsure product n=25 blind n=25 segs=3
+007 156:9 unsure product n=25 blind n=25 segs=3

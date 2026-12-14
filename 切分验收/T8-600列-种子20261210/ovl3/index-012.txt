@@ -1,0 +1,11 @@
+012 32:13 unsure product n=25 blind n=25 segs=3
+012 59:11 unsure product n=29 blind n=34 segs=3
+012 70:1 count_diff product n=25 blind n=26 segs=3
+012 73:2 unsure product n=25 blind n=25 segs=3
+012 73:9 unsure product n=25 blind n=25 segs=3
+012 81:10 unsure product n=25 blind n=25 segs=3
+012 95:5 cut_diff product n=25 blind n=25 segs=3
+012 114:10 cut_diff product n=25 blind n=25 segs=3
+012 140:10 cut_diff product n=34 blind n=34 segs=3
+012 162:10 count_diff product n=24 blind n=34 segs=3
+012 178:10 unsure product n=26 blind n=34 segs=3
