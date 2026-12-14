@@ -80,3 +80,6 @@ pin 8 包 002 该桶 165 格，已放行 37，剩 128；剔近形/风险字/非�
 按 12-10 Book 指示：不 db push、不 route；是否推由形近字线金标回测定。release_gate 对 pick2 类二选一答案本就不放行（QTW 回测 569 格错 2），推库前须先过回测。
 放行清单里高频的形近／异体对（留给 sheldon 判是否入组）：卽↔而 51、眾↔羅 44、愼↔眞 22、大↔闋 20、崩↔朋 19、后↔石 17、夜↔液／掖 17、藜↔黎 8、州↔洲 8、廢↔發 8、埶↔蓺 6、元↔几 6、日↔旦 6、夬↔央 5、黠↔黯 5、壞↔懷 5、臧↔藏 4、吁↔呼 4、刑↔荊 4。未遇 兢／競。
 另：读不清而弃的对子里常见 苟茍、熙熈、勳勲、稾稟、譖、辟辭、邇迺、厓崖屋 等刻形字，同样留 GM4。
+
+## 12-14 环境提示（manager 0.8.2）
+`guji decision pull 98y4ks162q --full` 需要新 cv（含 core/decision_rows.py）。本容器 /opt/guji-venv 默认 import 的是旧的 /opt/guji-cv-seed，要加 `PYTHONPATH=/home/user/open-guji-cv`（先 git pull dev）才行；否则报 No module named open_guji_cv.core.decision_rows。已拉取：new_rows 21759。待推/ 事件等金标回测达标后，再用 `guji decision from-events` 转换。
