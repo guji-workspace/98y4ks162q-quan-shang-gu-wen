@@ -1,0 +1,97 @@
+{
+ "summary": {
+  "columns": 9,
+  "scored": 9,
+  "agree": 9,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 0,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "26:5",
+   "n_ai": 10,
+   "n_ref": 10,
+   "pitch": 155.2,
+   "max_inner_dev": 0.096,
+   "max_outer_dev": 0.549,
+   "verdict": "agree"
+  },
+  {
+   "key": "26:10",
+   "n_ai": 20,
+   "n_ref": 20,
+   "pitch": 160.7,
+   "max_inner_dev": 0.131,
+   "max_outer_dev": 0.025,
+   "verdict": "agree"
+  },
+  {
+   "key": "37:3",
+   "n_ai": 12,
+   "n_ref": 12,
+   "pitch": 164.0,
+   "max_inner_dev": 0.1,
+   "max_outer_dev": 0.443,
+   "verdict": "agree"
+  },
+  {
+   "key": "42:3",
+   "n_ai": 7,
+   "n_ref": 7,
+   "pitch": 163.4,
+   "max_inner_dev": 0.09,
+   "max_outer_dev": 0.028,
+   "verdict": "agree"
+  },
+  {
+   "key": "43:7",
+   "n_ai": 20,
+   "n_ref": 20,
+   "pitch": 161.9,
+   "max_inner_dev": 0.223,
+   "max_outer_dev": 0.136,
+   "verdict": "agree"
+  },
+  {
+   "key": "43:8",
+   "n_ai": 9,
+   "n_ref": 9,
+   "pitch": 165.3,
+   "max_inner_dev": 0.263,
+   "max_outer_dev": 0.117,
+   "verdict": "agree"
+  },
+  {
+   "key": "46:12",
+   "n_ai": 20,
+   "n_ref": 20,
+   "pitch": 159.2,
+   "max_inner_dev": 0.139,
+   "max_outer_dev": 0.013,
+   "verdict": "agree"
+  },
+  {
+   "key": "52:12",
+   "n_ai": 20,
+   "n_ref": 20,
+   "pitch": 157.2,
+   "max_inner_dev": 0.092,
+   "max_outer_dev": 0.026,
+   "verdict": "agree"
+  },
+  {
+   "key": "62:10",
+   "n_ai": 20,
+   "n_ref": 20,
+   "pitch": 156.0,
+   "max_inner_dev": 0.059,
+   "max_outer_dev": 0.072,
+   "verdict": "agree"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "summary": {
+  "columns": 9,
+  "scored": 6,
+  "agree": 6,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 3,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "4:2",
+   "n_ai": 20,
+   "n_ref": 20,
+   "pitch": 116.0,
+   "max_inner_dev": 0.138,
+   "max_outer_dev": 0.109,
+   "verdict": "agree"
+  },
+  {
+   "key": "25:3",
+   "n_ai": 20,
+   "n_ref": 20,
+   "pitch": 114.8,
+   "max_inner_dev": 0.12,
+   "max_outer_dev": 0.078,
+   "verdict": "agree"
+  },
+  {
+   "key": "62:8",
+   "n_ai": 19,
+   "n_ref": 19,
+   "pitch": 118.1,
+   "max_inner_dev": 0.091,
+   "max_outer_dev": 0.137,
+   "verdict": "agree"
+  },
+  {
+   "key": "82:1",
+   "n_ai": 19,
+   "n_ref": 19,
+   "pitch": 114.4,
+   "max_inner_dev": 0.111,
+   "max_outer_dev": 0.085,
+   "verdict": "agree"
+  },
+  {
+   "key": "82:5",
+   "n_ai": 19,
+   "n_ref": 19,
+   "pitch": 115.0,
+   "max_inner_dev": 0.223,
+   "max_outer_dev": 0.097,
+   "verdict": "agree"
+  },
+  {
+   "key": "145:8",
+   "n_ai": 19,
+   "n_ref": 19,
+   "pitch": 116.0,
+   "max_inner_dev": 0.132,
+   "max_outer_dev": 0.157,
+   "verdict": "agree"
+  },
+  {
+   "key": "162:8",
+   "verdict": "unsure",
+   "n_ai": 9,
+   "n_ref": 9,
+   "note": "六与經之间有约一格空白，界线取空白中点，n按可见字数"
+  },
+  {
+   "key": "189:3",
+   "verdict": "unsure",
+   "n_ai": 9,
+   "n_ref": 9,
+   "note": "十与子之间有约一格空白，界线取中点，n按可见字数"
+  },
+  {
+   "key": "195:2",
+   "verdict": "unsure",
+   "n_ai": 10,
+   "n_ref": 10,
+   "note": "五与集之间有约一格空白，界线取中点，n按可见字数"
+  }
+ ]
+}
