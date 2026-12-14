@@ -1,0 +1,8 @@
+005 58:10 cut_diff product n=25 blind n=25 segs=3
+005 61:10 cut_diff product n=25 blind n=25 segs=3
+005 82:10 unsure product n=34 blind n=34 segs=3
+005 134:10 unsure product n=34 blind n=34 segs=3
+005 148:2 unsure product n=24 blind n=24 segs=3
+005 148:8 unsure product n=25 blind n=25 segs=3
+005 66:10 unsure product n=25 blind n=25 segs=3
+005 71:13 unsure product n=25 blind n=25 segs=3
