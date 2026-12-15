@@ -1,0 +1,8 @@
+002 167:10 cells 38 mark 34 maxdev None BAD ['roster', 'roster_dense_guess']
+005 26:10 cells 39 mark 34 maxdev None BAD ['roster', 'roster_dense_guess']
+005 82:10 cells 38 mark 34 maxdev None BAD ['roster', 'roster_dense_guess']
+005 134:10 cells 56 mark 34 maxdev None BAD ['roster', 'roster_dense_guess']
+005 26:10 cells 39 mark 34 maxdev None BAD ['roster', 'roster_dense_guess']
+005 82:10 cells 38 mark 34 maxdev None BAD ['roster', 'roster_dense_guess']
+005 134:10 cells 56 mark 34 maxdev None BAD ['roster', 'roster_dense_guess']
+0 / 7
