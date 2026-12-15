@@ -17,3 +17,9 @@ cv bf290786（dev），pin 13，`--fresh --pages` 只跑这些页，存非 main 
 2. `roster_ref_corpus`（按整理本字数重切）只有 wenben 套书的 roster_segment 实现了 `refit_column`／`page_ref_lines`（史記、汉书文渊阁），本书走 keben 实现，书层开不了，要 CV 加。
 3. 现行 C 做法格数对，剩余偏差在「一、二、品」等扁字比别字短，等距格高放不准：缺「按字形宽度分配格高」的能力（交 CV2）。
 未做：seg check／gate 留证——只跑了坏列页，没有整册包，没法出有意义的 check／gate；整册重跑需先和「进中心库／R2」线对齐，书层 yaml 本次没有动，column-slots verdict 也没有撤。
+
+## 0.11.3 统一全程重跑后复测（12-15，书层 yaml 已加 slots_frame_period:true、head_frag_fold:0.3，包 cv0.11.3-c--g13-job26383…26400；003 未出包）
+口径：CV2 建议，去掉盲标最末一条界（盲标末界与产物末格尾口径差 50–60px），其余界常数平移后最大偏差<45px 算达标（脚本/cmp2 逻辑，输出 cmp_F-0.11.3整册包.txt）。
+- 可比 34 字列去重后 ≈15/20 达标（002:167 现 40px 达标）；仍坏：006:68（50px）、009:22（33 格）、012:178（79px）、010:19（125px）、011:131（136px）。
+- 这 5 列要走钉；钉的界线不能直接取自盲标（那样等于拿答案当验收），要另行看图落钉。落钉用 manager≥0.8.9＋cv v0.11.3 的 `guji decision`。
+- 结论：书层方案（n=34＋slots_frame_period）定稿；seg check／gate 待 R2 线在这批包上补。
