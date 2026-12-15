@@ -1,0 +1,27 @@
+002 28:9 unsure product n= 25 blind n= 25 segs 3 note damaged column; char21 (4475-4630) faint, count uncertain
+002 40:3 unsure product n= 25 blind n= 25 segs 3 note 六/十/六 at 4-5 partly ambiguous
+002 75:8 unsure product n= 25 blind n= 25 segs 3 note 17th char 一 is tiny; 5/6 boundary tight
+003 8:13 unsure product n= 25 blind n= 25 segs 3 note 第23字 土八 疑为一字或两字,不确定
+003 23:1 unsure product n= 25 blind n= 25 segs 3 note 吉(土口)按一字计;金旁字多,字数略有不确定
+003 140:2 unsure product n= 25 blind n= 25 segs 3 note 末字珍偏高,触及下边框,末界线为估计
+003 107:2 unsure product n= 24 blind n= 24 segs 3 note 含两个单横字'一'(第10、21字),格界按节奏估计
+003 100:13 unsure product n= 25 blind n= 25 segs 3 note 含单横字'一'(第13字),格界估计
+004 114:5 unsure product n= 25 blind n= 24 segs 3 note 图只到约5263，音字后还有下一字(约5246起)未提供；仅标前24字，末界线为第24字下沿而非列尾
+004 134:13 unsure product n= 25 blind n= 25 segs 3 note 毒/賢/母附近(2780-3000)笔画粘连，界线不太确定
+005 14:1 unsure product n= 25 blind n= 26 segs 3 note 土小 small glyphs
+005 93:4 unsure product n= 25 blind n= 25 segs 3 note 警/愛 boundary guessed from pitch
+005 133:4 unsure product n= 25 blind n= 25 segs 3 note 二 small glyph boundaries (食/二/千) approximate
+005 123:1 unsure product n= 25 blind n= 25 segs 3 note 5th char read as 土 (possibly different); boundaries fine
+006 121:3 count_diff product n= 18 blind n= 17 segs 3 note 
+006 71:10 unsure product n= 25 blind n= 25 segs 3 note 壽/三/王區段筆畫雜，分界取中，可能偏差
+006 51:3 unsure product n= 25 blind n= 25 segs 3 note 二/千 區段筆畫判讀不確定
+006 51:11 unsure product n= 25 blind n= 25 segs 3 note 末字緊貼版框黑邊，下沿可能被截
+007 145:13 cut_diff product n= 25 blind n= 25 segs 3 note 
+008 7:13 unsure product n= 25 blind n= 25 segs 3 note 日/二/千 三字区间字形稀疏,按间距划分
+008 158:10 unsure product n= 24 blind n= 24 segs 3 note 一/二 单横字,按格距划分
+008 140:11 unsure product n= 25 blind n= 25 segs 3 note 第15、16字(聲?/日)分界略不确定
+008 88:6 unsure product n= 25 blind n= 25 segs 3 note 從/守/承 区间字形间距不均
+009 69:9 unsure product n= 25 blind n= 25 segs 3 note 首字一为细横，格上沿按字距估计；14格导字偏高
+010 101:9 unsure product n= 25 blind n= 24 segs 3 note image ends at y4960; a further char starts ~4936 but is cut 
+010 170:13 unsure product n= 19 blind n= 13 segs 3 note damaged/dark-edge column, upper chars smudged; pitch irregul
+010 37:10 unsure product n= 25 blind n= 25 segs 3 note chars 8-9: a 日-like box (1788-1948) and a lone 一 stroke at ~

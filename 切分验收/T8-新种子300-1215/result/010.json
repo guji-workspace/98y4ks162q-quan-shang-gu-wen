@@ -1,0 +1,235 @@
+{
+ "summary": {
+  "columns": 25,
+  "scored": 22,
+  "agree": 22,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 3,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "2:9",
+   "n_ai": 24,
+   "n_ref": 24,
+   "pitch": 188.8,
+   "max_inner_dev": 0.112,
+   "max_outer_dev": 0.541,
+   "verdict": "agree"
+  },
+  {
+   "key": "32:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.6,
+   "max_inner_dev": 0.119,
+   "max_outer_dev": 0.273,
+   "verdict": "agree"
+  },
+  {
+   "key": "28:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.3,
+   "max_inner_dev": 0.056,
+   "max_outer_dev": 3.925,
+   "verdict": "agree"
+  },
+  {
+   "key": "17:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.0,
+   "max_inner_dev": 0.092,
+   "max_outer_dev": 0.009,
+   "verdict": "agree"
+  },
+  {
+   "key": "2:7",
+   "n_ai": 24,
+   "n_ref": 24,
+   "pitch": 187.6,
+   "max_inner_dev": 0.087,
+   "max_outer_dev": 0.433,
+   "verdict": "agree"
+  },
+  {
+   "key": "36:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.6,
+   "max_inner_dev": 0.119,
+   "max_outer_dev": 0.002,
+   "verdict": "agree"
+  },
+  {
+   "key": "28:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.3,
+   "max_inner_dev": 0.139,
+   "max_outer_dev": 3.865,
+   "verdict": "agree"
+  },
+  {
+   "key": "23:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.2,
+   "max_inner_dev": 0.136,
+   "max_outer_dev": 0.237,
+   "verdict": "agree"
+  },
+  {
+   "key": "157:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.5,
+   "max_inner_dev": 0.161,
+   "max_outer_dev": 0.112,
+   "verdict": "agree"
+  },
+  {
+   "key": "101:9",
+   "verdict": "unsure",
+   "n_ai": 24,
+   "n_ref": 25,
+   "note": "image ends at y4960; a further char starts ~4936 but is cut off, not counted"
+  },
+  {
+   "key": "170:13",
+   "verdict": "unsure",
+   "n_ai": 13,
+   "n_ref": 19,
+   "note": "damaged/dark-edge column, upper chars smudged; pitch irregular; possible further smudged char at y4267-4437 not counted"
+  },
+  {
+   "key": "159:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.5,
+   "max_inner_dev": 0.062,
+   "max_outer_dev": 0.043,
+   "verdict": "agree"
+  },
+  {
+   "key": "111:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.1,
+   "max_inner_dev": 0.05,
+   "max_outer_dev": 0.152,
+   "verdict": "agree"
+  },
+  {
+   "key": "165:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.8,
+   "max_inner_dev": 0.151,
+   "max_outer_dev": 0.255,
+   "verdict": "agree"
+  },
+  {
+   "key": "82:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.1,
+   "max_inner_dev": 0.065,
+   "max_outer_dev": 0.981,
+   "verdict": "agree"
+  },
+  {
+   "key": "100:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.3,
+   "max_inner_dev": 0.097,
+   "max_outer_dev": 0.421,
+   "verdict": "agree"
+  },
+  {
+   "key": "68:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.8,
+   "max_inner_dev": 0.053,
+   "max_outer_dev": 0.462,
+   "verdict": "agree"
+  },
+  {
+   "key": "119:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.6,
+   "max_inner_dev": 0.079,
+   "max_outer_dev": 0.069,
+   "verdict": "agree"
+  },
+  {
+   "key": "149:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.9,
+   "max_inner_dev": 0.082,
+   "max_outer_dev": 0.078,
+   "verdict": "agree"
+  },
+  {
+   "key": "62:4",
+   "n_ai": 24,
+   "n_ref": 24,
+   "pitch": 187.1,
+   "max_inner_dev": 0.051,
+   "max_outer_dev": 0.497,
+   "verdict": "agree"
+  },
+  {
+   "key": "75:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.2,
+   "max_inner_dev": 0.085,
+   "max_outer_dev": 0.291,
+   "verdict": "agree"
+  },
+  {
+   "key": "98:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.4,
+   "max_inner_dev": 0.049,
+   "max_outer_dev": 0.39,
+   "verdict": "agree"
+  },
+  {
+   "key": "70:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.7,
+   "max_inner_dev": 0.104,
+   "max_outer_dev": 0.514,
+   "verdict": "agree"
+  },
+  {
+   "key": "37:10",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "chars 8-9: a 日-like box (1788-1948) and a lone 一 stroke at ~2028 read as two separate chars; boundaries around them (1962,2150) less certain"
+  },
+  {
+   "key": "115:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.5,
+   "max_inner_dev": 0.098,
+   "max_outer_dev": 0.051,
+   "verdict": "agree"
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "summary": {
+  "columns": 25,
+  "scored": 23,
+  "agree": 23,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 2,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "40:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.7,
+   "max_inner_dev": 0.037,
+   "max_outer_dev": 0.073,
+   "verdict": "agree"
+  },
+  {
+   "key": "26:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.8,
+   "max_inner_dev": 0.228,
+   "max_outer_dev": 0.226,
+   "verdict": "agree"
+  },
+  {
+   "key": "23:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.9,
+   "max_inner_dev": 0.057,
+   "max_outer_dev": 0.114,
+   "verdict": "agree"
+  },
+  {
+   "key": "32:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.4,
+   "max_inner_dev": 0.196,
+   "max_outer_dev": 0.004,
+   "verdict": "agree"
+  },
+  {
+   "key": "44:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.2,
+   "max_inner_dev": 0.042,
+   "max_outer_dev": 0.228,
+   "verdict": "agree"
+  },
+  {
+   "key": "35:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.8,
+   "max_inner_dev": 0.069,
+   "max_outer_dev": 0.048,
+   "verdict": "agree"
+  },
+  {
+   "key": "37:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.1,
+   "max_inner_dev": 0.016,
+   "max_outer_dev": 0.026,
+   "verdict": "agree"
+  },
+  {
+   "key": "18:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.0,
+   "max_inner_dev": 0.049,
+   "max_outer_dev": 0.03,
+   "verdict": "agree"
+  },
+  {
+   "key": "77:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.5,
+   "max_inner_dev": 0.06,
+   "max_outer_dev": 0.136,
+   "verdict": "agree"
+  },
+  {
+   "key": "114:5",
+   "verdict": "unsure",
+   "n_ai": 24,
+   "n_ref": 25,
+   "note": "图只到约5263，音字后还有下一字(约5246起)未提供；仅标前24字，末界线为第24字下沿而非列尾"
+  },
+  {
+   "key": "153:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.6,
+   "max_inner_dev": 0.246,
+   "max_outer_dev": 0.158,
+   "verdict": "agree"
+  },
+  {
+   "key": "79:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.7,
+   "max_inner_dev": 0.068,
+   "max_outer_dev": 0.47,
+   "verdict": "agree"
+  },
+  {
+   "key": "69:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.2,
+   "max_inner_dev": 0.033,
+   "max_outer_dev": 0.064,
+   "verdict": "agree"
+  },
+  {
+   "key": "134:13",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "毒/賢/母附近(2780-3000)笔画粘连，界线不太确定"
+  },
+  {
+   "key": "94:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.9,
+   "max_inner_dev": 0.1,
+   "max_outer_dev": 0.13,
+   "verdict": "agree"
+  },
+  {
+   "key": "57:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.7,
+   "max_inner_dev": 0.051,
+   "max_outer_dev": 0.013,
+   "verdict": "agree"
+  },
+  {
+   "key": "138:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.5,
+   "max_inner_dev": 0.104,
+   "max_outer_dev": 0.25,
+   "verdict": "agree"
+  },
+  {
+   "key": "119:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.0,
+   "max_inner_dev": 0.036,
+   "max_outer_dev": 0.109,
+   "verdict": "agree"
+  },
+  {
+   "key": "161:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.0,
+   "max_inner_dev": 0.334,
+   "max_outer_dev": 0.275,
+   "verdict": "agree"
+  },
+  {
+   "key": "152:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.1,
+   "max_inner_dev": 0.04,
+   "max_outer_dev": 0.044,
+   "verdict": "agree"
+  },
+  {
+   "key": "72:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.2,
+   "max_inner_dev": 0.059,
+   "max_outer_dev": 0.2,
+   "verdict": "agree"
+  },
+  {
+   "key": "48:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.0,
+   "max_inner_dev": 0.011,
+   "max_outer_dev": 0.041,
+   "verdict": "agree"
+  },
+  {
+   "key": "156:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 180.7,
+   "max_inner_dev": 0.168,
+   "max_outer_dev": 0.015,
+   "verdict": "agree"
+  },
+  {
+   "key": "59:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.8,
+   "max_inner_dev": 0.102,
+   "max_outer_dev": 0.319,
+   "verdict": "agree"
+  },
+  {
+   "key": "70:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.7,
+   "max_inner_dev": 0.094,
+   "max_outer_dev": 0.188,
+   "verdict": "agree"
+  }
+ ]
+}
