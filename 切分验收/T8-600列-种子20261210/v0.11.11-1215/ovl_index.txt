@@ -1,0 +1,64 @@
+001 108:12 unsure product_n=25 blind_n=25 segs=3 unsure=True note=第5字(而，约1600-1710)字形残缺，格界估计
+001 119:11 unsure product_n=24 blind_n=24 segs=3 unsure=True note=第20字(约4351-4505)与第21字(莊)切分处较难，估计
+001 122:4 count_diff product_n=15 blind_n=14 segs=3 unsure=False note=
+001 132:2 unsure product_n=24 blind_n=24 segs=3 unsure=True note=pen scribble near char20/21 boundary
+001 169:1 unsure product_n=16 blind_n=25 segs=3 unsure=True note=crop cuts left half of glyphs; many faded; n=25 and bounds are equal-p
+001 175:11 count_diff product_n=15 blind_n=9 segs=3 unsure=False note=
+002 5:5 unsure product_n=25 blind_n=25 segs=3 unsure=True note=4th/5th char (y1255-1605) glyph confusing; split at 1385 uncertain
+002 30:12 unsure product_n=25 blind_n=25 segs=3 unsure=True note=一/二/三 cells (n=2,12,15,22) boundaries approximate
+002 45:4 unsure product_n=24 blind_n=24 segs=3 unsure=True note=blank cell (~y3380-3580) between char15 and char16, not counted; bound
+002 45:6 unsure product_n=23 blind_n=23 segs=3 unsure=True note=two blank cells (after char1 ~y800-990, after char19 ~y4320-4520) not 
+002 116:2 unsure product_n=25 blind_n=25 segs=3 unsure=True note=字形多处模糊，字数按推断
+002 167:10 unsure product_n=34 blind_n=34 segs=3 unsure=True note=窄密列：官衔长列，n=34 按“賜進士出身二品銜廣東等處提刑按察使司按察使兼管驛傳事務黃岡王鋭噪校刊”读出，末段有污渍，部分界线不确定
+003 25:5 unsure product_n=17 blind_n=17 segs=2 unsure=True note=末格为并排两字(鼎/錄)占一格,按一格计;其余16字清楚
+003 52:4 unsure product_n=25 blind_n=25 segs=3 unsure=True note=末格为并排两字(语/囘)占一格,按一格计;其余清楚
+003 52:12 unsure product_n=25 blind_n=17 segs=3 unsure=True note=仅标到3922(室字下沿)的17个大字;其后约3940-5420为双行夹注小字(左右两行),未标
+003 116:4 unsure product_n=25 blind_n=24 segs=3 unsure=True note=bottom area (last 1-2 chars after char 23 位) is in faint bleed-through
+003 137:1 cut_diff product_n=25 blind_n=25 segs=3 unsure=False note=last char 一 single stroke, end bound estimated at page border; char 7 
+003 137:9 unsure product_n=25 blind_n=25 segs=3 unsure=True note=last char (25th, top ~5295) is cut off by the panel end at 5383; end b
+004 47:2 unsure product_n=25 blind_n=25 segs=3 unsure=True note=字形辨識不確定(車/及/吏/昌/且/夕處)，格數按字距推定
+004 108:10 unsure product_n=25 blind_n=25 segs=3 unsure=True note=第12字(2814-2985)在两段交界处笔画不清，位置估计
+004 140:1 unsure product_n=25 blind_n=25 segs=3 unsure=True note=第7-9字(1785-2358)笔画粗略估计，字数可能有出入
+005 58:10 cut_diff product_n=25 blind_n=25 segs=3 unsure=False note=
+005 61:10 cut_diff product_n=25 blind_n=25 segs=3 unsure=False note=
+005 82:10 unsure product_n=34 blind_n=34 segs=3 unsure=True note=二/提 字格较紧，边界为估计
+005 134:10 unsure product_n=34 blind_n=34 segs=3 unsure=True note=二 字单独一格，边界估计
+005 148:2 unsure product_n=24 blind_n=24 segs=3 unsure=True note=一 字单独一格
+005 148:8 unsure product_n=25 blind_n=25 segs=3 unsure=True note=二 字单独一格；曰字存疑
+006 13:1 unsure product_n=25 blind_n=25 segs=3 unsure=True note=4-5字(呂/疋)形不确定
+006 68:10 cut_diff product_n=34 blind_n=34 segs=3 unsure=False note=小字距格(约135px/字)，共34字；18司上界略不确定
+006 87:12 unsure product_n=25 blind_n=25 segs=3 unsure=True note=首字墨迹残缺(仅见ㄴ钩与土横)，首字界线不确定；左侧黑边为页缘
+006 110:10 unsure product_n=34 blind_n=34 segs=3 unsure=True note=二(两横)视为一字；字小而密，边界精度一般
+007 71:2 unsure product_n=24 blind_n=25 segs=3 unsure=True note=第22格(y约4716-4903)无墨迹(空白/缺字),按等距计为一格;3-strokes的三字边界按白缝中点
+007 71:3 unsure product_n=24 blind_n=25 segs=3 unsure=True note=第6格(y约1706-1884)无墨迹(空白/缺字),按等距计一格;第11格仅一横(一字)
+007 77:13 unsure product_n=25 blind_n=25 segs=3 unsure=True note=第8格(可)中部有扫描接缝白带(y约1885-1905),已按字形整体计
+007 88:11 unsure product_n=25 blind_n=25 segs=3 unsure=True note=minor: 者 top ~3745-3765 uncertain between segs
+007 94:9 unsure product_n=25 blind_n=25 segs=3 unsure=True note=minor: seg overlap 觀/欲 ~2225 uncertain
+007 104:6 unsure product_n=25 blind_n=25 segs=3 unsure=True note=char 一 (20th) single stroke, cell boundaries approximate
+007 145:6 unsure product_n=25 blind_n=25 segs=3 unsure=True note=21st/22nd chars box-like (日/目?) identity unclear, count 2 assumed
+007 156:9 unsure product_n=25 blind_n=25 segs=3 unsure=True note=chars 18-20 (e-seg) glyph identity unclear; count 3 assumed
+008 50:13 unsure product_n=25 blind_n=25 segs=3 unsure=True note=第15字為單橫『一』，格界取白縫中點
+008 53:12 count_diff product_n=19 blind_n=18 segs=3 unsure=False note=
+008 68:12 unsure product_n=25 blind_n=25 segs=3 unsure=True note=第8、15字為『二』形，橫畫相隔甚遠，格界為估計
+008 69:13 unsure product_n=25 blind_n=25 segs=3 unsure=True note=第14字為單橫『一』，格界取白縫中點
+008 94:4 count_diff product_n=25 blind_n=24 segs=3 unsure=False note=top ~185px blank before first char (y779-964); counted from first visi
+009 44:12 unsure product_n=25 blind_n=25 segs=3 unsure=True note=第4字和第15字为单横'一'，界线为估计
+009 81:1 unsure product_n=25 blind_n=25 segs=3 unsure=True note=第16字三、第18字一为简单横画，界线为估计
+009 96:2 unsure product_n=25 blind_n=25 segs=3 unsure=True note=4th char (y1238-1448) is ~210 tall, looks like a single char 多/夕-like;
+009 107:10 unsure product_n=34 blind_n=34 segs=3 unsure=True note=dense small chars, some blurry (y1923-2160 and 4326-4452 chars hard to
+010 23:7 unsure product_n=25 blind_n=25 segs=3 unsure=True note=一/二为少笔画字,格位按间距估计
+010 54:13 count_diff product_n=20 blind_n=19 segs=3 unsure=False note=
+010 57:8 unsure product_n=25 blind_n=25 segs=3 unsure=True note=一字格位按间距估计;意/并交界有笔画重叠
+010 72:7 unsure product_n=25 blind_n=25 segs=3 unsure=True note=一字格位按间距估计
+010 74:4 unsure product_n=25 blind_n=26 segs=3 unsure=True note=first 6 chars cells ambiguous
+010 114:1 unsure product_n=25 blind_n=26 segs=3 unsure=True note=chars 18-19 (y~3960-4200) faint/damaged, count uncertain
+010 137:11 unsure product_n=34 blind_n=34 segs=3 unsure=True note=title-like line with irregular cell sizes; char 6 (一/二) boundaries app
+011 38:5 unsure product_n=25 blind_n=25 segs=3 unsure=True note=首字勝上沿被截(切到图顶605),首界线为图顶;二/千/興/論等界线为估计
+011 85:2 cut_diff product_n=25 blind_n=25 segs=3 unsure=False note=
+012 32:13 unsure product_n=25 blind_n=25 segs=3 unsure=True note=crop含两列大字，取偏中间一列(不豫具今乃調度…)，右侧另一列未标
+012 59:11 unsure product_n=34 blind_n=34 segs=3 unsure=True note=字密n=34，部分界线±15px
+012 70:1 count_diff product_n=25 blind_n=26 segs=3 unsure=False note=
+012 73:2 unsure product_n=25 blind_n=25 segs=3 unsure=True note=首字被裁切(面板起于479)，上沿425为估计
+012 73:9 unsure product_n=25 blind_n=25 segs=3 unsure=True note=首字被裁切(面板起于479)，上沿430为估计
+012 81:10 unsure product_n=25 blind_n=25 segs=3 unsure=True note=字形较难辨(仿宋/篆体笔画)，边界约±20px
+012 178:10 unsure product_n=34 blind_n=34 segs=3 unsure=True note=版面污损、笔画断续；34字(…事務黃岡王毓藻校刊)，界线按字距估计

@@ -1,0 +1,239 @@
+{
+ "summary": {
+  "columns": 25,
+  "scored": 24,
+  "agree": 24,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 1,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "15:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 179.3,
+   "max_inner_dev": 0.067,
+   "max_outer_dev": 0.144,
+   "verdict": "agree"
+  },
+  {
+   "key": "13:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.3,
+   "max_inner_dev": 0.096,
+   "max_outer_dev": 0.409,
+   "verdict": "agree"
+  },
+  {
+   "key": "30:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.5,
+   "max_inner_dev": 0.078,
+   "max_outer_dev": 0.079,
+   "verdict": "agree"
+  },
+  {
+   "key": "31:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.5,
+   "max_inner_dev": 0.068,
+   "max_outer_dev": 0.067,
+   "verdict": "agree"
+  },
+  {
+   "key": "30:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 192.0,
+   "max_inner_dev": 0.038,
+   "max_outer_dev": 0.097,
+   "verdict": "agree"
+  },
+  {
+   "key": "33:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.8,
+   "max_inner_dev": 0.066,
+   "max_outer_dev": 0.243,
+   "verdict": "agree"
+  },
+  {
+   "key": "25:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.9,
+   "max_inner_dev": 0.078,
+   "max_outer_dev": 0.075,
+   "verdict": "agree"
+  },
+  {
+   "key": "7:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.1,
+   "max_inner_dev": 0.048,
+   "max_outer_dev": 0.148,
+   "verdict": "agree"
+  },
+  {
+   "key": "94:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.3,
+   "max_inner_dev": 0.057,
+   "max_outer_dev": 0.04,
+   "verdict": "agree"
+  },
+  {
+   "key": "80:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.1,
+   "max_inner_dev": 0.107,
+   "max_outer_dev": 0.048,
+   "verdict": "agree"
+  },
+  {
+   "key": "81:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.0,
+   "max_inner_dev": 0.24,
+   "max_outer_dev": 0.038,
+   "verdict": "agree"
+  },
+  {
+   "key": "50:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.3,
+   "max_inner_dev": 0.219,
+   "max_outer_dev": 0.051,
+   "verdict": "agree"
+  },
+  {
+   "key": "133:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.3,
+   "max_inner_dev": 0.12,
+   "max_outer_dev": 0.085,
+   "verdict": "agree"
+  },
+  {
+   "key": "149:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.2,
+   "max_inner_dev": 0.139,
+   "max_outer_dev": 0.04,
+   "verdict": "agree"
+  },
+  {
+   "key": "49:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.9,
+   "max_inner_dev": 0.04,
+   "max_outer_dev": 0.198,
+   "verdict": "agree"
+  },
+  {
+   "key": "156:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.8,
+   "max_inner_dev": 0.138,
+   "max_outer_dev": 0.134,
+   "verdict": "agree"
+  },
+  {
+   "key": "67:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.7,
+   "max_inner_dev": 0.058,
+   "max_outer_dev": 0.013,
+   "verdict": "agree"
+  },
+  {
+   "key": "112:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.5,
+   "max_inner_dev": 0.15,
+   "max_outer_dev": 0.366,
+   "verdict": "agree"
+  },
+  {
+   "key": "69:9",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "首字一为细横，格上沿按字距估计；14格导字偏高"
+  },
+  {
+   "key": "153:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.7,
+   "max_inner_dev": 0.123,
+   "max_outer_dev": 0.061,
+   "verdict": "agree"
+  },
+  {
+   "key": "71:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.5,
+   "max_inner_dev": 0.088,
+   "max_outer_dev": 0.09,
+   "verdict": "agree"
+  },
+  {
+   "key": "50:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.3,
+   "max_inner_dev": 0.065,
+   "max_outer_dev": 0.025,
+   "verdict": "agree"
+  },
+  {
+   "key": "137:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.4,
+   "max_inner_dev": 0.091,
+   "max_outer_dev": 0.057,
+   "verdict": "agree"
+  },
+  {
+   "key": "106:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.6,
+   "max_inner_dev": 0.078,
+   "max_outer_dev": 0.297,
+   "verdict": "agree"
+  },
+  {
+   "key": "116:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.1,
+   "max_inner_dev": 0.058,
+   "max_outer_dev": 0.093,
+   "verdict": "agree"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "summary": {
+  "columns": 25,
+  "scored": 22,
+  "agree": 22,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 2,
+  "skip": 1,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "30:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.2,
+   "max_inner_dev": 0.101,
+   "max_outer_dev": 0.157,
+   "verdict": "agree"
+  },
+  {
+   "key": "25:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.4,
+   "max_inner_dev": 0.093,
+   "max_outer_dev": 0.071,
+   "verdict": "agree"
+  },
+  {
+   "key": "28:9",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "28:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.7,
+   "max_inner_dev": 0.091,
+   "max_outer_dev": 0.113,
+   "verdict": "agree"
+  },
+  {
+   "key": "8:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.0,
+   "max_inner_dev": 0.127,
+   "max_outer_dev": 0.342,
+   "verdict": "agree"
+  },
+  {
+   "key": "10:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.5,
+   "max_inner_dev": 0.08,
+   "max_outer_dev": 0.108,
+   "verdict": "agree"
+  },
+  {
+   "key": "24:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.4,
+   "max_inner_dev": 0.065,
+   "max_outer_dev": 0.13,
+   "verdict": "agree"
+  },
+  {
+   "key": "24:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.0,
+   "max_inner_dev": 0.061,
+   "max_outer_dev": 0.14,
+   "verdict": "agree"
+  },
+  {
+   "key": "150:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.1,
+   "max_inner_dev": 0.065,
+   "max_outer_dev": 0.267,
+   "verdict": "agree"
+  },
+  {
+   "key": "70:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.0,
+   "max_inner_dev": 0.058,
+   "max_outer_dev": 0.056,
+   "verdict": "agree"
+  },
+  {
+   "key": "154:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.2,
+   "max_inner_dev": 0.048,
+   "max_outer_dev": 0.227,
+   "verdict": "agree"
+  },
+  {
+   "key": "40:3",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "六/十/六 at 4-5 partly ambiguous"
+  },
+  {
+   "key": "111:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.0,
+   "max_inner_dev": 0.11,
+   "max_outer_dev": 0.15,
+   "verdict": "agree"
+  },
+  {
+   "key": "72:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.3,
+   "max_inner_dev": 0.062,
+   "max_outer_dev": 0.033,
+   "verdict": "agree"
+  },
+  {
+   "key": "156:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.3,
+   "max_inner_dev": 0.084,
+   "max_outer_dev": 0.188,
+   "verdict": "agree"
+  },
+  {
+   "key": "130:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.8,
+   "max_inner_dev": 0.075,
+   "max_outer_dev": 0.176,
+   "verdict": "agree"
+  },
+  {
+   "key": "115:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.6,
+   "max_inner_dev": 0.071,
+   "max_outer_dev": 0.027,
+   "verdict": "agree"
+  },
+  {
+   "key": "102:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.2,
+   "max_inner_dev": 0.047,
+   "max_outer_dev": 0.059,
+   "verdict": "agree"
+  },
+  {
+   "key": "90:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.7,
+   "max_inner_dev": 0.068,
+   "max_outer_dev": 0.187,
+   "verdict": "agree"
+  },
+  {
+   "key": "76:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.6,
+   "max_inner_dev": 0.06,
+   "max_outer_dev": 0.218,
+   "verdict": "agree"
+  },
+  {
+   "key": "82:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.2,
+   "max_inner_dev": 0.044,
+   "max_outer_dev": 0.314,
+   "verdict": "agree"
+  },
+  {
+   "key": "75:8",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "17th char 一 is tiny; 5/6 boundary tight"
+  },
+  {
+   "key": "102:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.4,
+   "max_inner_dev": 0.161,
+   "max_outer_dev": 0.291,
+   "verdict": "agree"
+  },
+  {
+   "key": "104:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.2,
+   "max_inner_dev": 0.068,
+   "max_outer_dev": 0.275,
+   "verdict": "agree"
+  },
+  {
+   "key": "117:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.3,
+   "max_inner_dev": 0.061,
+   "max_outer_dev": 0.48,
+   "verdict": "agree"
+  }
+ ]
+}
