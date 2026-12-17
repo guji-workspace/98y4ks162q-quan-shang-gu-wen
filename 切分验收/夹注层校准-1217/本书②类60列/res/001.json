@@ -1,0 +1,73 @@
+{
+ "summary": {
+  "columns": 5,
+  "scored": 4,
+  "agree": 1,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 3,
+  "unsure": 0,
+  "skip": 1,
+  "agree_rate": 0.25,
+  "count_agree_rate": 0.25
+ },
+ "rows": [
+  {
+   "key": "10:10",
+   "n_seg_ai": 1,
+   "n_seg_ref": 3,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "80:11",
+   "n_seg_ai": 2,
+   "n_seg_ref": 4,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "jiazhu"
+   ],
+   "seg_ref": [
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "23:2",
+   "verdict": "skip",
+   "why": "AI: 列中有约570px空白段，结构异常"
+  },
+  {
+   "key": "47:12",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "129:8",
+   "n_seg_ai": 2,
+   "n_seg_ref": 3,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "jiazhu"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  }
+ ]
+}

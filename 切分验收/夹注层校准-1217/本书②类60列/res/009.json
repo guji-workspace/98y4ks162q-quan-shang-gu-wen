@@ -1,0 +1,68 @@
+{
+ "summary": {
+  "columns": 5,
+  "scored": 4,
+  "agree": 3,
+  "cut_diff": 0,
+  "count_diff": 1,
+  "seg_diff": 0,
+  "unsure": 0,
+  "skip": 1,
+  "agree_rate": 0.75,
+  "count_agree_rate": 0.75
+ },
+ "rows": [
+  {
+   "key": "56:3",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "123:1",
+   "verdict": "skip",
+   "why": "AI: 空白版框边缘，无字（产物该列有夹注格）"
+  },
+  {
+   "key": "16:5",
+   "n_seg_ai": 4,
+   "n_seg_ref": 4,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "17:7",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 3,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 2,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 15,
+     "n_ref": 14,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "55:8",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  }
+ ]
+}
