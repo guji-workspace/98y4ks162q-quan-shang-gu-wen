@@ -1,0 +1,23 @@
+{
+ "summary": {
+  "columns": 1,
+  "scored": 1,
+  "agree": 1,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 0,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "41:8",
+   "n_seg_ai": 5,
+   "n_seg_ref": 5,
+   "verdict": "agree",
+   "diff": []
+  }
+ ]
+}

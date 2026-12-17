@@ -1,0 +1,60 @@
+{
+ "summary": {
+  "columns": 1,
+  "scored": 1,
+  "agree": 0,
+  "cut_diff": 0,
+  "count_diff": 1,
+  "seg_diff": 0,
+  "unsure": 0,
+  "skip": 0,
+  "agree_rate": 0.0,
+  "count_agree_rate": 0.0
+ },
+ "rows": [
+  {
+   "key": "77:7",
+   "n_seg_ai": 5,
+   "n_seg_ref": 5,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 1,
+     "n_ref": 2,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 2,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 13,
+     "n_ref": 12,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 3,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 1,
+     "n_ref": 2,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 4,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 5,
+     "n_ref": 4,
+     "max_inner_dev": null
+    }
+   ]
+  }
+ ]
+}

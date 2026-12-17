@@ -1,0 +1,58 @@
+{
+ "summary": {
+  "columns": 6,
+  "scored": 6,
+  "agree": 6,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 0,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "74:4",
+   "n_seg_ai": 7,
+   "n_seg_ref": 7,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "74:5",
+   "n_seg_ai": 5,
+   "n_seg_ref": 5,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "129:1",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "75:5",
+   "n_seg_ai": 12,
+   "n_seg_ref": 12,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "89:4",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "129:5",
+   "n_seg_ai": 5,
+   "n_seg_ref": 5,
+   "verdict": "agree",
+   "diff": []
+  }
+ ]
+}
