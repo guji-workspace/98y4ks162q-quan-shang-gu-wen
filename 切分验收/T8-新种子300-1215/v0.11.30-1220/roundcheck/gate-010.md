@@ -1,0 +1,203 @@
+# 切分不回退闸：cv0.11.30-c--g13-job29192 对 cv0.10.40-c--g1-job23246-a2
+
+- 结论：**不能标 main**（回退 52 列、新页级错 1 页）
+- 格几何没变、不算回退 8 列
+- 对位串错回退但旧包已降级（已知，不挡）20 列：本列旧包已是 pair 19、旧包同页降级 1
+- 已知未清（旧包就有）99 列，没带台账、没比根因（要比加 --ledger <台账> --book <书名>；台账只影响登记，不影响挡不挡）；本包修好 349 列
+- 剩下结构列按根因：（未登记） 179
+- 切分未定清单 `切分未定.tsv`（179 列）：下游跳过这些列或先当待审
+
+## 回退（新包冒出来的结构列，挡）
+
+- 010:4:1 需钉子：夹注半格宽 1a×0.6 2a×0.62 3a×0.64 4a×0.66 5a×0.69 本册半格宽 121px 4aFpatch 1aA9 2aA6 3aA6
+- 010:10:5 需钉子：对位串错(pair) nNNNNNnNNNNNNNNNNNnnnnNNN 17FOR 19A9 20A9 21A9 22A9
+- 010:12:8 需钉子：对位串错(pair) NNNNNNNNNNnnNNNNnNNNNNnNNnNNNNNNNNNNNNNNnnN 11aFpatch 24bA9
+- 010:26:6 需钉子：对位串错(pair) nnNnNnNNNnNNNNNNNNNNNNNNNNNNNNNNNNNN 16bFpatch 1A6 2aA6 3aA9 4aA6 6aA9
+- 010:33:1 需钉子：对位串错(pair) NNNNNNNNNNNNNNNNNNNNnNNNnNnNnNNNNNNNNNnnNNNnNn 13aA9 15aA6 17aA6 24bA6 25bA9
+- 010:47:4 需钉子：对位串错(pair) NNNNNNNNnnNNNNNNNNnNNNNNN 9A9 10A9
+- 010:50:2 需钉子：对位串错(pair) NNNNNNNNnnNnNNNNNNNNNNNnn 9A9 10A9 12A9
+- 010:62:9 cv丢笔：清界行抹笔 bbox [211, 345, 224, 374] 2aA6 3aA6 5aA9 6aA6
+- 010:66:9 需钉子：字内落缝 24|25 缝 0px，-61px 处有 16px 宽缝（线挪到页 y≈5704／列图 4551） 对位串错(pair) NNNNNNNNNNNnNNNNNNNNNNNnn
+- 010:67:9 cv丢笔：对位串错(pair) NNNNNNNNNNNNNNNNnNNNNNNNNNNNNnNnn 清界行抹笔 bbox [218, 3464, 239, 3520]
+- 010:73:13 需钉子：对位串错(pair) NNnnNNNNNNNNnNnnNNNNNNNNN 13A9 16A9
+- 010:76:3 需钉子：夹注半格宽 6a×0.69 7a×0.69 本册半格宽 121px 4aA6 5aA6 6aA6 7aA6
+- 010:76:5 需钉子：字块过高×1.35 12 字块高 204px 格高 151px
+- 010:76:6 需钉子：字块过高×1.36 12 字块高 197px 格高 145px
+- 010:77:13 需钉子：对位串错(pair) nNNNNNNNNNNNNNNNNNNNNNNnn 1Lv 24A9 25A9
+- 010:78:4 cv丢笔：清界行抹笔 bbox [22, 1470, 35, 1492]
+- 010:79:10 需钉子：对位串错(pair) nNNNnnnnnnnnnnnnnnnnnnnnN 字块格高离群 格18 高 284＝1.76×中位 161 字块格高离群 格15 高 295＝1.83×中位 161 字块格高离群 格14 高 272＝1.69×中位 
+- 010:79:13 需钉子：对位串错(pair) nNnnNNn 3A5 7A5
+- 010:84:8 需钉子：25JZN 对位串错(pair,page) NNNNNNNNnnnnNNNNNNNNNNNNNNNnn 9A9 10A9 11A9 12A9 25bA9
+- 010:85:1 需钉子：对位串错(pair) nNNNNNNNNNNNNNNNNNNNNNnnN 1A9
+- 010:86:5 需钉子：对位串错(pair) NNNNNNNNNNNNNNNNNNNNnnnNN 21A9 22A9 23A9
+- 010:92:3 需钉子：对位串错(pair) nNnnNnNNNNNNNNNNNNNnnNnNN 1A9 3A9 4A9
+- 010:93:6 需钉子：对位串错(pair) NNNNNNNnNNnnnnNNNNNNNNNNN 8A9 11A9 12A9 13A9 14A9
+- 010:97:1 需钉子：对位串错(pair) nnNnNNNNNNNNNNNNNNnNNnNNN 2A9 4A9 19A9
+- 010:98:2 需钉子：对位串错(pair) nNnNNnn 15A9 17A9 21A9
+- 010:100:7 需钉子：对位串错(pair) nnNNNNNNNNNNNNNnnnnNnNNnN 1A9 2A9 16A9 18A9 19A9
+- 010:100:11 需钉子：对位串错(pair) NnNNNNNNNNNNNNnnNNNnNNNNN 15A9 16A9
+- 010:102:1 需钉子：对位串错(pair) nnnNNnNNNNnNNNNnNnNNNNNNN 1A9 2A9 3A9 18A9
+- 010:103:2 需钉子：劈字中 18|19 切割量 883px 18Lv 18FOR 19Lv
+- 010:103:7 需钉子：对位串错(pair) nnnNNNNNNNNNNNNNNNNNNNNNN 1A9 2A6 3A9
+- 010:104:1 需钉子：对位串错(pair) NNNNNNNnnNNNNNNNnNNNNNNnN 4FOR 5FOR 17Fpatch 8A9 9A9
+- 010:113:12 需钉子：对位串错(pair) NNnNNNNNNNNNNNNNNnnnnNNNN 18A9 19A9 20A9 21A9
+- 010:116:2 需钉子：对位串错(pair) NNNNNNNNNnnnnNNNNNNNNNNNN 10A9 11A9 12A9 13A9
+- 010:116:8 需钉子：对位串错(pair) nNnNNNNNNNNNNNNNNNNNNnNNNNNNNNNNNNNNNNNNNnNNNNNNnn 1aA6 2aA6
+- 010:124:8 cv丢笔：清界行抹笔 bbox [21, 4437, 38, 4460] 清界行抹笔 bbox [16, 4358, 38, 4419] 24bA6 25bA9
+- 010:129:10 需钉子：夹注半格宽 3a×0.68 本册半格宽 121px
+- 010:134:4 需钉子：对位串错(pair) NNNNNNNNNNNNnnnnNNNNNNNNN 13A9 15A9 16A9
+- 010:138:2 需钉子：对位串错(pair) nNnNNnn 15A9 17A9 20A9 21A9
+- 010:139:6 需钉子：对位串错(pair) NNNNNNNnNNNNNNNNNNNNnnnnN 21A9 22A9 23A9 24A9
+- 010:140:11 需钉子：对位串错(pair) NNNNNNnNNNNnNNNNNNNNNnnNN 22A9
+- 010:142:2 需钉子：对位串错(pair) NNNNNNNNNNNNNNNnnNnnnNNNN 16A9 17A9 19A9 20A9 21A9
+- 010:146:12 需钉子：对位串错(pair) NNNNnnnnNNNNNNNNNNNNNNN 5A9 6A9 7A9 8A9
+- 010:148:2 需钉子：字内落缝 9|10 缝 5px，+81px 处有 16px 宽缝（线挪到页 y≈2538／列图 1789）；同段窄缝线 10|11@页 y≈2640／列图 1892 对位串错(pair) NNNNNnNNNnnNNNNNNNNNNNNNN 
+- 010:149:11 需钉子：对位串错(pair) NNNNNNNNNNNNNNNNNNNnnNnNnNnNNN 20A9 21aA6 22aA9 23aA6 24aA6
+- 010:152:1 需钉子：对位串错(pair) nNNNnNnNnNnNnn 1A9 5aA6 6aA9 7aA6 8aA6 9aA6 9bA9
+- 010:154:11 cv丢笔：清界行抹笔 bbox [251, 3705, 264, 3728]
+- 010:159:6 需钉子：对位串错(pair) NNNNNNNNNNNNNNNNNNNNNNNNNnnNnNNNnNNNNNNN 17aA6
+- 010:164:9 需钉子：对位串错(pair) nnnnNNNNNNNNNNNNNNNNNNNNn 1A9 3A9 25A9
+- 010:168:11 需钉子：劈字强 1|2 切割量 3492px
+- 010:172:1 cv丢笔：清界行抹笔 bbox [243, 4412, 277, 4436] 清界行抹笔 bbox [243, 4328, 262, 4364]
+- 010:176:6 需钉子：对位串错(pair) NnNNNnnNNNNNNNNNNNNNNNNNN
+- 010:177:6 cv丢笔：清界行抹笔 bbox [223, 475, 238, 563]
+
+## 格几何没变（新冒出的结构列，但格子与旧包一样：对位／放行／参校本变了，不挡）
+
+- 010:35:3 需钉子
+- 010:85:3 需钉子
+- 010:91:1 需钉子
+- 010:108:12 需钉子
+- 010:120:13 需钉子
+- 010:132:8 需钉子
+- 010:144:4 cv丢笔
+- 010:158:11 cv丢笔
+
+## 已知（旧包同页降级）：对位串错回退，旧包本列已是 pair 或同页 ≥3 列被降成提示，不挡
+
+- 010:3:12 旧包本列已是 pair：对位串错(pair) NNNNNNNNNNNnNNNNNNNNNNNNNNNNNNNNnNnnNNNNnNN
+- 010:8:6 旧包本列已是 pair：对位串错(pair) NnNNNNNNNNNnNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNnNNnn 24bFpatch
+- 010:10:4 旧包本列已是 pair：对位串错(pair) NNNnnNNNNNNNNnNNNNNNNNNNN 1Fend
+- 010:11:2 旧包本列已是 pair：对位串错(pair) NNNNNNNNNNNNNNNNNNNNNNNNNnNNnnNNNNN 9aFpatch 10aFpatch 19bFpatch
+- 010:12:6 旧包本列已是 pair：对位串错(pair) NNNNNNNNNNNNnnNNNNNNNNNNn
+- 010:44:4 旧包本列已是 pair：对位串错(pair) NNNNNNNNNNNNNNNNNnnnNNNNN
+- 010:66:2 旧包本列已是 pair：对位串错(pair) NNNNNnnNnNNNNNNNNNNNNNNNN
+- 010:73:8 旧包本列已是 pair：对位串错(pair) NNNNNNNNNNNNnNNNNNNNNNNNNNNNNNNNNNNnn
+- 010:78:3 旧包本列已是 pair：对位串错(pair) NNNNNNNNNNNNNNNNNNnNNNNNNNNNNnNNNNNNNNNNnnN
+- 010:86:7 旧包本列已是 pair：对位串错(pair) NNNNnNNNNNNNnnNNNNNNNNNNN
+- 010:91:6 旧包同页降级：对位串错(pair) NnNNNNNNNNNNNNNNnnNNNNNNN 4Fpatch
+- 010:98:6 旧包本列已是 pair：对位串错(pair) NNNNNNnNNNNnnNNNnNNNNNnNN
+- 010:104:12 旧包本列已是 pair：对位串错(pair) NNNNNnNNNNNNNNNNNnnNNNNNN 1Fend
+- 010:110:2 旧包本列已是 pair：对位串错(pair) NNNNNNNNNNNNnNNNNNNNnnNNN
+- 010:133:6 旧包本列已是 pair：对位串错(pair) NNNNNNNNNNNNNNNNNnnNNNNnN
+- 010:134:1 旧包本列已是 pair：对位串错(pair) NNNNNNNNNNNNNNnNnnNNNNNnN
+- 010:135:12 旧包本列已是 pair：对位串错(pair) NNNNnnNNNNNNNnNnNNNNNNNNn
+- 010:140:3 旧包本列已是 pair：对位串错(pair) NNnnnNNnNNNNNNNNNNNNNNNNN
+- 010:151:3 旧包本列已是 pair：对位串错(pair) NNNNNNNNnNNNNNNNNNnnnNNNN
+- 010:155:10 旧包本列已是 pair：对位串错(pair) NnNNNNNNNNNNNNNNNNNNNNNnn
+
+## 新页级错（一页 ≥4 列且过半是结构列，挡）
+
+- 010:116
+
+## 已知未清、未挂台账（不挡，请登记根因或钉住）
+
+- 010:2:2 需钉子
+- 010:2:3 cv丢笔
+- 010:8:1 需钉子
+- 010:8:7 需钉子
+- 010:13:1 cv丢笔
+- 010:15:9 需钉子
+- 010:16:10 需钉子
+- 010:17:10 cv丢笔
+- 010:26:5 cv丢笔
+- 010:29:2 需钉子
+- 010:31:13 cv丢笔
+- 010:36:1 cv丢笔
+- 010:38:2 需钉子
+- 010:39:10 需钉子
+- 010:40:2 需钉子
+- 010:40:3 需钉子
+- 010:41:1 cv丢笔
+- 010:41:12 cv丢笔
+- 010:41:13 cv丢笔
+- 010:46:1 cv丢笔
+- 010:46:4 需钉子
+- 010:48:8 需钉子
+- 010:55:6 需钉子
+- 010:58:4 cv丢笔
+- 010:58:13 cv丢笔
+- 010:59:12 需钉子
+- 010:61:10 需钉子
+- 010:62:1 cv丢笔
+- 010:63:13 cv丢笔
+- 010:64:1 cv丢笔
+- 010:69:13 cv丢笔
+- 010:72:7 需钉子
+- 010:72:10 需钉子
+- 010:76:1 cv丢笔
+- 010:76:2 cv丢笔
+- 010:76:12 cv丢笔
+- 010:80:1 cv丢笔
+- 010:80:2 需钉子
+- 010:84:1 需钉子
+- 010:84:10 cv丢笔
+- 010:87:7 需钉子
+- 010:87:8 需钉子
+- 010:95:5 需钉子
+- 010:95:7 需钉子
+- 010:95:10 需钉子
+- 010:95:11 需钉子
+- 010:96:1 需钉子
+- 010:96:2 需钉子
+- 010:96:3 需钉子
+- 010:96:4 需钉子
+- 010:96:5 需钉子
+- 010:96:6 需钉子
+- 010:96:7 需钉子
+- 010:96:8 需钉子
+- 010:96:9 需钉子
+- 010:96:10 需钉子
+- 010:96:11 需钉子
+- 010:96:12 需钉子
+- 010:96:13 cv丢笔
+- 010:97:11 需钉子
+- 010:101:1 需钉子
+- 010:101:10 需钉子
+- 010:102:10 cv丢笔
+- 010:103:13 需钉子
+- 010:110:1 cv丢笔
+- 010:111:13 cv丢笔
+- 010:116:7 cv丢笔
+- 010:116:11 需钉子
+- 010:117:13 需钉子
+- 010:120:1 cv丢笔
+- 010:123:1 需钉子
+- 010:123:12 需钉子
+- 010:124:1 cv丢笔
+- 010:130:12 需钉子
+- 010:130:13 cv丢笔
+- 010:133:9 需钉子
+- 010:136:1 cv丢笔
+- 010:137:11 需钉子
+- 010:137:13 需钉子
+- 010:144:3 需钉子
+- 010:149:9 需钉子
+- 010:154:5 需钉子
+- 010:156:7 需钉子
+- 010:158:8 cv丢笔
+- 010:159:11 需钉子
+- 010:164:8 需钉子
+- 010:166:7 需钉子
+- 010:168:10 需钉子
+- 010:170:8 cv丢笔
+- 010:170:10 cv丢笔
+- 010:170:11 cv丢笔
+- 010:170:12 cv丢笔
+- 010:170:13 cv丢笔
+- 010:171:13 需钉子
+- 010:172:6 需钉子
+- 010:174:12 需钉子
+- 010:178:11 需钉子
+- 010:178:12 需钉子
+- 010:178:13 需钉子
