@@ -1,0 +1,233 @@
+{
+ "summary": {
+  "columns": 25,
+  "scored": 21,
+  "agree": 21,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 4,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "14:1",
+   "verdict": "unsure",
+   "n_ai": 26,
+   "n_ref": 25,
+   "note": "土小 small glyphs"
+  },
+  {
+   "key": "5:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 192.5,
+   "max_inner_dev": 0.026,
+   "max_outer_dev": 0.019,
+   "verdict": "agree"
+  },
+  {
+   "key": "16:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 192.1,
+   "max_inner_dev": 0.126,
+   "max_outer_dev": 0.035,
+   "verdict": "agree"
+  },
+  {
+   "key": "5:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.3,
+   "max_inner_dev": 0.07,
+   "max_outer_dev": 0.022,
+   "verdict": "agree"
+  },
+  {
+   "key": "20:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 192.8,
+   "max_inner_dev": 0.061,
+   "max_outer_dev": 0.062,
+   "verdict": "agree"
+  },
+  {
+   "key": "29:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.1,
+   "max_inner_dev": 0.042,
+   "max_outer_dev": 0.046,
+   "verdict": "agree"
+  },
+  {
+   "key": "30:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.3,
+   "max_inner_dev": 0.047,
+   "max_outer_dev": 0.013,
+   "verdict": "agree"
+  },
+  {
+   "key": "21:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.2,
+   "max_inner_dev": 0.079,
+   "max_outer_dev": 0.021,
+   "verdict": "agree"
+  },
+  {
+   "key": "93:4",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "警/愛 boundary guessed from pitch"
+  },
+  {
+   "key": "37:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.2,
+   "max_inner_dev": 0.034,
+   "max_outer_dev": 0.004,
+   "verdict": "agree"
+  },
+  {
+   "key": "101:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.6,
+   "max_inner_dev": 0.111,
+   "max_outer_dev": 0.011,
+   "verdict": "agree"
+  },
+  {
+   "key": "157:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.9,
+   "max_inner_dev": 0.078,
+   "max_outer_dev": 0.033,
+   "verdict": "agree"
+  },
+  {
+   "key": "90:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.4,
+   "max_inner_dev": 0.044,
+   "max_outer_dev": 0.07,
+   "verdict": "agree"
+  },
+  {
+   "key": "90:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.3,
+   "max_inner_dev": 0.041,
+   "max_outer_dev": 0.005,
+   "verdict": "agree"
+  },
+  {
+   "key": "133:4",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "二 small glyph boundaries (食/二/千) approximate"
+  },
+  {
+   "key": "112:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.7,
+   "max_inner_dev": 0.092,
+   "max_outer_dev": 0.02,
+   "verdict": "agree"
+  },
+  {
+   "key": "41:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.8,
+   "max_inner_dev": 0.048,
+   "max_outer_dev": 0.051,
+   "verdict": "agree"
+  },
+  {
+   "key": "109:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.2,
+   "max_inner_dev": 0.062,
+   "max_outer_dev": 0.011,
+   "verdict": "agree"
+  },
+  {
+   "key": "78:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.9,
+   "max_inner_dev": 0.088,
+   "max_outer_dev": 0.087,
+   "verdict": "agree"
+  },
+  {
+   "key": "98:6",
+   "n_ai": 24,
+   "n_ref": 24,
+   "pitch": 189.1,
+   "max_inner_dev": 0.029,
+   "max_outer_dev": 0.078,
+   "verdict": "agree"
+  },
+  {
+   "key": "59:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.8,
+   "max_inner_dev": 0.075,
+   "max_outer_dev": 0.058,
+   "verdict": "agree"
+  },
+  {
+   "key": "66:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.4,
+   "max_inner_dev": 0.053,
+   "max_outer_dev": 0.039,
+   "verdict": "agree"
+  },
+  {
+   "key": "78:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.6,
+   "max_inner_dev": 0.109,
+   "max_outer_dev": 0.052,
+   "verdict": "agree"
+  },
+  {
+   "key": "153:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 191.0,
+   "max_inner_dev": 0.043,
+   "max_outer_dev": 0.078,
+   "verdict": "agree"
+  },
+  {
+   "key": "123:1",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "5th char read as 土 (possibly different); boundaries fine"
+  }
+ ]
+}
