@@ -1,0 +1,35 @@
+001:54:11 4 3 ababab OK
+001:78:11 19 3 ababab OK
+001:80:9 21 3 ababab OK
+001:118:11 27 3 ababab OK
+001:118:13 13 5 Cabababab OK
+001:161:13 21 4 abababab OK
+002:32:13 5 4 Cababab OK
+002:40:12 22 3 ababab OK
+002:65:11 11 10 Cababababababababab OK
+002:96:8 17 6 Cababababab OK
+002:165:13 30 3 abab OK
+003:2:7 19 3 CCab OK
+003:2:7 23 4 abababab OK
+003:2:8 1 3 ababab OK
+003:2:8 13 3 ababab OK
+003:2:11 1 4 Cababab OK
+003:50:1 21 4 abababab OK
+003:74:11 6 3 Cabab OK
+003:74:13 11 3 ababa OK
+003:92:7 4 5 ababababab OK
+003:136:1 6 16 Cababababababababababababababab OK
+004:37:10 26 4 CCC NOT
+004:107:10 3 3 ababab OK
+004:146:2 7 4 abababab OK
+004:146:5 3 5 ababababa OK
+005:76:10 4 3 ababa OK
+005:76:10 11 3 ababab OK
+005:76:10 16 6 abababababab OK
+007:141:11 17 5 Cabababab OK
+008:161:6 2 3 ababa OK
+010:103:13 14 3 ababa OK
+011:6:10 11 4 CCCab OK
+011:6:10 20 4 CCCab OK
+011:110:1 12 3 无数据 旧 3 新 0
+32 34
