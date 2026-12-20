@@ -1,0 +1,664 @@
+{
+ "release": 0.9296660474493008,
+ "body": 0.9434752434018758,
+ "col_exact": null,
+ "col_lower": null,
+ "codes": [
+  [
+   "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+   6715
+  ],
+  [
+   "上下文 margin 不足(#) | 库 unsure(cov=#)",
+   6540
+  ],
+  [
+   "ctx_garble_shape | 库里没有这个字",
+   3333
+  ],
+  [
+   "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+   2547
+  ],
+  [
+   "context_vs_ref | replace_align | 库里没有这个字",
+   1043
+  ],
+  [
+   "ctx_garble_shape | 库 unsure(cov=#)",
+   1027
+  ],
+  [
+   "context_vs_ref | replace_align | 库 unsure(cov=#)",
+   741
+  ],
+  [
+   "near_form | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+   636
+  ],
+  [
+   "group_flow_abstain | near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+   622
+  ],
+  [
+   "near_form | 上下文 margin 不足(#) | 库 unsure(cov=#) | 护栏:conflict",
+   621
+  ],
+  [
+   "group_flow_abstain",
+   501
+  ],
+  [
+   "context_tall_cell | 库里没有这个字",
+   440
+  ]
+ ],
+ "vols": {
+  "001": {
+   "special": {
+    "署名小字列": {
+     "pages": 6,
+     "cells": 204,
+     "release": 0.8333333333333334
+    }
+   },
+   "cells": 37859,
+   "release": 0.8108243746533189,
+   "body_cells": 31723,
+   "body": 0.9188286101566686,
+   "codes": [
+    [
+     "ctx_garble_shape | 库里没有这个字",
+     573
+    ],
+    [
+     "上下文 margin 不足(#) | 库 unsure(cov=#)",
+     378
+    ],
+    [
+     "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     360
+    ],
+    [
+     "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     196
+    ],
+    [
+     "context_vs_ref | replace_align | 库里没有这个字",
+     165
+    ],
+    [
+     "ctx_garble_shape | 库 unsure(cov=#)",
+     151
+    ],
+    [
+     "human_unbound",
+     130
+    ],
+    [
+     "context_vs_ref | replace_align | 库 unsure(cov=#)",
+     79
+    ]
+   ]
+  },
+  "002": {
+   "special": {
+    "署名小字列": {
+     "pages": 5,
+     "cells": 170,
+     "release": 0.7764705882352941
+    }
+   },
+   "cells": 46421,
+   "release": 0.935998793649426,
+   "body_cells": 46251,
+   "body": 0.9365851549155694,
+   "codes": [
+    [
+     "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     578
+    ],
+    [
+     "上下文 margin 不足(#) | 库 unsure(cov=#)",
+     523
+    ],
+    [
+     "ctx_garble_shape | 库里没有这个字",
+     427
+    ],
+    [
+     "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     232
+    ],
+    [
+     "context_vs_ref | replace_align | 库里没有这个字",
+     153
+    ],
+    [
+     "group_flow_abstain | near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     129
+    ],
+    [
+     "human_unbound",
+     113
+    ],
+    [
+     "ctx_garble_shape | 库 unsure(cov=#)",
+     113
+    ]
+   ]
+  },
+  "003": {
+   "special": {
+    "署名小字列": {
+     "pages": 3,
+     "cells": 101,
+     "release": 0.9603960396039604
+    },
+    "铭文": {
+     "pages": 8,
+     "cells": 1997,
+     "release": 0.6559839759639459
+    }
+   },
+   "cells": 37605,
+   "release": 0.8864512697779551,
+   "body_cells": 35507,
+   "body": 0.8992029740614527,
+   "codes": [
+    [
+     "上下文 margin 不足(#) | 库 unsure(cov=#)",
+     1314
+    ],
+    [
+     "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     650
+    ],
+    [
+     "ctx_garble_shape | 库里没有这个字",
+     383
+    ],
+    [
+     "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     192
+    ],
+    [
+     "ctx_garble_shape | 库 unsure(cov=#)",
+     142
+    ],
+    [
+     "context_vs_ref | replace_align | 库里没有这个字",
+     117
+    ],
+    [
+     "near_form | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     111
+    ],
+    [
+     "context_vs_ref | replace_align | 库 unsure(cov=#)",
+     75
+    ]
+   ]
+  },
+  "004": {
+   "special": {
+    "署名小字列": {
+     "pages": 7,
+     "cells": 237,
+     "release": 0.759493670886076
+    }
+   },
+   "cells": 39310,
+   "release": 0.9292800814042228,
+   "body_cells": 37820,
+   "body": 0.9525118984664199,
+   "codes": [
+    [
+     "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     459
+    ],
+    [
+     "上下文 margin 不足(#) | 库 unsure(cov=#)",
+     322
+    ],
+    [
+     "ctx_garble_shape | 库里没有这个字",
+     292
+    ],
+    [
+     "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     146
+    ],
+    [
+     "ctx_garble_shape | 库 unsure(cov=#)",
+     84
+    ],
+    [
+     "context_vs_ref | replace_align | 库里没有这个字",
+     69
+    ],
+    [
+     "context_vs_ref | replace_align | 库 unsure(cov=#)",
+     49
+    ],
+    [
+     "context_tall_cell | 库里没有这个字",
+     47
+    ]
+   ]
+  },
+  "005": {
+   "special": {
+    "署名小字列": {
+     "pages": 10,
+     "cells": 340,
+     "release": 0.7911764705882353
+    }
+   },
+   "cells": 41152,
+   "release": 0.9572317262830482,
+   "body_cells": 40812,
+   "body": 0.9586151132019994,
+   "codes": [
+    [
+     "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     426
+    ],
+    [
+     "上下文 margin 不足(#) | 库 unsure(cov=#)",
+     304
+    ],
+    [
+     "ctx_garble_shape | 库里没有这个字",
+     173
+    ],
+    [
+     "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     170
+    ],
+    [
+     "near_form | 上下文 margin 不足(#) | 库 unsure(cov=#) | 护栏:conflict",
+     81
+    ],
+    [
+     "context_vs_ref | replace_align | 库里没有这个字",
+     61
+    ],
+    [
+     "ctx_garble_shape | 库 unsure(cov=#)",
+     52
+    ],
+    [
+     "group_flow_disagree",
+     45
+    ]
+   ]
+  },
+  "006": {
+   "special": {
+    "署名小字列": {
+     "pages": 7,
+     "cells": 238,
+     "release": 0.8151260504201681
+    }
+   },
+   "cells": 45902,
+   "release": 0.947257200121999,
+   "body_cells": 45664,
+   "body": 0.9479458654519972,
+   "codes": [
+    [
+     "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     749
+    ],
+    [
+     "上下文 margin 不足(#) | 库 unsure(cov=#)",
+     717
+    ],
+    [
+     "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     253
+    ],
+    [
+     "group_flow_abstain | near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     72
+    ],
+    [
+     "near_form | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     65
+    ],
+    [
+     "near_form | 上下文 margin 不足(#) | 库 unsure(cov=#) | 护栏:conflict",
+     61
+    ],
+    [
+     "group_flow_abstain",
+     60
+    ],
+    [
+     "ctx_garble_shape | 库里没有这个字",
+     44
+    ]
+   ]
+  },
+  "007": {
+   "special": {
+    "署名小字列": {
+     "pages": 7,
+     "cells": 238,
+     "release": 0.8025210084033614
+    }
+   },
+   "cells": 47727,
+   "release": 0.9422758606239655,
+   "body_cells": 47489,
+   "body": 0.9429762681884226,
+   "codes": [
+    [
+     "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     568
+    ],
+    [
+     "上下文 margin 不足(#) | 库 unsure(cov=#)",
+     474
+    ],
+    [
+     "ctx_garble_shape | 库里没有这个字",
+     378
+    ],
+    [
+     "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     307
+    ],
+    [
+     "ctx_garble_shape | 库 unsure(cov=#)",
+     124
+    ],
+    [
+     "context_tall_cell | 库里没有这个字",
+     82
+    ],
+    [
+     "context_vs_ref | replace_align | 库里没有这个字",
+     75
+    ],
+    [
+     "context_vs_ref | replace_align | 库 unsure(cov=#)",
+     72
+    ]
+   ]
+  },
+  "008": {
+   "special": {
+    "署名小字列": {
+     "pages": 8,
+     "cells": 271,
+     "release": 0.7749077490774908
+    }
+   },
+   "cells": 45866,
+   "release": 0.9475210395499934,
+   "body_cells": 45595,
+   "body": 0.9485469898015133,
+   "codes": [
+    [
+     "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     535
+    ],
+    [
+     "上下文 margin 不足(#) | 库 unsure(cov=#)",
+     416
+    ],
+    [
+     "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     293
+    ],
+    [
+     "ctx_garble_shape | 库里没有这个字",
+     288
+    ],
+    [
+     "context_vs_ref | replace_align | 库里没有这个字",
+     154
+    ],
+    [
+     "ctx_garble_shape | 库 unsure(cov=#)",
+     87
+    ],
+    [
+     "context_vs_ref | replace_align | 库 unsure(cov=#)",
+     82
+    ],
+    [
+     "group_flow_abstain",
+     49
+    ]
+   ]
+  },
+  "009": {
+   "special": {
+    "署名小字列": {
+     "pages": 7,
+     "cells": 235,
+     "release": 0.8170212765957446
+    }
+   },
+   "cells": 44618,
+   "release": 0.9525527813886772,
+   "body_cells": 44383,
+   "body": 0.9532703963229164,
+   "codes": [
+    [
+     "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     602
+    ],
+    [
+     "上下文 margin 不足(#) | 库 unsure(cov=#)",
+     454
+    ],
+    [
+     "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     230
+    ],
+    [
+     "ctx_garble_shape | 库里没有这个字",
+     156
+    ],
+    [
+     "group_flow_abstain | near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     58
+    ],
+    [
+     "near_form | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     49
+    ],
+    [
+     "ctx_garble_shape | 库 unsure(cov=#)",
+     48
+    ],
+    [
+     "context_tall_cell | 库里没有这个字",
+     46
+    ]
+   ]
+  },
+  "010": {
+   "special": {
+    "署名小字列": {
+     "pages": 7,
+     "cells": 238,
+     "release": 0.7142857142857143
+    }
+   },
+   "cells": 49655,
+   "release": 0.9401268754405397,
+   "body_cells": 49417,
+   "body": 0.9412145617904769,
+   "codes": [
+    [
+     "上下文 margin 不足(#) | 库 unsure(cov=#)",
+     902
+    ],
+    [
+     "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     798
+    ],
+    [
+     "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     243
+    ],
+    [
+     "ctx_garble_shape | 库里没有这个字",
+     237
+    ],
+    [
+     "near_form | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     71
+    ],
+    [
+     "context_vs_ref | replace_align | 库 unsure(cov=#)",
+     67
+    ],
+    [
+     "ctx_garble_shape | 库 unsure(cov=#)",
+     64
+    ],
+    [
+     "context_vs_ref | replace_align | 库里没有这个字",
+     61
+    ]
+   ]
+  },
+  "011": {
+   "special": {
+    "署名小字列": {
+     "pages": 7,
+     "cells": 237,
+     "release": 0.8987341772151899
+    }
+   },
+   "cells": 40716,
+   "release": 0.9488653109342765,
+   "body_cells": 40479,
+   "body": 0.9491588230934559,
+   "codes": [
+    [
+     "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     542
+    ],
+    [
+     "上下文 margin 不足(#) | 库 unsure(cov=#)",
+     413
+    ],
+    [
+     "ctx_garble_shape | 库里没有这个字",
+     296
+    ],
+    [
+     "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     150
+    ],
+    [
+     "ctx_garble_shape | 库 unsure(cov=#)",
+     105
+    ],
+    [
+     "context_vs_ref | replace_align | 库里没有这个字",
+     86
+    ],
+    [
+     "context_vs_ref | replace_align | 库 unsure(cov=#)",
+     57
+    ],
+    [
+     "near_form | 上下文 margin 不足(#) | 库 unsure(cov=#) | 护栏:conflict",
+     45
+    ]
+   ]
+  },
+  "012": {
+   "special": {
+    "署名小字列": {
+     "pages": 8,
+     "cells": 272,
+     "release": 0.5367647058823529
+    }
+   },
+   "cells": 41027,
+   "release": 0.9335803251517294,
+   "body_cells": 39170,
+   "body": 0.9625733980086801,
+   "codes": [
+    [
+     "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     448
+    ],
+    [
+     "上下文 margin 不足(#) | 库 unsure(cov=#)",
+     323
+    ],
+    [
+     "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+     135
+    ],
+    [
+     "ctx_garble_shape | 库里没有这个字",
+     86
+    ],
+    [
+     "context_vs_ref | replace_align | 库 unsure(cov=#)",
+     51
+    ],
+    [
+     "context_vs_ref | replace_align | 库里没有这个字",
+     43
+    ],
+    [
+     "group_flow_abstain",
+     39
+    ],
+    [
+     "near_form | 上下文 margin 不足(#) | 库 unsure(cov=#) | 护栏:conflict",
+     39
+    ]
+   ]
+  }
+ },
+ "pass": {
+  "release": true,
+  "body": false,
+  "col_exact": null
+ },
+ "next": [
+  {
+   "code": "replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+   "n": 6715,
+   "share": 0.013315222779639507,
+   "advice": "字形裁决：补库覆盖 / 形近字聚类页 / 校准裁决阈值（guji-step2d-near-groups）"
+  },
+  {
+   "code": "上下文 margin 不足(#) | 库 unsure(cov=#)",
+   "n": 6540,
+   "share": 0.012968213995359997,
+   "advice": "字形裁决：补库覆盖 / 形近字聚类页 / 校准裁决阈值（guji-step2d-near-groups）"
+  },
+  {
+   "code": "ctx_garble_shape | 库里没有这个字",
+   "n": 3333,
+   "share": 0.006609030160020622,
+   "advice": "字形库覆盖：做冷启动扩库（templates/glyph-coldstart），缺字先做形近聚类"
+  },
+  {
+   "code": "near_form | replace_align | 上下文 margin 不足(#) | 库 unsure(cov=#)",
+   "n": 2547,
+   "share": 0.005050464991770935,
+   "advice": "字形裁决：补库覆盖 / 形近字聚类页 / 校准裁决阈值（guji-step2d-near-groups）"
+  },
+  {
+   "code": "context_vs_ref | replace_align | 库里没有这个字",
+   "n": 1043,
+   "share": 0.0020681723543058833,
+   "advice": "字形库覆盖：做冷启动扩库（templates/glyph-coldstart），缺字先做形近聚类"
+  }
+ ]
+}
