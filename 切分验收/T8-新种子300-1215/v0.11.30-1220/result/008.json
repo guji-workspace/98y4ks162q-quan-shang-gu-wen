@@ -1,0 +1,233 @@
+{
+ "summary": {
+  "columns": 25,
+  "scored": 21,
+  "agree": 20,
+  "cut_diff": 1,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 4,
+  "skip": 0,
+  "agree_rate": 0.952,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "19:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.6,
+   "max_inner_dev": 0.4,
+   "max_outer_dev": 0.116,
+   "verdict": "cut_diff"
+  },
+  {
+   "key": "22:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.3,
+   "max_inner_dev": 0.03,
+   "max_outer_dev": 0.021,
+   "verdict": "agree"
+  },
+  {
+   "key": "29:4",
+   "n_ai": 24,
+   "n_ref": 24,
+   "pitch": 186.1,
+   "max_inner_dev": 0.067,
+   "max_outer_dev": 0.033,
+   "verdict": "agree"
+  },
+  {
+   "key": "22:13",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.6,
+   "max_inner_dev": 0.078,
+   "max_outer_dev": 0.025,
+   "verdict": "agree"
+  },
+  {
+   "key": "12:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.9,
+   "max_inner_dev": 0.06,
+   "max_outer_dev": 0.05,
+   "verdict": "agree"
+  },
+  {
+   "key": "13:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.7,
+   "max_inner_dev": 0.072,
+   "max_outer_dev": 0.021,
+   "verdict": "agree"
+  },
+  {
+   "key": "10:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.7,
+   "max_inner_dev": 0.048,
+   "max_outer_dev": 0.086,
+   "verdict": "agree"
+  },
+  {
+   "key": "7:13",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "日/二/千 三字区间字形稀疏,按间距划分"
+  },
+  {
+   "key": "168:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.0,
+   "max_inner_dev": 0.066,
+   "max_outer_dev": 0.022,
+   "verdict": "agree"
+  },
+  {
+   "key": "89:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.0,
+   "max_inner_dev": 0.034,
+   "max_outer_dev": 0.041,
+   "verdict": "agree"
+  },
+  {
+   "key": "71:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.4,
+   "max_inner_dev": 0.113,
+   "max_outer_dev": 0.04,
+   "verdict": "agree"
+  },
+  {
+   "key": "158:10",
+   "verdict": "unsure",
+   "n_ai": 24,
+   "n_ref": 24,
+   "note": "一/二 单横字,按格距划分"
+  },
+  {
+   "key": "114:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 182.2,
+   "max_inner_dev": 0.045,
+   "max_outer_dev": 0.018,
+   "verdict": "agree"
+  },
+  {
+   "key": "131:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.9,
+   "max_inner_dev": 0.092,
+   "max_outer_dev": 0.066,
+   "verdict": "agree"
+  },
+  {
+   "key": "138:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.5,
+   "max_inner_dev": 0.096,
+   "max_outer_dev": 0.028,
+   "verdict": "agree"
+  },
+  {
+   "key": "74:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.7,
+   "max_inner_dev": 0.094,
+   "max_outer_dev": 0.034,
+   "verdict": "agree"
+  },
+  {
+   "key": "61:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 195.8,
+   "max_inner_dev": 0.065,
+   "max_outer_dev": 0.015,
+   "verdict": "agree"
+  },
+  {
+   "key": "118:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.6,
+   "max_inner_dev": 0.042,
+   "max_outer_dev": 0.052,
+   "verdict": "agree"
+  },
+  {
+   "key": "140:11",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "第15、16字(聲?/日)分界略不确定"
+  },
+  {
+   "key": "147:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.3,
+   "max_inner_dev": 0.047,
+   "max_outer_dev": 0.116,
+   "verdict": "agree"
+  },
+  {
+   "key": "162:2",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.5,
+   "max_inner_dev": 0.053,
+   "max_outer_dev": 0.026,
+   "verdict": "agree"
+  },
+  {
+   "key": "114:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 183.4,
+   "max_inner_dev": 0.061,
+   "max_outer_dev": 0.035,
+   "verdict": "agree"
+  },
+  {
+   "key": "88:6",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "從/守/承 区间字形间距不均"
+  },
+  {
+   "key": "39:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.3,
+   "max_inner_dev": 0.057,
+   "max_outer_dev": 0.004,
+   "verdict": "agree"
+  },
+  {
+   "key": "86:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.1,
+   "max_inner_dev": 0.091,
+   "max_outer_dev": 0.01,
+   "verdict": "agree"
+  }
+ ]
+}

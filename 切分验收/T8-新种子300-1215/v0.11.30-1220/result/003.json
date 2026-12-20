@@ -1,0 +1,231 @@
+{
+ "summary": {
+  "columns": 25,
+  "scored": 20,
+  "agree": 20,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 5,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "13:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.5,
+   "max_inner_dev": 0.208,
+   "max_outer_dev": 0.011,
+   "verdict": "agree"
+  },
+  {
+   "key": "30:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.2,
+   "max_inner_dev": 0.066,
+   "max_outer_dev": 0.0,
+   "verdict": "agree"
+  },
+  {
+   "key": "13:1",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 182.3,
+   "max_inner_dev": 0.07,
+   "max_outer_dev": 0.041,
+   "verdict": "agree"
+  },
+  {
+   "key": "8:13",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "第23字 土八 疑为一字或两字,不确定"
+  },
+  {
+   "key": "15:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.4,
+   "max_inner_dev": 0.037,
+   "max_outer_dev": 0.025,
+   "verdict": "agree"
+  },
+  {
+   "key": "23:1",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "吉(土口)按一字计;金旁字多,字数略有不确定"
+  },
+  {
+   "key": "5:9",
+   "n_ai": 21,
+   "n_ref": 21,
+   "pitch": 185.2,
+   "max_inner_dev": 0.064,
+   "max_outer_dev": 0.022,
+   "verdict": "agree"
+  },
+  {
+   "key": "12:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.5,
+   "max_inner_dev": 0.081,
+   "max_outer_dev": 0.054,
+   "verdict": "agree"
+  },
+  {
+   "key": "107:8",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.4,
+   "max_inner_dev": 0.117,
+   "max_outer_dev": 0.013,
+   "verdict": "agree"
+  },
+  {
+   "key": "133:5",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 185.7,
+   "max_inner_dev": 0.083,
+   "max_outer_dev": 0.053,
+   "verdict": "agree"
+  },
+  {
+   "key": "140:2",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "末字珍偏高,触及下边框,末界线为估计"
+  },
+  {
+   "key": "128:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 190.4,
+   "max_inner_dev": 0.036,
+   "max_outer_dev": 0.026,
+   "verdict": "agree"
+  },
+  {
+   "key": "61:9",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.5,
+   "max_inner_dev": 0.075,
+   "max_outer_dev": 0.014,
+   "verdict": "agree"
+  },
+  {
+   "key": "103:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.0,
+   "max_inner_dev": 0.085,
+   "max_outer_dev": 0.02,
+   "verdict": "agree"
+  },
+  {
+   "key": "111:4",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 186.2,
+   "max_inner_dev": 0.126,
+   "max_outer_dev": 0.065,
+   "verdict": "agree"
+  },
+  {
+   "key": "103:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.6,
+   "max_inner_dev": 0.083,
+   "max_outer_dev": 0.04,
+   "verdict": "agree"
+  },
+  {
+   "key": "95:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.3,
+   "max_inner_dev": 0.037,
+   "max_outer_dev": 0.038,
+   "verdict": "agree"
+  },
+  {
+   "key": "107:2",
+   "verdict": "unsure",
+   "n_ai": 24,
+   "n_ref": 24,
+   "note": "含两个单横字'一'(第10、21字),格界按节奏估计"
+  },
+  {
+   "key": "117:3",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.1,
+   "max_inner_dev": 0.056,
+   "max_outer_dev": 0.013,
+   "verdict": "agree"
+  },
+  {
+   "key": "100:13",
+   "verdict": "unsure",
+   "n_ai": 25,
+   "n_ref": 25,
+   "note": "含单横字'一'(第13字),格界估计"
+  },
+  {
+   "key": "139:6",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.1,
+   "max_inner_dev": 0.061,
+   "max_outer_dev": 0.025,
+   "verdict": "agree"
+  },
+  {
+   "key": "125:11",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 187.6,
+   "max_inner_dev": 0.073,
+   "max_outer_dev": 0.017,
+   "verdict": "agree"
+  },
+  {
+   "key": "136:7",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 188.6,
+   "max_inner_dev": 0.032,
+   "max_outer_dev": 0.076,
+   "verdict": "agree"
+  },
+  {
+   "key": "144:10",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 184.9,
+   "max_inner_dev": 0.095,
+   "max_outer_dev": 0.037,
+   "verdict": "agree"
+  },
+  {
+   "key": "127:12",
+   "n_ai": 25,
+   "n_ref": 25,
+   "pitch": 189.5,
+   "max_inner_dev": 0.057,
+   "max_outer_dev": 0.014,
+   "verdict": "agree"
+  }
+ ]
+}
