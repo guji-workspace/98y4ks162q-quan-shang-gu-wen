@@ -1,0 +1,36 @@
+001:54:11 4 3 旧kind CCa 新 ababab OK
+001:78:11 19 3 旧kind CCa 新 ababab OK
+001:80:9 21 3 旧kind CCa 新 ababab OK
+001:118:11 27 3 旧kind CCa 新 ababab OK
+001:118:13 13 5 旧kind CCCCC 新 ababababC NOT
+001:161:13 21 4 旧kind CCCC 新 abababab OK
+002:32:13 5 4 旧kind CCCC 新 abababC NOT
+002:40:12 22 3 旧kind CCa 新 ababab OK
+002:65:11 11 10 旧kind CCCCCCCCCa 新 abababababababababC NOT
+002:96:8 17 6 旧kind CCCCCa 新 Cababababab NOT
+002:165:13 30 3 旧kind CC 新 abab OK
+003:2:7 19 3 旧kind CCC 新 CCab NOT
+003:2:7 23 4 旧kind CCCC 新 abababab OK
+003:2:8 1 3 旧kind CCa 新 ababab OK
+003:2:8 13 3 旧kind CCa 新 ababab OK
+003:2:11 1 4 旧kind CCCC 新 abababC NOT
+003:50:1 21 4 旧kind CCCC 新 abababab OK
+003:74:11 6 3 旧kind CCC 新 ababC NOT
+003:74:13 11 3 旧kind CCa 新 ababa OK
+003:92:7 4 5 旧kind CCCCa 新 ababababab OK
+003:136:1 6 16 旧kind CCCCCCCCCCCCCCCC 新 abababababababababababababababC NOT
+004:37:10 26 4 旧kind CCC 新 CCC NOT
+004:107:10 3 3 旧kind CCa 新 ababab OK
+004:146:2 7 4 旧kind CCCa 新 abababab OK
+004:146:5 3 5 旧kind CCCCC 新 ababababa OK
+005:76:10 4 3 旧kind CCa 新 ababa OK
+005:76:10 11 3 旧kind CCa 新 ababab OK
+005:76:10 16 6 旧kind CCCCCa 新 abababababab OK
+007:141:11 17 5 旧kind CCCCa 新 ababababC NOT
+007:141:11 24 3 旧kind CC 新 CC NOT
+008:161:6 2 3 旧kind CCC 新 ababa OK
+010:103:13 14 3 旧kind CCs 新 ababa OK
+011:6:10 11 4 旧kind CCCC 新 CCCab NOT
+011:6:10 20 4 旧kind CCCC 新 CCCab NOT
+011:110:1 12 3 旧kind CCa 新  NOT
+21 35
