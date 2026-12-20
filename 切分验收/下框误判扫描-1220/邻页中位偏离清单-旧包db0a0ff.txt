@@ -1,0 +1,77 @@
+001 2 [('top低', 168)] single none
+001 3 [('bottom低', 148), ('top低', 224)] double none
+001 27 [('bottom高', -162)] single none
+001 64 [('top高', -135)] single none
+001 72 [('top高', -137)] single none
+001 92 [('bottom低', 143)] single none
+001 93 [('bottom低', 158), ('top低', 162)] single none
+001 107 [('top低', 164)] double none
+001 109 [('bottom高', -149)] double none
+002 25 [('bottom高', -151)] single none
+002 31 [('bottom高', -308)] none none
+002 42 [('bottom低', 133)] single none
+002 43 [('bottom高', -201), ('top高', -139)] double none
+002 50 [('bottom低', 170)] double none
+002 53 [('bottom高', -162)] single none
+002 55 [('bottom高', -162), ('top高', -156)] double none
+002 63 [('bottom高', -215)] none none
+002 67 [('bottom高', -191)] double none
+002 75 [('bottom高', -165)] single none
+002 120 [('top高', -134)] none none
+003 21 [('bottom高', -153)] none none
+003 24 [('bottom高', -142)] none double
+003 74 [('bottom高', -144), ('top高', -146)] double double
+003 79 [('top高', -166)] none none
+003 91 [('top低', 143)] none none
+003 92 [('bottom高', -248)] none none
+003 114 [('bottom高', -147)] none none
+003 126 [('bottom高', -169)] none none
+003 128 [('top高', -135)] single none
+003 134 [('top高', -133)] double none
+004 55 [('bottom高', -140)] double none
+004 61 [('bottom高', -132)] none none
+004 114 [('bottom高', -242)] none none
+006 7 [('bottom高', -135)] none none
+006 20 [('bottom低', 439), ('top低', 464)] double double
+006 49 [('bottom低', 509), ('top低', 613)] none none
+006 51 [('bottom低', 502), ('top低', 562)] double none
+006 53 [('bottom低', 526), ('top低', 558)] double none
+006 82 [('bottom低', 447), ('top低', 461)] double none
+006 111 [('bottom低', 605), ('top低', 580)] single none
+006 115 [('bottom低', 603), ('top低', 583)] single none
+006 123 [('bottom高', -144)] none none
+006 127 [('bottom高', -151)] single double
+006 128 [('bottom低', 437), ('top低', 480)] single none
+006 131 [('bottom低', 404), ('top低', 479)] none none
+006 133 [('bottom低', 532), ('top低', 584)] single none
+006 134 [('bottom低', 376), ('top低', 467)] single none
+006 142 [('bottom高', -133)] none none
+006 144 [('bottom低', 437), ('top低', 545)] single none
+006 145 [('bottom低', 543), ('top低', 600)] single none
+006 146 [('bottom低', 469), ('top低', 516)] double none
+006 163 [('bottom低', 544), ('top低', 549)] single none
+007 54 [('bottom高', -189)] none double
+008 22 [('bottom高', -152)] double double
+008 46 [('bottom高', -167)] none none
+008 71 [('top高', -143)] double none
+008 92 [('bottom高', -222)] double none
+008 122 [('top低', 134)] none none
+008 163 [('top高', -145)] none none
+008 164 [('bottom高', -140)] single none
+009 2 [('bottom高', -146)] double double
+009 100 [('bottom高', -161)] none none
+009 108 [('bottom高', -139)] double none
+009 132 [('bottom高', -300)] none none
+009 158 [('bottom高', -290)] none none
+010 5 [('top高', -139)] none none
+010 11 [('top低', 149)] none none
+010 22 [('bottom高', -221), ('top高', -169)] none none
+010 28 [('bottom高', -250), ('top高', -191)] double none
+010 42 [('bottom高', -150)] single none
+010 58 [('bottom高', -133)] single none
+010 80 [('bottom低', 478), ('top低', 558)] none none
+010 96 [('top高', -647)] double none
+010 101 [('bottom高', -239)] none none
+010 168 [('top低', 154)] single none
+012 163 [('bottom低', 150), ('top低', 147)] none none
+76
