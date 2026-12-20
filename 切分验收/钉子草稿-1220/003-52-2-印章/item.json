@@ -1,0 +1,123 @@
+{
+ "id": "003:52:2",
+ "anchor": {
+  "book": "003",
+  "page": 52,
+  "col": 2
+ },
+ "expected": {
+  "cells": [
+   {
+    "slot": 1,
+    "sub": null,
+    "kind": "char",
+    "x0": 17.0,
+    "x1": 236.0,
+    "y0": 5.0,
+    "y1": 200.0
+   },
+   {
+    "slot": 2,
+    "sub": null,
+    "kind": "char",
+    "x0": 17.0,
+    "x1": 236.0,
+    "y0": 200.0,
+    "y1": 398.0
+   },
+   {
+    "slot": 3,
+    "sub": null,
+    "kind": "jiazhu_solo",
+    "x0": 129.0,
+    "x1": 236.0,
+    "y0": 398.0,
+    "y1": 589.0
+   },
+   {
+    "slot": 4,
+    "sub": null,
+    "kind": "char",
+    "x0": 17.0,
+    "x1": 236.0,
+    "y0": 3749.0,
+    "y1": 3931.0
+   },
+   {
+    "slot": 5,
+    "sub": null,
+    "kind": "char",
+    "x0": 17.0,
+    "x1": 236.0,
+    "y0": 3931.0,
+    "y1": 4073.0
+   },
+   {
+    "slot": 6,
+    "sub": null,
+    "kind": "char",
+    "x0": 17.0,
+    "x1": 236.0,
+    "y0": 4073.0,
+    "y1": 4264.0
+   },
+   {
+    "slot": 7,
+    "sub": null,
+    "kind": "char",
+    "x0": 17.0,
+    "x1": 236.0,
+    "y0": 4264.0,
+    "y1": 4469.0
+   },
+   {
+    "slot": 8,
+    "sub": null,
+    "kind": "char",
+    "x0": 17.0,
+    "x1": 236.0,
+    "y0": 4469.0,
+    "y1": 4669.0
+   }
+  ]
+ },
+ "status": "active",
+ "label_origin": "human",
+ "history": [
+  {
+   "ts": "2026-12-20T21:53:10Z",
+   "change": "created",
+   "why": "（草稿）"
+  }
+ ],
+ "input": {
+  "column_basis": {
+   "col_sha": "39293f06cb62b55e",
+   "cw_fp": "78ac97089cb5eae1d9653580",
+   "geom": {
+    "v": 1,
+    "page_w": 4296,
+    "left": [
+     1243.958,
+     0.001962,
+     null,
+     null,
+     null,
+     null
+    ],
+    "right": [
+     995.958,
+     0.001962,
+     null,
+     null,
+     null,
+     null
+    ],
+    "top_y": 738.902,
+    "bottom_y": 5462.026,
+    "ruled": false
+   }
+  }
+ },
+ "source_events": []
+}

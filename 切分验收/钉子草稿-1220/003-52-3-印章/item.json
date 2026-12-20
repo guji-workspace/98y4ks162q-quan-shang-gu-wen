@@ -1,0 +1,105 @@
+{
+ "id": "003:52:3",
+ "anchor": {
+  "book": "003",
+  "page": 52,
+  "col": 3
+ },
+ "expected": {
+  "cells": [
+   {
+    "slot": 1,
+    "sub": null,
+    "kind": "char",
+    "x0": 2.0,
+    "x1": 213.0,
+    "y0": 7.0,
+    "y1": 201.0
+   },
+   {
+    "slot": 2,
+    "sub": null,
+    "kind": "char",
+    "x0": 2.0,
+    "x1": 213.0,
+    "y0": 201.0,
+    "y1": 413.0
+   },
+   {
+    "slot": 3,
+    "sub": null,
+    "kind": "char",
+    "x0": 2.0,
+    "x1": 213.0,
+    "y0": 3901.0,
+    "y1": 4083.0
+   },
+   {
+    "slot": 4,
+    "sub": null,
+    "kind": "char",
+    "x0": 2.0,
+    "x1": 213.0,
+    "y0": 4083.0,
+    "y1": 4302.0
+   },
+   {
+    "slot": 5,
+    "sub": null,
+    "kind": "jiazhu_solo",
+    "x0": 171.0,
+    "x1": 213.0,
+    "y0": 4302.0,
+    "y1": 4513.0
+   },
+   {
+    "slot": 6,
+    "sub": null,
+    "kind": "char",
+    "x0": 2.0,
+    "x1": 213.0,
+    "y0": 4513.0,
+    "y1": 4673.0
+   }
+  ]
+ },
+ "status": "active",
+ "label_origin": "human",
+ "history": [
+  {
+   "ts": "2026-12-20T21:53:11Z",
+   "change": "created",
+   "why": "（草稿）"
+  }
+ ],
+ "input": {
+  "column_basis": {
+   "col_sha": "689e238c2777d0a2",
+   "cw_fp": "78ac97089cb5eae1d9653580",
+   "geom": {
+    "v": 1,
+    "page_w": 4296,
+    "left": [
+     1470.791,
+     0.003315,
+     null,
+     null,
+     null,
+     null
+    ],
+    "right": [
+     1243.958,
+     0.001962,
+     null,
+     null,
+     null,
+     null
+    ],
+    "top_y": 740.102,
+    "bottom_y": 5465.103,
+    "ruled": false
+   }
+  }
+ },
+ "source_events": []
+}
