@@ -2,7 +2,7 @@
 方法：候选57 里看图认定的约 34 段（README 清单），按（册,页,列,起始格,格数）取新包 row_segment，数段内格是否 jiazhu_a/b/solo；非全转的看叠线图（sheet.png，红＝char，绿/蓝＝jiazhu a/b）。起始格号按旧包，新包格数偏移处以图为准。
 ## 12-20 再更正（CV2 提示按 cell_shrink 的 sub 判；以此为准）
 row_segment 的 kind 与 cell_shrink 的 sub 在 003:2:7、011:6:10 等处不一致（同包 job29200-a3／job29193：cell_shrink 已是 a/b，row_segment 仍有 char）。改按 cell_shrink char_index 的 sub=a/b、y 范围对位后，34 段里 **32 段已转**；未转：004:37:10#26（CCC）、011:110:1（整列无格，判版心），均在执行线名下。段两端 1–3 个 C 视为邻格大字溢出（003:2:7#19 的 CC、011:6:10 的 CCC 在 a/b 之前，疑为邻格，未逐格看图确认）。逐段表见 seg34-cell_shrink-sub.txt。与 0.11.3 的 32/34 持平。
-**待查**：row_segment kind 与 cell_shrink sub 为何不一致（下游若按 row_segment 的 kind 取格，003:2:7、011:6:10 仍会当大字），交 CV2 判哪个是准。
+**已澄清（CV2 12-20）**：并无不一致——row_segment 的 a、b 各占一项，cell_shrink 的 a/b 共用一个 idx，按序号对会错位；对号须按 (slot, sub) 或格 key，不按序号。本验收脚本以后按此对格。原疑问：row_segment kind 与 cell_shrink sub 为何不一致（下游若按 row_segment 的 kind 取格，003:2:7、011:6:10 仍会当大字），交 CV2 判哪个是准。
 
 ## 12-20 更正（按 y 范围对位，替换下面按旧格号的结果）
 CV2 指出旧格号在新包已变。重核：取 cv0.10.44-c--g12-job26037…47（候选所依旧包）里该段格的 y 范围，找新包 v0.11.30 中心落在该范围的格，看是否全为 jiazhu。段两端落进的邻格大字不算（边界溢出）。结果（/tmp/seg35.txt 逐段表见 seg35.txt）：
