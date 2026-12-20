@@ -1,0 +1,16 @@
+{
+ "frozen": "2026-12-20",
+ "rule": "留出集只用于评测，不得用于调参/做示例；改动即作废",
+ "sha256": {
+  "切分验收/待人审-1214/30列-索引.tsv": "ba759814c57821ca2e522c620ba5c95d0000a25e2617819c2da02be512b0f759",
+  "切分验收/待人审-1214/放行字错核-20格.tsv": "f030a763efa62483429957ff2c793e0008c1f3c0b989f704656c99250c6596c3",
+  "切分验收/待人审-1215/agree抽查32列-ids.json": "c453c2e2f3895ea655bea5de2d3113eaeb97c35cf8484978325539f2b429966c",
+  "切分验收/待人审-1215/agree抽查32列-sample.json": "92cdc67e4a4c510fe3caf15e92363991dedb8a4cab1520429876e425143fc547",
+  "切分验收/T8-新种子300-1215/sample.json": "933c01bfaed39b8da416e3befdee3cf8dfa92dad60b71dd2bf72437499b90da9",
+  "切分验收/T8-600列-种子20261210/抽样.json": "4a63d8cbdc1fc48817448f27bc279e055f31cf9e91ab4bb454bfdf579e66995a",
+  "经验/抽样/002-margin桶30格-1210.json": "41ee4b073c6e402eebb2adb7aaa7a938a600501d42cf356ddb192230d63d7edc",
+  "经验/抽样/002-replace桶30格-1210.json": "b62c524fadcd3cd5917e0d74243f31b255f991bce8b1497b6654e556eec47a86",
+  "经验/抽样/006-补hint页新放行30格-1210.json": "ddd48020c883ade667d28a266df5160b45a1152f7c23a49ec2d3701d04a3ad33",
+  "切分验收/回归清单-cv切分-1210.json": "dc94e8a7cebad590230cc5b828891c688a2e58dadd7ab7d2fc1966a5178d9961"
+ }
+}
