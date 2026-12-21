@@ -1,0 +1,85 @@
+册	页	列	处置	回退	根因号	例格
+016	96	10	需钉子			字内落缝 9|10 缝 0px，-91px 处有 16px 宽缝（线挪到页 y≈2158／列图 1580）；同段窄缝线 6|7@页 y≈1734／列图 1157、7|8@页 y≈1887／列图 1310、8|9@页 y≈2094／列图 1516、10|11@页 y≈2447／列图 1867 字内落缝 8|9 缝 0px，+64px 处有 16px 宽缝（线挪到页 y≈2158／列图 1580）；同
+016	96	13	cv丢笔			清界行抹笔 bbox [28, 3030, 41, 3056]
+016	97	2	需钉子			对位串错(pair) nnnNnnn 15A9 16A9 17A9 19A9 20A9 21A9
+016	98	13	cv丢笔			清界行抹笔 bbox [27, 4623, 52, 4652] 清界行抹笔 bbox [26, 4222, 44, 4244] 1Fend
+016	100	5	cv丢笔			清界行抹笔 bbox [15, 3185, 33, 3213]
+016	100	6	cv丢笔			夹注半格宽 16a×0.69 17a×0.67 18a×0.69 19a×0.66 20a×0.67 21a×0.7 16ab 差0.32 17ab 差0.33 18ab 差0.32 19ab 差0.35 20ab 差0.33 21ab 差0.31 本册半格宽 119px 清界行抹笔 bbox [223, 3899, 238, 3926] 清界行抹笔 bbox [225, 2876, 240, 2
+016	100	7	需钉子			对位串错(pair) NNNNNNNnnnNNNNNnNNNNnNNNnNNNN 14aFpatch 8A9 9A9 10A9 12aA9
+016	100	13	cv丢笔			对位串错(pair) nnnnnnnnnNnnnNNNNNNNNNNNN 字块格高离群 格8 高 257＝1.61×中位 160 清界行抹笔 bbox [59, 3315, 80, 3344] 清界行抹笔 bbox [44, 2779, 80, 2799] 清界行抹笔 bbox [22, 2388, 80, 2516] 清界行抹笔 bbox [61, 2300, 80, 2365] 清界行抹笔 b
+016	101	6	需钉子			对位串错(pair) NnnNNNNNNNNNNNNNNNNNNNNnN
+016	102	13	cv丢笔			字内落缝 5|6 缝 9px，-55px 处有 26px 宽缝（线挪到页 y≈1367／列图 958） 字内落缝 1|2 缝 10px，-64px 处有 73px 宽缝（线挪到页 y≈596／列图 132） 清界行抹笔 bbox [45, 3706, 73, 3813] 清界行抹笔 bbox [47, 3286, 64, 3387] 清界行抹笔 bbox [56, 2793, 73, 2944] 
+016	103	11	需钉子			字内落缝 24|25 缝 0px，-64px 处有 15px 宽缝（线挪到页 y≈5278／列图 4601） 对位串错(pair) NNnNNNNNNNNNNNNNNNNNNNNnn
+016	105	2	需钉子			对位串错(pair) nnNNNnNNNNNNNNNn 1bFpatch 6aFpatch 3bA6 8bA9
+016	106	3	需钉子			夹注半格宽 13b×0.69 18b×0.69 本册半格宽 119px
+016	106	8	cv丢笔			对位串错(pair) NNNNNNNNNnNNNNNNNNNNNnNNNNNNNNNNnNNNNNNNNNnnNNnNnN 清界行抹笔 bbox [224, 4732, 237, 4754] 清界行抹笔 bbox [221, 3969, 236, 4053] 8bFpatch 22aA6
+016	106	10	cv丢笔			25字框外丢墨 墨 1341px bbox [30, 4668, 49, 4808]
+016	107	7	需钉子			对位串错(pair) NNNNNNNNNNNNNnNnnNNNNNNNN 16A9
+016	108	10	需钉子			对位串错(pair) NNNNNNNNNNNNNNNNNNNNNNnNNNNnnNn
+016	108	11	需钉子			漏切tail[185, 201, 223, 221]
+016	110	7	需钉子			对位串错(pair) NNNNNNNNNNNNnnnNNNNnNNNNNNNNNNN 13A9 14A9 15A9 16aA9
+016	112	10	需钉子			对位串错(pair) nnNnnnnnnnnnnnnnnnNnnnnnn 字块格高离群 格21 高 285＝1.75×中位 163 字块格高离群 格18 高 275＝1.69×中位 163 字块格高离群 格16 高 271＝1.66×中位 163 字块格高离群 格13 高 263＝1.61×中位 163 字块格高离群 格8 高 281＝1.72×中位 163 19FOR 9JZFLAT 20JZF
+016	112	13	需钉子			对位串错(pair) nnnnnNNNn 1A5 2A5 3A5 4A5 9A5
+016	113	2	需钉子			对位串错(pair) nnnNnNn 20FOR 15A9 16A9 19A9 21A9
+016	114	13	cv丢笔			清界行抹笔 bbox [17, 4495, 32, 4524]
+016	115	9	需钉子			夹注半格宽 22a×0.68 本册半格宽 119px
+016	116	4	需钉子			对位串错(pair) NNNNNNNNNNNNnnNNNNNnNNNN
+016	119	1	需钉子			字块格高离群 格1 高 284＝1.67×中位 170 1A9
+016	121	6	cv丢笔			清界行抹笔 bbox [16, 4714, 32, 4737] 25bFend
+016	121	8	需钉子			对位串错(pair) NNNNnnNNNNNNNNNNNnNNNNNNN
+016	122	12	需钉子			对位串错(pair) nnNNNNNNnNNNNnNNNNNNNNNNNNNNNNNN 1A9 2A9 4aA9 10bA9
+016	122	13	cv丢笔			清界行抹笔 bbox [20, 4051, 41, 4077] 清界行抹笔 bbox [27, 3951, 41, 4001] 清界行抹笔 bbox [23, 3901, 42, 3932] 清界行抹笔 bbox [24, 3446, 37, 3477]
+016	123	11	需钉子			对位串错(pair) NNNNNNnnNNNnNNNNNNNNNNNNNNN
+016	124	5	cv丢笔			对位串错(pair) NNNNNNNNNNNnNnnnN 清界行抹笔 bbox [13, 1816, 40, 1946] 10bA6 11bA6 12bA9
+016	124	9	需钉子			对位串错(pair) NNNNnNNNnnnNNNNNNNNNNNNNN 11A9
+016	125	1	需钉子			夹注半格宽 16a×0.59 17b×0.62 18a×0.68 19a×0.61 20b×0.68 21a×0.69 本册半格宽 119px 16aFpatch 19aFpatch 21aA6 22aA6 24aA6
+016	126	12	cv丢笔			清界行抹笔 bbox [21, 3630, 35, 3655]
+016	126	13	cv丢笔			清界行抹笔 bbox [184, 157, 216, 178] 7JZFLAT 1A9 7A6
+016	128	10	需钉子			对位串错(pair) NNNNnnnNNNNNNNNNNNNNNNNNNNNNN
+016	129	4	cv丢笔			夹注半格宽 2a×0.59 3a×0.67 4a×0.62 5a×0.63 6a×0.66 7a×0.69 8a×0.66 2ab 差0.31 本册半格宽 119px 清界行抹笔 bbox [210, 2271, 228, 2299] 清界行抹笔 bbox [210, 2149, 231, 2205] 清界行抹笔 bbox [216, 1009, 233, 1042] 3aFpatch 8aFpa
+016	130	13	cv丢笔			清界行抹笔 bbox [26, 243, 40, 264]
+016	133	3	需钉子			字内落缝 2|3 缝 10px，+70px 处有 27px 宽缝（线挪到页 y≈1061／列图 519）；同段窄缝线 1|2@页 y≈791／列图 247 2A9
+016	134	12	需钉子			对位串错(pair) NNNNNNNNNNNNNNNNNnnnnnnNN 18A9 19A9 20A9 21A9 22A9 23A9
+016	134	13	需钉子			对位串错(pair) NNNNNNNNNNNNNNNNNNNNNNnnn 23A9 24A6 25A9
+016	135	1	需钉子			对位串错(pair) NNNNNNNNNNNNNNNNnnNNNNNNn
+016	135	2	需钉子			对位串错(pair) NNNNNNnnnnNNNNNNNNNNNNNNN 7A9 8A9 9A6 10A6
+016	137	11	需钉子			对位串错(pair) nnNNNNNNNNNnnNNNNNNNNNNNN 1A9 2A9
+016	138	13	cv丢笔			清界行抹笔 bbox [15, 3314, 33, 3348]
+016	140	9	需钉子			对位串错(pair) NNNNNNNNNNNNNnNnnnNnnnNnNNNNNNNNNN 14aA9 15aA9 17aA9 18aA9 19aA9
+016	142	7	需钉子			对位串错(pair) NNNNNNNNnnnnNNNNNNNNNNNNN 9A9 10A9 11A9 12A9
+016	142	11	需钉子			对位串错(pair) NNnnnNNNNNNNNNNNNNNNNNNNNNNN
+016	142	12	cv丢笔			清界行抹笔 bbox [217, 118, 235, 224] 1bFpatch
+016	142	13	cv丢笔			清界行抹笔 bbox [18, 4669, 42, 4700] 清界行抹笔 bbox [16, 4558, 42, 4581] 清界行抹笔 bbox [19, 4466, 42, 4491] 清界行抹笔 bbox [29, 4029, 44, 4049]
+016	144	11	需钉子			对位串错(pair) nNNNNNNNnNnnNNNNNNNNNNNNN
+016	145	1	需钉子			对位串错(pair) NNNNNNNnnNNNNNNNnNNNNNNnNNNN
+016	145	7	需钉子			对位串错(pair) NnNNNNNNNNNNNNNNNNNNNNNnn 字块格高离群 格25 高 309＝1.79×中位 173 25A6
+016	145	11	需钉子			格高对整页 列×0.995 19×1.53 本页格高 190px 字块格高离群 格19 高 287＝1.63×中位 176 19A9
+016	146	2	需钉子			16JZN
+016	146	11	需钉子			对位串错(pair) NNNNNnNNnnNNNNNNnnNNNNNNN 9A9 10A9
+016	146	13	cv丢笔			清界行抹笔 bbox [18, 4470, 40, 4493]
+016	147	3	需钉子			对位串错(pair) NNNNNNNNNNNNnNNnNnNnnNNNN 16A6 18A6 20A6 21A6
+016	147	4	需钉子			对位串错(pair) NNNNnNnNNNNNNNNNnnNnnNNnn 24A6 25A9
+016	148	5	需钉子			对位串错(pair) NNNNNNNNNNNNNNNNNNNNNNNNNNNNNnNnnn 23bA6 24bA6 25bA9
+016	148	9	需钉子			对位串错(pair) NNnnNNNNNnNNNNNNNNNNNNNNN
+016	150	10	需钉子			字内落缝 5|6 缝 0px，-74px 处有 28px 宽缝（线挪到页 y≈1508／列图 857）；同段窄缝线 6|7@页 y≈1789／列图 1137、7|8@页 y≈1934／列图 1281、8|9@页 y≈2078／列图 1425、9|10@页 y≈2348／列图 1695、10|11@页 y≈2608／列图 1955、11|12@页 y≈2741／列图 2088、12|13@页 y≈2
+016	150	13	需钉子			对位串错(pair) NnnnnNNnn 2A5 3A5 4A5 9A5
+016	151	2	需钉子			对位串错(pair) nnNnnnn 15A9 16A9 19A9 20A9 21A9
+016	151	13	cv丢笔			对位串错(pair) NNNNNNNNNNNNNNNNNNNNNNnNnnnNnNnNNNNNNNNNNN 清界行抹笔 bbox [216, 2191, 237, 2214] 11aFpatch 15aFpatch 15bFpatch 16aA6 17aA6 18aA6 19aA6 20aA9
+016	152	3	cv丢笔			清界行抹笔 bbox [208, 2971, 223, 3000]
+016	152	5	需钉子			对位串错(pair) NNNNnNNNNNNNNNNnnNNNNNNNN
+016	154	9	cv丢笔			清界行抹笔 bbox [231, 2412, 244, 2439]
+016	156	2	cv丢笔			清界行抹笔 bbox [218, 3198, 234, 3270]
+016	156	9	需钉子			夹注半格宽 23a×1.43 23b×0.64 23ab 差0.38 本册半格宽 119px 23JZN
+016	158	13	需钉子			夹注半格宽 2b×1.45 本册半格宽 119px 2aA9 2bA9
+016	160	6	需钉子			对位串错(pair) NNNNNNNNNNNNNnnnnNNNNN 17bFpatch 10aA9 10bA9 11bA9
+016	160	13	cv丢笔			清界行抹笔 bbox [27, 4624, 44, 4670] 清界行抹笔 bbox [27, 4412, 41, 4446] 清界行抹笔 bbox [25, 4358, 41, 4408] 清界行抹笔 bbox [29, 365, 44, 447] 清界行抹笔 bbox [22, 206, 44, 245]
+016	162	12	cv丢笔			清界行抹笔 bbox [218, 4207, 238, 4252]
+016	164	3	需钉子			对位串错(pair) nNNNNNNNnn 1Fend 2Fend 1JZFLAT 9A6 10A9
+016	164	7	需钉子			字块格高离群 格1 高 279＝1.62×中位 172 1Fend 1A6
+016	164	8	需钉子			格高对整页 列×1.0 1×1.51 本页格高 189px 字块格高离群 格1 高 292＝1.70×中位 172 1Fend 1A6
+016	164	9	需钉子			格高对整页 列×0.979 21×0.52 本页格高 189px 字块过高×1.76 21 字块高 172px 格高 98px 1Fend 1Lv 23FOR 7A9 22A9
+016	164	13	需钉子			夹注半格宽 1a×0.69 本册半格宽 119px 1aLv 3aFpatch 1JZN
+016	166	13	需钉子			对位串错(pair) nNnnNn 1FOR 2FOR 4Lv 5Lv 6Lv 1A6 3A6 4A6 6A6
+016	167	10	需钉子			字块格高离群 格25 高 268＝1.71×中位 157 字块格高离群 格16 高 264＝1.68×中位 157 字块格高离群 格13 高 263＝1.68×中位 157 字块格高离群 格11 高 259＝1.65×中位 157 字块格高离群 格10 高 267＝1.70×中位 157 21FOR 24Lv 25Lv 12JZFLAT 18JZFLAT 23JZFLAT 对位串错(pair,pa
+016	167	12	需钉子			字内落缝 24|25 缝 7px，+68px 处有 45px 宽缝（线挪到页 y≈5198／列图 4618）；同段窄缝线 23|24@页 y≈4912／列图 4334 字内落缝 23|24 缝 8px，-40px 处有 31px 宽缝（线挪到页 y≈4872／列图 4294）；同段窄缝线 24|25@页 y≈5129／列图 4550 对位串错(pair,page) nnnnn 21A6 22A6 
+016	167	13	cv丢笔			字内落缝 24|25 缝 3px，+37px 处有 22px 宽缝（线挪到页 y≈5189／列图 4612）；同段窄缝线 22|23@页 y≈4768／列图 4193、23|24@页 y≈4963／列图 4388 清界行抹笔 bbox [212, 4017, 225, 4053] 对位串错(pair,page) NNNNNNNNNnnnnn 21A6 22A6 23A6 24A6 25A6
