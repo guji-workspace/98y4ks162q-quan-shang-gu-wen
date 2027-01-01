@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=白僧眾書|author=勝光王|section=|times=|previous=[[上虞縣東南冢碑文]]|next=[[與影勝王書]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>今有少緣，欲見聖眾。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

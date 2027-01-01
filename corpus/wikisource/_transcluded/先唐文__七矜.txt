@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=七矜|noauthor=吳氏|section=|times=|previous=[[虎賦]]|next=[[駃牛賦]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>春梧湘濡，於味東隅；秋醞夏發，素蟣連珠。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

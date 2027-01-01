@@ -1,0 +1,15 @@
+# 本书基础配置（只写已定事实；版式先验要实测后再补，见开书进度 1e）
+book_id: 98y4ks162q
+book_title: 全上古三代秦漢三國六朝文
+book_edition: 清光緒十三至十九年黃岡王氏廣州刻本
+volume_width: 3        # 100 册 → 3 位
+# chapter_width：book-text 章号＝种内卷号（用户 12-06 定），与 cv 册（影像套 vol）不是一回事，章号方案另定，暂不写
+
+params:
+  glyph_match:
+    # 2026-12-21 GM4：5a.3 形近字对分类器，本书刻例（字形库 g2：human＋auto）在缺省 sim_model glyph_sim_base_v1（sha 0383b09d3b71）嵌入上训，23 对档 2，只出证据（final:false）。
+    # 不抄全唐文那份：它记 qtw_v2，cv #1852 起对不上直接拒跑。换 sim_model 须同轮重训；回退：删这三行并删 config/groups/pair_clf.json。
+    stages: {pair: {model: config/groups/pair_clf.json, final: false}}
+  row_segment:
+    frame_edge_near: 0.35
+    mem_gb: 4

@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=弔驢文|author=臧彥|section=|times=|previous=[[駃牛賦]]|next=[[遺教]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>夫徵祥契於有感，景行表於事跡。故銓才授任，必求之卓越；考能核用，亦存乎望實。以面貌定名，則稱謂而摽；聲色位號，則由焉而授。爰有奇人，西州之馳驅者，體質強直，稟性沈雅，聰敏寬詳，高音遠暢，真驢氏之名駒也。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

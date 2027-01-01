@@ -1,0 +1,10 @@
+<noinclude>{{textquality|75%}}{{Header|title=竹杖銘|author=馮植|section=|times=|previous=[[算經序 (張丘建)|《算經》序]]|next=[[天目山碑銘]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>杖必取材，不必用味。相必取賢，不必所愛。都蔗雖甘，猶不可杖。佞人悅己，亦不可相。</onlyinclude>
+
+<noinclude>
+{{*|校：「已」改「己」。}}
+
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

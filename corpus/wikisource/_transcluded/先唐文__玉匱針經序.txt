@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=玉匱針經序|noauthor=闕名|section=|times=|previous=[[三輔黃圖/序|《三輔黃圖》序]]|next=[[千金序|《千金》序]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>呂博少{{另|以|㠯}}醫術知名，善診脈論疾，多所著述。吳{{YL|赤烏二年}}，為太醫令。撰《玉匱針經》，及註《八十一難經》，大行於代。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=奏事|author=衛歆|section=|times=|previous=[[遺教]]|next=[[與杜康絕交書]]|type=|from=先唐文|notes=先唐文所收衛歆殘篇。杜預《奏事》見[[奏事]]。}}</noinclude>
+
+<onlyinclude>武皇帝之時，後宮食不重肉，衣不錦繡，茵席不緣，物無丹漆，用能平定天下，遺福子孫。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

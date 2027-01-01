@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=與王佐長史書|author=孔珠|section=|times=|previous=[[與杜康絕交書]]|next=[[答孔珠書]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>朝不著鞶囊，不知為可不。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=虎賦|noauthor=吳氏|section=|times=|previous=[[醜婦賦]]|next=[[七矜]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>蓋其{{校|壯|狀}}也，誕節緩腕，續背連骸，細腰鼓胸，方{{校|□|口}}大鼻，似黼組雜間，若錦繡相連。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

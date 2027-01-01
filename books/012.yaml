@@ -1,0 +1,27 @@
+id: '012'
+volume: 12
+title: 全上古三代秦漢三國六朝文 第12冊（CADAL08000482；全後漢文卷1–8）
+edition: keben
+raw_dir: data_full/012
+raw_pattern: "{page}.png"
+references:
+  - file: wikisource_vol/012.nm.txt
+    quality: best
+    label: 维基文库（整篇文本，非逐列）
+# 页型声明：目录/卷首与目录叶方案.md；本册 12-09 看图核定（目录/页型人工核定.json），cover 含书衣、封底与全空叶
+page_kinds:
+  cover: [1, 179]
+  roster: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+params:
+  column_geometry: {max_raised_hint: 0}   # 本书无抬头格（CV2 12-08）（原写在旧名 column_gate: 下，开关清理 B0 12-23 改写）
+  row_segment: {snap_cut: 0.45, body_slots_tol: -100, jiazhu_pair_check: false, slots_frame_period: true, head_frag_fold: 0.3, short_cell_retry: true}   # 页大(约3600×6900)，宁大勿 OOM（Book 12-08，与全唐文同；后续按实测降）
+  seal_detect: {halftone: true}
+  column_band: {stroke_guard_inner_ink: 0.10}
+  align_ref: {anchor_neighbor: 4}   # CV4 12-09 未锚定页退路（cv≥0.10.44）
+  seed_admit: {cut_quality_detail: true}
+  border_detect: {fat_edge: true, grid_text_fit: true, bottom_weak_ratio: 0.3, hline_hints: {2: {top: 357}, 3: {top: 395}, 4: {top: 415}, 6: {top: 476}, 7: {top: 344}, 8: {top: 400}, 9: {top: 369}, 10: {top: 348}, 12: {top: 340}, 14: {top: 367}, 15: {top: 349}, 16: {top: 430}, 17: {top: 270}, 18: {top: 330}, 19: {top: 390}, 20: {top: 347}, 21: {top: 399}, 22: {top: 409}, 23: {top: 350}, 24: {top: 349}, 25: {top: 371}, 26: {top: 362}, 28: {top: 368}, 29: {top: 300}, 30: {top: 329}, 33: {top: 305}, 36: {top: 427}, 37: {top: 404}, 38: {top: 360}, 39: {top: 341}, 40: {top: 396}, 41: {top: 362}, 42: {top: 375}, 43: {top: 400}, 44: {top: 443}, 45: {top: 432}, 46: {top: 390}, 48: {top: 343}, 49: {top: 348}, 50: {top: 429}, 51: {top: 399}, 53: {top: 340}, 54: {top: 343}, 55: {top: 339}, 58: {top: 533}, 59: {top: 378}, 61: {top: 417}, 65: {top: 338}, 67: {top: 353}, 68: {top: 413}, 69: {top: 327}, 73: {top: 402}, 74: {top: 385}, 77: {top: 379}, 78: {top: 369}, 79: {top: 401}, 80: {top: 447}, 81: {top: 399}, 83: {top: 398}, 85: {top: 370}, 87: {top: 499}, 88: {top: 387}, 89: {top: 394}, 94: {top: 388}, 95: {top: 379}, 96: {top: 352}, 97: {top: 428}, 98: {top: 380}, 99: {top: 356}, 100: {top: 446}, 101: {top: 411}, 102: {top: 384}, 103: {top: 448}, 106: {top: 396}, 109: {top: 487}, 110: {top: 370}, 112: {top: 311}, 113: {top: 395}, 114: {top: 370}, 115: {top: 381}, 116: {top: 419}, 117: {top: 454}, 119: {top: 342}, 120: {top: 414}, 121: {top: 381}, 123: {top: 426}, 124: {top: 398}, 125: {top: 456}, 127: {top: 403}, 129: {top: 433}, 130: {top: 375}, 132: {top: 379}, 134: {top: 381}, 135: {top: 449}, 137: {top: 416}, 138: {top: 309}, 139: {top: 443}, 140: {top: 360}, 141: {top: 415}, 145: {top: 437}, 146: {top: 377}, 147: {top: 359}, 148: {top: 436}, 149: {top: 340}, 150: {top: 439}, 153: {top: 418}, 154: {top: 386}, 155: {top: 353}, 156: {top: 433}, 159: {top: 440}, 160: {top: 435}, 161: {top: 526}, 162: {top: 369}, 164: {top: 320}, 166: {top: 372}, 167: {top: 365}, 168: {top: 383}, 170: {top: 375}, 171: {top: 397}, 172: {top: 371}, 174: {top: 330}, 175: {top: 403}, 176: {top: 396}, 177: {top: 427}, 178: {top: 382}}}
+expected_cols: 13
+chars_per_line: 25
+period_prior: 188
+column_grid: true
+col_pitch: 236   # 12-09 页宽换算试验（005 220 使正文放行 83.3%→63.2%）已回退，页宽差≠字距差

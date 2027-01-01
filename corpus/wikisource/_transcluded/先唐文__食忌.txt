@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=食忌|author=壺居士|section=|times=|previous=[[天目山碑銘]]|next=[[與夫書]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>苦茶久食羽化，與韭同食，令人身重。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

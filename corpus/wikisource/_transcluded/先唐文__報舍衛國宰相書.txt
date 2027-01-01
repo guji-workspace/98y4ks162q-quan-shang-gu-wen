@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=報舍衛國宰相書|author=瞻波城諸人|section=|times=|previous=[[報寶德長者書]]|next=[[秣菟天賜靈書]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>王頻附書，敕云王來，復言子來，復令擁塞弶伽卻流。讀此書已，又得報云：王與王子，俱亦不來。王欲見寶德之子，汝等速當遣來。是要。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

@@ -1,0 +1,4 @@
+# 全上古文书级码位归一表（cv：config/codepoints.yaml，同一字形库各册共用；册 yaml 的 codepoints: 逐条覆盖）
+# 2026-12-27 用户 sheldon-B 答 GUJI-902（13:29 PST，原话「A 归一到卷　其他要看图」）：只归一卷巻；內内、類𩔖、䇿策、出岀、獲𫉬、徴徵、郎郞 不归一，看图按刻形定。
+codepoints:
+  巻: 卷

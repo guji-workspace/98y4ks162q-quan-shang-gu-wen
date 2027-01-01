@@ -1,0 +1,6074 @@
+{
+ "corpus_version": 1,
+ "created": "2026-12-07",
+ "built_with": {
+  "cv_version": "0.10.35",
+  "cv_commit": ""
+ },
+ "note": "",
+ "base": 38,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__七引.txt",
+   "size": 1069,
+   "sha256": "cf2f2733f3e58363845307d0f90500d185a1ab468f44f83d3a4407273600365d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__七折.txt",
+   "size": 489,
+   "sha256": "c0e9b642d3529ee0c9de9da9656708ed093199655a468ea69f3c701c7b56c287"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__七矜.txt",
+   "size": 331,
+   "sha256": "fabd75424ebef1bdb1621a970d64203f15536bf8a5f78958d1b58d25eda53e75"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__七開.txt",
+   "size": 296,
+   "sha256": "d4b0b3d4e89b37233d0c30d24d46a207c62c22cac3fb810a4aeb8549ac0dee92"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__三輔黃圖_序.txt",
+   "size": 2041,
+   "sha256": "c6c820e33b862a722e7178326fe0728cc508a69a0dc7f197d8692f2be135832d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__上虞縣東南冢碑文.txt",
+   "size": 376,
+   "sha256": "9fcbf97857dfc3628a17d4057e69420bbe5e601ef45049bd51e6c74c495e065a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__下令討羅剎.txt",
+   "size": 446,
+   "sha256": "8fda741b4656f781c5dfead207f8bfcb9284da654df8478a71a8ee3c07bebdc7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__乘輿駁馬賦.txt",
+   "size": 338,
+   "sha256": "8e28f274560f5df1ab16c2076592f18cc9ad48b075ab56afe571215f120f97c4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__以世尊像送仙道王書.txt",
+   "size": 623,
+   "sha256": "bf2d83f9426794eb36734041ce16f1fba573b395649c983b24559d500af53c9b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__列仙傳序.txt",
+   "size": 1051,
+   "sha256": "0786aacc5b3c8b1518ffe86248cd8dad79d1c55f75c1680f57950860f80f71cc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__千金序.txt",
+   "size": 940,
+   "sha256": "896284123289ef71f0a9df86b8bc49798a9f5eb7d343582761001c1e311b221f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__又報仙道王書.txt",
+   "size": 692,
+   "sha256": "f2b3f5116bdde20492cbe181247de6400054987ade3f3575cdd45007f5533774"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__又摩訶菩提僧迦藍銅記.txt",
+   "size": 589,
+   "sha256": "c21f53e86d6c4cd80216deb86f24498a5801b0e3dc9e3c169a46c8f6448d8603"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__又與妙藥書.txt",
+   "size": 374,
+   "sha256": "664912843141c88d4edb7d14389229a3fcdd31bb693a847c138c2445dd983d4e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__四十二章經序.txt",
+   "size": 903,
+   "sha256": "7e5b40625bd0bea38d1911731eeb3db07a0af792f6d88aed699c0a73c0f72bba"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__報娑多藥叉書.txt",
+   "size": 420,
+   "sha256": "2b89c0eed89b923c2a50f2604b7227e10ff507f77a5f4cfdf03a6a54f93c626b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__報寶德長者書.txt",
+   "size": 447,
+   "sha256": "bfad888a9ab4e084dc2525a28b178a27526f18805407e959ef57f8c2bfabb6cf"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__報影勝王請苾芻尼書.txt",
+   "size": 663,
+   "sha256": "710158057c45df83f775dc22575be93a516ba5122173f1ae8e4881a2b981cdda"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__報得叉尸羅國圓勝王書.txt",
+   "size": 551,
+   "sha256": "f26ed7f11e8ae11c4cbf66482bc797ead33631f402fe031fd7772d7184665c2e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__報舍衛國宰相書.txt",
+   "size": 500,
+   "sha256": "2312129324314ffcb0a2ddca02508ce13712564d9e1533f2002c25340518d6c2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__報飛烏書.txt",
+   "size": 423,
+   "sha256": "bbba2285d16fc69ea1ae313f66e213453f024d47c9d31455eeab9d63ac3136e1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__大興善寺鐘銘序.txt",
+   "size": 632,
+   "sha256": "09b2f99cf2e58474d51e7ddcf6b9421c49caf45283d937b733b1a961283c5d61"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__天目山碑銘.txt",
+   "size": 338,
+   "sha256": "770f4fb853f5b65cd8afe7ee8ca5be57a30c6682fb411401a0fb27595acd7121"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__奏事 (衛歆).txt",
+   "size": 462,
+   "sha256": "e1cbf4094877e541db1f6f251633b98d6035f864610da36ef6fa4d79e0a7382f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__宋華元墓石銘.txt",
+   "size": 382,
+   "sha256": "23d464c1c96735b2f072c78778c097641656a4713787fd4a55571c245fd84d13"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__弔驢文.txt",
+   "size": 575,
+   "sha256": "a19f35f4602e82ffe57c1e44c62d3916a5c47569d27de307d2acce9f2ddfdef0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__彈棋經序.txt",
+   "size": 788,
+   "sha256": "1659c2e99c09a6d7bbe921f351c6f7746d06a282d61fb997c98fc35c2412eca5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__彈棋經後序.txt",
+   "size": 1012,
+   "sha256": "91d412d49ee614201e9cbc71169ba7d0798472e8d2c71e133a68176d35d9ea44"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__復報妙藥書.txt",
+   "size": 422,
+   "sha256": "670e0471672864203297aaf1559e844b303d6e15a590477fcc1af72d12dc3c7c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__愁霖賦 (胡安道).txt",
+   "size": 365,
+   "sha256": "dc210b84307a7ed049f89073ff8abd7e8f3bb3b38a298b6dc399fc917040b206"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__摩揭陀國無憂王石柱記.txt",
+   "size": 433,
+   "sha256": "080aaf6c05d3a322d790dbf25e8332fcc20f2ee3f572d94f01c7af46fb45dddc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__旃檀鼓函書.txt",
+   "size": 464,
+   "sha256": "e3af6cc480435213045a167de6bb3571332b037c385a5819f19043c5726c9005"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__書儀.txt",
+   "size": 439,
+   "sha256": "39952b65f21fd53f23577aacf9c94d7d301a6170463e6434c336acef935c9ad2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__會稽先賢像贊.txt",
+   "size": 374,
+   "sha256": "b2883059e200a655e5e1913e6dfe80cab7bdca97a31828a15fb8599220df647c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__火不熱論.txt",
+   "size": 624,
+   "sha256": "9bba6f9f8a1cf405afab3f4a5cc85d55d11df092d76cf6cb917fafad3ac970cb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__玉匱針經序.txt",
+   "size": 509,
+   "sha256": "2a0f1522ca527c5abc64d9c7c68c547cf55008f52b2ebc9810a52565cfd28087"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__玉清刻石隱銘.txt",
+   "size": 343,
+   "sha256": "49bb076f27c6c8eea191abd01c745baaf38a81845db4613c48b0372a69fdeaec"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__白僧眾書.txt",
+   "size": 332,
+   "sha256": "a2a688b2d25daee1573d085b7a144f15420c483d30cef94dc4582172c8e56c9b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__秣菟天賜靈書.txt",
+   "size": 785,
+   "sha256": "3e1e295fff4e7afa1ecb703655ff5655c67e0e4f6f4d9b294ecd28cc17348a1c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__穀城門石人腹銘.txt",
+   "size": 346,
+   "sha256": "1e41d4252f2d73e2172df406e891701012d6bdaafe3d69cab65b10094a636cb0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__竹杖銘.txt",
+   "size": 467,
+   "sha256": "27c9a9d1d048ecfc4f6af3f3bd974a9a8ce1e604ae3b755c99383d8ab54d1c60"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__答孔珠書.txt",
+   "size": 374,
+   "sha256": "5f68d16cadb128ed7d5ce2d3bb3c0737b256892a15879b41c614fa242ffed35e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__算經序 (夏侯陽).txt",
+   "size": 1493,
+   "sha256": "a6132a8fac89a42839b7c898bc72a8a08166c117431da4ffdafbb7f92e6b2a02"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__算經序 (張丘建).txt",
+   "size": 1071,
+   "sha256": "b52a6fd001ed819485672d2633899d825494ada50cf107ccf677424f0705a9b7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__臨終裁書.txt",
+   "size": 512,
+   "sha256": "63e21dc927245f9df41702d19eb0a71a3e3853bc202cc5e600f3af5cfe3aac52"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與半遮羅書 (娑多藥叉).txt",
+   "size": 420,
+   "sha256": "c9396d724516752dfd37c2a5ac12261d16560d050d18311606033bf4b1883f8c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與半遮羅書 (歡喜弟).txt",
+   "size": 390,
+   "sha256": "581781a9712ca8c773c81bfde9702005adf2d88fb0d69f73f16cc8a7de383da7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與嗢逝尼國猛光王書.txt",
+   "size": 507,
+   "sha256": "834bd4181f60555600607de53445c47d33448377608a23a1e8958be574b3bbe5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與夫書.txt",
+   "size": 299,
+   "sha256": "8790e56f8e785fc83d0708c6f78bc1aa381612f17d2b4af40c32b567983bafff"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與女妙藥書.txt",
+   "size": 392,
+   "sha256": "cd724e6f5e60082a274d8dad12610abd7ee4db07da822b5e44b57dbd1b8d04b7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與妻書 (嗢逝尼城長者).txt",
+   "size": 435,
+   "sha256": "2703aa53bcba88aead1387b7da56c0742a7ff52b26c71ef94abc18de8a194a3d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與影勝王書.txt",
+   "size": 398,
+   "sha256": "5d61347dd4fcc8be0788077677f72a515e52fddb409ad7b822cdbb735b13469d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與摩揭陀國摩沓婆書.txt",
+   "size": 404,
+   "sha256": "5015f12f9afe0e396303bb644cb6b89e328bdf83e4ddfe6d1b97a79364db0887"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與杜康絕交書.txt",
+   "size": 462,
+   "sha256": "83d6483b2a53cdcb2f218ae8ffbca6b8241d073e59ec5943198af4afd0b00354"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與毗舍佉書.txt",
+   "size": 392,
+   "sha256": "6460b303b10c64251bd392f8e03f846e2998c98af65ca926baf63fc690cc8d07"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與王佐長史書.txt",
+   "size": 332,
+   "sha256": "5918e3b61be061f7a0df2ad62200bcecb34f1ace6f8219ccfe879da3f688bb99"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與王舍城娑多藥叉書.txt",
+   "size": 389,
+   "sha256": "d1b493fc5fb6a9aaba38ecb3b68e7c5239037a66723d5fd664bdd7a4777d0aaa"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與穆四書.txt",
+   "size": 360,
+   "sha256": "9b7f4917f8d6966b4a18a04f70698c918d137f0c2a7137ff9550b8ce9ced65c5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與醫王侍縛迦書.txt",
+   "size": 386,
+   "sha256": "1cb30dd359eda9a5b4d857a98d9977e5002b79e68ec06509e9fa57cac74727a9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__與頻婆娑羅王書.txt",
+   "size": 470,
+   "sha256": "95343d94b2b46103a96ba64b76a3d670327865ecf742216fe41ba236651c8db3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__虎賦.txt",
+   "size": 406,
+   "sha256": "ccc37159354cc346cff950a267efd5eba64c0cff61108a359552f9545b616630"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__被徒元書.txt",
+   "size": 380,
+   "sha256": "f3dd6b30e30f0e7da9e714b322460fca3abd674ce3927deef12a59554c1992b0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__詐白鄔陀延王書.txt",
+   "size": 547,
+   "sha256": "9ba1edb9c5926871f41f8fe6dbe4364d3c61d44d821d21c19fc109a49ed027f0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__謝世親書.txt",
+   "size": 665,
+   "sha256": "accbf4f375aa06f44c1eadf71a5e4425d41811c87066b70374f80adc6f8c2c56"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__送影勝王寶甲書.txt",
+   "size": 413,
+   "sha256": "f2b2962904394afd6ac602c2f5bd47f6711f76e55579156c1497fa1dfa1fd5b5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__遺教.txt",
+   "size": 336,
+   "sha256": "3864c39b3be54eb2a2ab1df813190d12841394dc28d9c9cc3ca50f1324a35988"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__醜婦賦.txt",
+   "size": 903,
+   "sha256": "64a18fe9abc432c6b871be5320cdaddaf40a75e06c16bd0e9a330f6c838913fb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__重裁書.txt",
+   "size": 374,
+   "sha256": "9c9f0ab6620dc3b8a6597f994ea110fe06d313f99761e3ff88fe7cc52999b017"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__錢神論 (綦毋氏).txt",
+   "size": 705,
+   "sha256": "f7ea4b42359cfe7f8f590001b004d606e8c72c2b047414870411894e4ef91659"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__雜帖.txt",
+   "size": 1096,
+   "sha256": "df869ce18b8c6f5204ba8f05ab9781e1d226c855f635759c45bcb2f17cef02bd"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__靈寶五符序.txt",
+   "size": 461,
+   "sha256": "c8bba6ca22bf07cf8605398dab553ba42fdadf1d2bd4c6b4212060e53479cad0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__食忌.txt",
+   "size": 332,
+   "sha256": "2ae0acebc881c8a16a8e4723e00e3a57ec4493a6b13f76555d90b198d7713090"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__駃牛賦.txt",
+   "size": 852,
+   "sha256": "1eabfcb94b3d2eec7c51095961222e904f59b5d0bbfd73835a76e7849f103e40"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__黃甘賦.txt",
+   "size": 439,
+   "sha256": "809b83422abd7aee4f4bc96ac60e527d306bdaff5bbbbd48cdc1c08341227581"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/先唐文__黑兒賦.txt",
+   "size": 445,
+   "sha256": "2c45395fe67dd9ba71deeaf82f2708c01f8e923de1e67ef5aac2a7de2476adba"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全三國文__上都官考課疏.txt",
+   "size": 520,
+   "sha256": "638a453e91ea43fecc5b17737a5edba7207f22407efbe905df61b3dc0a69955a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全三國文__元會日蝕議.txt",
+   "size": 590,
+   "sha256": "9f52b1e653450d701771442f633b2ca0dee6a80d0f702596d2630cd8ada9d190"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全三國文__新律序略.txt",
+   "size": 4090,
+   "sha256": "42a8d5f2b0a4567cd3c095433a4d9acbcf10291f81d3785e747322c9ec4d048c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全三國文__皇后銘旌議.txt",
+   "size": 352,
+   "sha256": "a39cd4ce288c0c80905cb0528cc454f4f3e959486144dff2ad4fcbd4b921c89b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全晉文__吴都赋.txt",
+   "size": 14721,
+   "sha256": "930dd36551ee66460b90ec01a99e29ca5e57c23cfeaade85af03b25e0486040b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全晉文__蜀都賦 (左思).txt",
+   "size": 7952,
+   "sha256": "ae108007982422b0f91c5fa434013d64cef1325409bbd321b7dfc151189b004f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__上書對二世.txt",
+   "size": 3516,
+   "sha256": "59d990e8bcfa4c84a3ab875ece12352ec6a88693147ea4e8584c8833bab5e8fa"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__上書言治驪山陵.txt",
+   "size": 444,
+   "sha256": "ed8d5f6fb67a33fbaeeebd92856de88846795c2761b791ed155591d22b7d56cc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__上書言趙高.txt",
+   "size": 864,
+   "sha256": "420f7e7653bb51d62745c1309ff8e6d86a025de30f0e304a19e089cc2f08bc26"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__上書請從死.txt",
+   "size": 476,
+   "sha256": "392ae219f976ac9d7d4ee5ba1e61cf1d597f4579b8b5814d2c957a3ea631d146"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__上書韓王.txt",
+   "size": 2469,
+   "sha256": "5a107272cf47bfba24edd76c5a89a2b8fd13ed9d47c701f4862ee9a5eeff2aec"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__之罘刻石.txt",
+   "size": 823,
+   "sha256": "0db7bd4dc2af120992fc9f37488e9b7ab4312028dedfc94741fe01c0a7523c63"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__之罘東觀刻石.txt",
+   "size": 738,
+   "sha256": "07063f4545a74c92dea110a1f615cc445185839c354a2976fdbd31cc5f0672f3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__令丞相御史議帝號.txt",
+   "size": 1032,
+   "sha256": "c0f783f27938d719267d90663de9919817df64c3ab93748bcda6d68b0a32174f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__令斷諫太后事.txt",
+   "size": 296,
+   "sha256": "914227767a22b028bd311ca6a09c2b140c49abbf331b585f68599897326a329a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__令蒙恬.txt",
+   "size": 265,
+   "sha256": "4d0618ce72a094d87806e24faa06e65a9994a127a602c69c9e07fbba4774517d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__令蒙毅.txt",
+   "size": 343,
+   "sha256": "91ed4f0f9f6cc3133184a31435de2dee06ed4e56ec20ae9440b60058c6a9168f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__刻始皇所立刻石.txt",
+   "size": 799,
+   "sha256": "49fd9b40233c82675543ae2a0fb68f2461cf3323742d9750b4095520cfbc5970"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__句曲山白璧刻文.txt",
+   "size": 451,
+   "sha256": "ba7399baf5045e32f8259bf9cc134d806ee875344ac18cff58a2952a1ae9c849"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__報李斯治驪山陵.txt",
+   "size": 272,
+   "sha256": "8a77185a81cbc81430a5cb7ed763f559cc41d54a0a8eb244fcdc6943712469c8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__報李斯議廢封建.txt",
+   "size": 344,
+   "sha256": "6a46d28e882710e9a4232c84bdc1a106156bd0fe52374f538a4de1ca7d1228a5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__報王綰等議帝號.txt",
+   "size": 260,
+   "sha256": "53bb3343355b295cf874686746ed285bba7f6ac6877d3bcbeedf03f23929687d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__會稽刻石.txt",
+   "size": 1325,
+   "sha256": "1e40515e5a3d9539bb4463976f7c4eb4b7ab0611c2eaf0c45028c29337a55544"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__泰山刻石.txt",
+   "size": 999,
+   "sha256": "8b792794b5945234333d781d51fd8616a7983461e8dc88cd530f81126afd1d98"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__獄中上書.txt",
+   "size": 1069,
+   "sha256": "1ea3dfad16694ad1ba67a6eb2b69174723f860db08594e0961c88087cb91ce97"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__玉璽文.txt",
+   "size": 929,
+   "sha256": "c898ed1afebf724a3b1134cf236396b9f719b64af9f50591f549de648de88bfc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__瑯邪臺刻石.txt",
+   "size": 2673,
+   "sha256": "b22352fd55c517d031d493fd15cdc6521132c0ada5b02358625393a8584af32d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__璽書賜公子扶蘇.txt",
+   "size": 262,
+   "sha256": "ac982f4268e9f05bfe4b8e9fbb0141a3d6ee5520546828795becf4cb7e0ca5eb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__碣石門刻石.txt",
+   "size": 724,
+   "sha256": "54099bb5c75cce6d340c17761c198a7d027b694b7613806c5edf31769d4734b7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__秦權文.txt",
+   "size": 687,
+   "sha256": "66c709394b280e3ae1c66e382f261247c69d467c0736353ab1935813b088fc61"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__繹山刻石.txt",
+   "size": 1080,
+   "sha256": "7480095c3b7a07fb2fae702d3e3a9120d5366d03b2ba865e01672310c2a0fd70"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__詔丞相隗狀王綰.txt",
+   "size": 314,
+   "sha256": "1734ee14b0ccde5ba7bd47a67ce411fa9f45a6bcc4ec92e2364d6b6564d86535"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__詔李斯馮去疾.txt",
+   "size": 759,
+   "sha256": "0d14012514815925653f1ba41d399df27261d95e8760839d8120a2a790421b2a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__議刻金石.txt",
+   "size": 1375,
+   "sha256": "ef70155e5937367699f542c1f2389855781c381d5ccd47d9cba073efb960212a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__議存韓.txt",
+   "size": 1644,
+   "sha256": "40f44d3bd96b0b5b9043074d04cc9e97abc4ccfaf53b979faad10c68072cda28"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__議封建.txt",
+   "size": 333,
+   "sha256": "e4e2db21055de37b3ef455260754f1ebefea44647a428b5c58bf65502fae05ec"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__議帝號.txt",
+   "size": 657,
+   "sha256": "7c01f1538b7ddda95328d5436bced0ef83d90ef199f08134ebe2697141f4ab2a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__議廢封建.txt",
+   "size": 474,
+   "sha256": "bbc07fe96cb417b089b59af89d14838ae187c8cd990a89b25a2f3682005cb932"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__議燒詩書百家語.txt",
+   "size": 1496,
+   "sha256": "c8896b8ff530155f12fd67789c3f9b6ae1aeb137d6207fee5489316e8dd9ed98"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__賜文信侯書.txt",
+   "size": 302,
+   "sha256": "eb847a521eabe9f9c2f48c2baa1710f81f92d9b4df06fb06ccbcdf99e2afb79f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__金狄銘.txt",
+   "size": 387,
+   "sha256": "9ca099d93381508114396a69e15098d995df4d1c8d74837f0cdf2c9bdc0ff081"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全秦文__除謚法制.txt",
+   "size": 457,
+   "sha256": "c2c983ac1b0e1daa3e3a1b0fd6d6e2a642c06d53abe9d094d1285fdc8a1d4293"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全隋文__孤鴻賦.txt",
+   "size": 2939,
+   "sha256": "a740c59509cfb4939df4005d86d6c0bf08d9c9c326f6d4df7e56310bcbd7493b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全隋文__沙門不應拜俗總論.txt",
+   "size": 2572,
+   "sha256": "fdfb22c465f70b77dd7773151df39b4e5020cade5abf5756cb2f921e5d26875d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全隋文__為隋檄陳文.txt",
+   "size": 4480,
+   "sha256": "ecff97b22cb7f487a945622a9210bb62926c413d80462298a76f310ba4440956"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/_transcluded/全隋文__納凉賦.txt",
+   "size": 562,
+   "sha256": "f6e2e1e5039cd3a6d7ced991ab30cda21603b009826c0988eb182f0e90bedd90"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/先唐文/全卷.txt",
+   "size": 12393,
+   "sha256": "c6add291c042d92d017b494232cea1f89d87b14443cb629ec730408bb808aa9c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷1.txt",
+   "size": 21336,
+   "sha256": "92d4cad54b208f480af402f7ebc88510c120448aebef1c0f8dc68b7ab9388194"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷10.txt",
+   "size": 21680,
+   "sha256": "4a0182895dbc02d9c4812b7a8deacf52f60d0d78315110afe72cde81277b44c0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷11.txt",
+   "size": 17319,
+   "sha256": "6efaa337d9f0495d15fddb6249a615f6a32586d006a229cdbfafe125fe1e3c47"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷12.txt",
+   "size": 19805,
+   "sha256": "ba08edb2d746ab25dddb93e245f6c637469f8b6ae7d3bff57252bcba6b2c03a1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷13.txt",
+   "size": 20728,
+   "sha256": "d5347e263e559305f58985657fc4c6985ae9a0b26823c526ad01b2ea06bcca10"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷14.txt",
+   "size": 20085,
+   "sha256": "2a94f08e385a3130a3b3d0f612350d2547edbca72cd453146e8bbfe4a2d84783"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷15.txt",
+   "size": 20822,
+   "sha256": "409298a6fe418c6efa416e7b43f5c44eb053ae1ccd8b6e4360225c8611928532"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷16.txt",
+   "size": 26934,
+   "sha256": "03a5e7b61f29d460f9badea380cbd152b659e0b793031b8bdc60bbfb6874a7ba"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷17.txt",
+   "size": 18391,
+   "sha256": "5b3522a7eec9ae71cc6eef9d7eaa6aa9452ea71b2ec360fb05999289529590ff"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷18.txt",
+   "size": 18664,
+   "sha256": "2d506810321364cb5c6cd92cf9d749b6279495ceb808a7f5f0d721eff346611f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷19.txt",
+   "size": 22915,
+   "sha256": "a244317823c7c4ef93b81d6c6604277ac78388f3bdcdf9ac041c720a0ab91ae6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷2.txt",
+   "size": 23211,
+   "sha256": "bb66555ffe154f5d66b1d318c90a6ed7d178781d26450ec51c7986bfc366ae96"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷20.txt",
+   "size": 18166,
+   "sha256": "88a7b4a7e63ca2f16eae3edd905fe46849c89b55961aa8537d63bc719917ef71"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷21.txt",
+   "size": 15916,
+   "sha256": "0426178449c033ba27fa5b81b686952127e595734c9cf8cc8928d6cf0c972a7b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷22.txt",
+   "size": 26698,
+   "sha256": "8450eb28b5da2a72b707f3ca250cb8a70407edfe26e7aedacc1e0d9e23534572"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷23.txt",
+   "size": 23417,
+   "sha256": "fa7adf281e52ab1e4161c50b3d4d52cacbe4d2e1684edd2f190f65f9f9dc77c4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷24.txt",
+   "size": 20612,
+   "sha256": "98d6d57406addfedd030215d53f2c7fefdab6d279381c10682564e3e44ad714e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷25.txt",
+   "size": 26548,
+   "sha256": "1869ce1c717de6b7ae3550ed2b4fd7ba44afe3a1701e9d9497935aef3e61e71d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷26.txt",
+   "size": 23637,
+   "sha256": "bf9a6246b255ed21a3c5f4b1ff9ab72ab885b0134ef1eb3795a0b1bcd3698cf1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷27.txt",
+   "size": 22065,
+   "sha256": "4a12219a5c1086620eb83dbdf72e592bd2f630474df3436cabe3e04fd336092d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷28.txt",
+   "size": 25925,
+   "sha256": "e4f6eec63249d32eabe3e5e54e63b856fbd0d57503625b85e9eaf15517f3c049"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷29.txt",
+   "size": 17042,
+   "sha256": "a77f90ce6b6665764846544f91baf8223e73a51e7ba53c865ce66befcd777f22"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷3.txt",
+   "size": 23715,
+   "sha256": "55b09c69406c23b3c094321c0071fbfca76e39d70e43745a4622e3cbd19f7104"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷30.txt",
+   "size": 24626,
+   "sha256": "afcf6fe317acc4d1469cfaaf5c1dd9e88bea853621359d4018caa41f3b9450c1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷31.txt",
+   "size": 26491,
+   "sha256": "3d24b57539b80ab21413d7c502d9b68abdba181a4c63f8ef053d2d5bb19b968c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷32.txt",
+   "size": 18739,
+   "sha256": "ee614c5ca20f3f0bb2e228deae667837be1b1e10ab22c0a0c073a848cc1fb05b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷33.txt",
+   "size": 18599,
+   "sha256": "171a5677c7582c97844355737068143a783e18a565966d41528cc7410967d866"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷34.txt",
+   "size": 18389,
+   "sha256": "380a3951eee9f38791919cb2510576b9bc94b6398d395137fd5fdaeb319275a4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷35.txt",
+   "size": 18453,
+   "sha256": "7dd40a52719ede2ae015ec421eb004121386a56a6a448babad7d8d94064a9b1e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷36.txt",
+   "size": 23062,
+   "sha256": "f6defaa8b6cb59fdd683e56d351619deea7e4d5bb2b4a17e95e7ffc056d888cf"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷37.txt",
+   "size": 29079,
+   "sha256": "421d80023b43a06ba1f3dd6f48d2ebdc2552ea0e8821e1f19f5ee5a9f78a30f1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷38.txt",
+   "size": 20290,
+   "sha256": "515dfe08bcdd107f20b0439e99b523eff27b905d394ef58a3cf8d418624659bc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷39.txt",
+   "size": 24604,
+   "sha256": "2112df9fcd6cfa00fead8829dca825872376d9a574ed65e2b6f52f9320dcd336"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷4.txt",
+   "size": 15077,
+   "sha256": "68ab6e50b7133a98dba66f094d0515cabf4a9cdb4c02658f8d0be2c55967de39"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷40.txt",
+   "size": 23048,
+   "sha256": "2bde61a4d3929c5853d67520b00128f122773d1ef9d4e9317e99dbbee6109fcb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷41.txt",
+   "size": 19719,
+   "sha256": "4a9f65ce5fe1332d3869e417648923a05e4520681da4c39423574a3924429cf4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷42.txt",
+   "size": 33416,
+   "sha256": "6ef65f1a1c7fa59049f8b9f72c45d729991d6715f06538bc29200a05f2a9d14d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷43.txt",
+   "size": 21822,
+   "sha256": "def4130a39732b477d30b4eb032a077e7117b732de1a21a0164e4c7870f14caf"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷44.txt",
+   "size": 25063,
+   "sha256": "b4486f6f4d634885afe32517bbdafd103b967ac4eb82e7a665b6b2b504a4f7b0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷45.txt",
+   "size": 24745,
+   "sha256": "bd148dd4e0e29148c3f03ffebf64833f4e1e82ee69aee85732990b242fcc6429"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷46.txt",
+   "size": 25408,
+   "sha256": "db12eaefb74af6d270482a3c0050c9b9b62b8ee6b74156bfb0b0433512b7638f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷47.txt",
+   "size": 18449,
+   "sha256": "6b4cddbdb4f4f313cc989eefac7aa7860ec3c2a4a6e9f8975c30600149e768e0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷48.txt",
+   "size": 19274,
+   "sha256": "23cff53fcd1d9d6bc89e9d884be802252c1e5758afcc01f92bb16461790281e6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷49.txt",
+   "size": 21067,
+   "sha256": "1ad35986ce9d009c5265517b411e42ceeb26108161f1e314bdf886d781fe81ca"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷5.txt",
+   "size": 17264,
+   "sha256": "5043351eb7401ee55e461263026892b7e0da49d0efccd6f7d1e770dc2df2e45e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷50.txt",
+   "size": 22605,
+   "sha256": "0f6117010b5d8d18df64b32eb62eb8d0c15df0c172a879a22ee80e6470d98881"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷51.txt",
+   "size": 19317,
+   "sha256": "db58af1ec2632c1befdf534fc70747ff64ea153ee8a3834a45eb5471a006c631"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷52.txt",
+   "size": 22545,
+   "sha256": "206170bb89228ce7959c65b7cc77e1e455b83d8cff15c7d3174456195fbb79b6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷53.txt",
+   "size": 16407,
+   "sha256": "358620be287ff522085c221b18a2faa277ef43eba1072bbdb4dcb85f3a5ca866"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷54.txt",
+   "size": 12957,
+   "sha256": "72c1227ec87cd9a2279785d43b85810c02ce669ffb0123ec3afc33ac6c927edf"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷55.txt",
+   "size": 17889,
+   "sha256": "a5372920aba176cf9e95dfdaa80d9bf902a2f58bd5e16b5d31adb66d0186afd1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷56.txt",
+   "size": 16979,
+   "sha256": "d6476f1944d13ca81fe62ffa2d15d9aaea9a145f673f54afca2ea30dae54da35"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷57.txt",
+   "size": 11596,
+   "sha256": "d75c3cf2e2024584efc25f54ff21a985d8aa882a7cd77b3d0243f4d1de1c517d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷58.txt",
+   "size": 17881,
+   "sha256": "ad3c702b735b257585cc7d051375fce399fa483bbdbb49763c0fada50d044baa"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷59.txt",
+   "size": 18681,
+   "sha256": "566061dd849a5499a7a2dbe71d360e9e2fda476118dfc799b72a37160c5c6fca"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷6.txt",
+   "size": 21534,
+   "sha256": "5d6589875f8dcf6bf6028c878c3682c67c2f140e087b1a2dc600ae9c7bd3414e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷60.txt",
+   "size": 19460,
+   "sha256": "0c44872b918cc5c3ba3544515b1de553a2979ad02b6dd8c400ed085b7f690b4b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷61.txt",
+   "size": 17250,
+   "sha256": "b6c1eebbf585efd3f523732de433978b45d187aac7c593cc9565179d8462d29b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷62.txt",
+   "size": 17125,
+   "sha256": "3824a6d33dfa509dcb4411bcde257a2824341963fd416d5bf24d2273ab3b7d9e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷63.txt",
+   "size": 22687,
+   "sha256": "95f2255695f016d4c7c508fe89aab190b0c5365b1f039bf48e7ea349b44eedf3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷64.txt",
+   "size": 20364,
+   "sha256": "2595d5151802ae4d306b6093e07fec2faa39da8064f97c56adcc18f6f6eb22c4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷65.txt",
+   "size": 18844,
+   "sha256": "a2e69ac02471769cf7bdd9a0f378059fbc2aa87428d87ba482849c8961ec5298"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷66.txt",
+   "size": 22886,
+   "sha256": "3fe4ab9a19012c6636d03eb53ca8bb894c4f881f3d7d0906fee396ae48104e65"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷67.txt",
+   "size": 19908,
+   "sha256": "d03fac4f7caf0c30fced5ea351904d16325a5f5826ed890cb1f90c1b3d3edb45"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷68.txt",
+   "size": 24570,
+   "sha256": "61a59b6ef440fa18b356ed193d5b78813dd8202bf321289caaeda13e7d358634"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷69.txt",
+   "size": 21287,
+   "sha256": "4ffe18152f6b616f65f2e9bd6be6209005375bbf8cdb94bea24e14bfa5eebf8b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷7.txt",
+   "size": 22595,
+   "sha256": "472acf09a7ab58d9bc0d422c27a4d48fba75c9ff3659f2f9d23dbd8eca2ae5b0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷70.txt",
+   "size": 16595,
+   "sha256": "fc4a55d8b41624b0ccdbf8b2b48ef81d5937717fee8a61ad9bc84374c2694758"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷71.txt",
+   "size": 17288,
+   "sha256": "417c5ca6da4c2fe40fe4af5ff5b892d9169fbaa54f4e9ead0a08f29b66ad5b28"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷72.txt",
+   "size": 17160,
+   "sha256": "20a67910e2eff06ed951cdf9a19fce3e3a3ccf7ec4714eccdfef48749aca2362"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷73.txt",
+   "size": 16210,
+   "sha256": "cfb5a3d5c41316cb00c78740098caf75ceb3865405cac741a87ae0f587588217"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷74.txt",
+   "size": 19570,
+   "sha256": "927f63031435fe1ee6761567f237c824d35bc4eb69fe3cf69d8420c9c7fa086c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷75.txt",
+   "size": 34093,
+   "sha256": "391207ef723ccbe9528014ce4dc79f9e81ea5ce18ea1392effb21fccf5abe76d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷8.txt",
+   "size": 36050,
+   "sha256": "605b3ba7d1651d688ae199eebff11d5f30f906917529e7b83e1148579e4bdf36"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全三國文/卷9.txt",
+   "size": 18026,
+   "sha256": "cae0f62770a8a7ec4070516a0bcbb63d64b7d4f8fcb169713d92301f54346aa3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷一.txt",
+   "size": 32156,
+   "sha256": "25cd65124ad8039094ddc6b225c3f6558ea9fcbffa8b1f3bdb76c921411c12cd"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷七.txt",
+   "size": 31913,
+   "sha256": "e874484f5c188d079ff110325f4e815afd7ba80cda999e6a446ef8927c78a896"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷三.txt",
+   "size": 20687,
+   "sha256": "1ef61ee6a1f82654a4c6c290eec1257a1888a9f7c7cd3c3053ac07d5b9c6d073"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷九.txt",
+   "size": 22196,
+   "sha256": "137e88dd96ff0c248f7a8d4003c38ad5232b8efde27d37c4843c42d51f7caf0d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷二.txt",
+   "size": 23635,
+   "sha256": "03fcb4f0481b91ab4818d73fcd34315ada4a01ec52009e28df9144ea1b5f9611"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷五.txt",
+   "size": 27491,
+   "sha256": "95bb1e15cd758eb27dd4ce3e933106eaec033b16defcbdd04faea03f6fc2a3cd"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷八.txt",
+   "size": 35112,
+   "sha256": "a2976a31360e31abe0d81c4c95cac00a3436eb0f22af2c7bc668280a3fd3262f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷六.txt",
+   "size": 32227,
+   "sha256": "7d0195dc81baccd492288b091d3ba8d53ee000ec72e9948fd469135365c70ad9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷十.txt",
+   "size": 37138,
+   "sha256": "e899b00c1398084c0afa71c0f3d4b3c9c4c30690d35e5dc6c9f5c004369ec5fe"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷十一.txt",
+   "size": 23847,
+   "sha256": "e8d1715467d7f77f3801721732c0725d649e58c322d5452ade24a11136e102fb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷十三.txt",
+   "size": 30660,
+   "sha256": "c190b8a8a289feda01fc4dc3639eca3d4fbc80f0afc591d8c927229edce2bd14"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷十二.txt",
+   "size": 22859,
+   "sha256": "81662c69e0e08e4c363afc31403a9ab77a9b8fec6754687cf259e624a2d51de8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷十五.txt",
+   "size": 29152,
+   "sha256": "98e8d732ebe32e4111df0a5172a985b317bd69ab789587ba2f7af4ab10c279c8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷十六.txt",
+   "size": 25953,
+   "sha256": "eba6d1250c7cfb158f7daaf1aa57fbfd3c265c969e9a10e2fe64d479f8f93e61"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷十四.txt",
+   "size": 15101,
+   "sha256": "48378d3e17c4a322d19f8200c5d3c6a8669a9466f30541a9301d67b0041b5568"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全上古三代文/卷四.txt",
+   "size": 25712,
+   "sha256": "9b6d74475a7d595f211b177a882cf2e16bf444cc42812e4d0d63f441be2c7093"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全北齊文/卷一.txt",
+   "size": 26970,
+   "sha256": "22ab8607381e63f55178cf127c2dc9276d4ff40dde188cfcefa035b4a5ade1af"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全北齊文/卷七.txt",
+   "size": 18693,
+   "sha256": "52811d33cc1700d31abe267684684d7e07787ddfe7ecdbf89085d8a9567d66a6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全北齊文/卷三.txt",
+   "size": 25924,
+   "sha256": "3239ea3cfc896768601b37718bdfd20c21f7b76f3e3473c43679c2f6d3dc998b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全北齊文/卷九.txt",
+   "size": 18970,
+   "sha256": "34eb449896920ea57f5c1b9eb369d838ac876f88122a104e0c3ef392e3f8aaae"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全北齊文/卷二.txt",
+   "size": 30638,
+   "sha256": "57980a16ccfe0104d5a60113a500ad93521aa10ea171005a42ba7a359c80c5b5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全北齊文/卷五.txt",
+   "size": 23128,
+   "sha256": "bc0a80ba67a05baeeeea1f268d7720c28d3b3acb7f5e46c9ffb33f069f400543"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全北齊文/卷八.txt",
+   "size": 23293,
+   "sha256": "b894382bb0516c0415e08a6d0663179081c9d566c288b5bc7e2a37ccf39dd21c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全北齊文/卷六.txt",
+   "size": 27000,
+   "sha256": "fb9982ebecfccb866e64496843e3d5f7c28bf647cf78556394996f8240408bb3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全北齊文/卷十.txt",
+   "size": 16082,
+   "sha256": "835422795aea4ebd174f39c59902e11a08fdcebb8932c2e0bb5c8cffc098206b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全北齊文/卷四.txt",
+   "size": 29954,
+   "sha256": "4aa8bcd5e974f238ead171a41ee058658ca0d223177b644e0fdcf6aeff27afe1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷一.txt",
+   "size": 10733,
+   "sha256": "f55443c1e984da10bbd3e8318aba915adc2e25a41774d9b7f133752184c092e7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷七.txt",
+   "size": 20696,
+   "sha256": "ad6e81b18b99a68c9ebb17cb736bdc20bb51a4cab434f82466d72f3d29ecc88e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷三.txt",
+   "size": 15842,
+   "sha256": "06be00fba518a8d40aa07f0404c5a21290f60a787f4d0f958e93916a6f7faf38"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷三十.txt",
+   "size": 21219,
+   "sha256": "ffff3a5ec88666374858942e8f77c7c1ac8bbc2c6f90b3d8fa9fedc8ef996146"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷三十一.txt",
+   "size": 35354,
+   "sha256": "b9234a62e989ac351f2a0e1e2098ee867e83744ce6d40cfe7ae53687677216c7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷三十七.txt",
+   "size": 26673,
+   "sha256": "32f80b5ce07d4d7a8012331a7599d498a5e05d57b49fdbb08bce2fabcda86768"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷三十三.txt",
+   "size": 25925,
+   "sha256": "51b22db4f51938a75015c399bf5ee258d63976270c9262d0cba5595b636090bf"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷三十九.txt",
+   "size": 17278,
+   "sha256": "ee3263895692bb8ed065cb5b29fd88f05898328cd8d5c88425135fec745aef02"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷三十二.txt",
+   "size": 22254,
+   "sha256": "9dbcfc2352a4fe1f7e99ec0e7373cf1d43bc0dab21931daa40002b32d62ec0e5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷三十五.txt",
+   "size": 22664,
+   "sha256": "40c1e9ec85cabd72a3c268d38b8b3552d7e2551f2e8edeb335f132d68953d7d6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷三十八.txt",
+   "size": 23034,
+   "sha256": "4a2345d4e091e9b4065d29b0c3b5ce2731ac5954e4f7a0791206f4db09c0893e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷三十六.txt",
+   "size": 25447,
+   "sha256": "d28f5011dc248b2809497344f8c2a7e52fb320068c98f735d4a632b15f6c8326"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷三十四.txt",
+   "size": 18109,
+   "sha256": "85c0c69e481ae52fa0596cc3e1a79197540c32ee25b4d6d2bbc7effa8529a12e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷九.txt",
+   "size": 16508,
+   "sha256": "2597019dffaf9dc893246f830bb0681b39e8ce68edd7b1f6bb2faeaeeca0a549"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷二.txt",
+   "size": 19120,
+   "sha256": "36f9e504b9e9c296813a8eb01c68062f5a21ae5154399c563cdac77e1dbae043"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷二十.txt",
+   "size": 19342,
+   "sha256": "85a0f158c66569f8c89ddae6b3a6e06f0a848bf78ba9be08d0ea348ef0f187f0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷二十一.txt",
+   "size": 36956,
+   "sha256": "462684703441b50e4eb5a4c33642e9ddfa751f2514793e16c2a1a76c966bcbff"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷二十七.txt",
+   "size": 24463,
+   "sha256": "da2833e110f92c3a39715ff933e6c6b098dade59427dc3a92ada6ac96cfe5211"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷二十三.txt",
+   "size": 18032,
+   "sha256": "615c247f9d99d647976957abe5c119fc417e90f09ff155bc5fc4c31e4addc827"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷二十九.txt",
+   "size": 22442,
+   "sha256": "2c24a2a0b61bd5573e72283c0d62bc687f0d287aa09e9ce16cd3518805b3fbd6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷二十二.txt",
+   "size": 26465,
+   "sha256": "e0bdeaae32ffa0ebcbeebe3195e091cb87bb90f2f21adc0bca3aec76485ce9c3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷二十五.txt",
+   "size": 17734,
+   "sha256": "4d7b713d3aead8ce3dc4db84d38ac641558e95f8fecb97a923f018fca3de88ea"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷二十八.txt",
+   "size": 27649,
+   "sha256": "17b47ac161cc9c70bd5ef276462a549654bb8b1f544360b6c7942fded7bbcae0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷二十六.txt",
+   "size": 23507,
+   "sha256": "c9f4dd663310f783d50685472dcc24b394155bf7b57dc2ebd5bd49bc6805ed53"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷二十四.txt",
+   "size": 20437,
+   "sha256": "b1c606e0ae4bb892a9e472199cfbbf93f993059ae6eac09e7171f6524523fd8f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷五.txt",
+   "size": 22159,
+   "sha256": "d4cee56b40fda9558ba5a4336858ba864750684c290ac91123ff8d4cc0a15313"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷五十.txt",
+   "size": 17050,
+   "sha256": "8b3c97c6a0086d9ad72f31cc8889e005a4a99bd7345a9466654a665d10a5ca85"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷五十一.txt",
+   "size": 12025,
+   "sha256": "0fc79d886571f197f840f2780dac3a9efb26383845d22e4240b538738f206c91"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷五十七.txt",
+   "size": 22976,
+   "sha256": "256b27f3dc860c0c1ab802a6102e900c504cfb1a10b560616c09b27537f8615b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷五十三.txt",
+   "size": 18634,
+   "sha256": "b70203d154ada1e95e09faa2cc1ce192e652ea1e8fb49391d60397ca5bcbcd3c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷五十九.txt",
+   "size": 18973,
+   "sha256": "22a6fced0a1fe56fcc54777a423a02512001e53a20138d1469a79c0c45fc1b7e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷五十二.txt",
+   "size": 17347,
+   "sha256": "83e90e39b581eb8bffa38b085eaf17f2d0bdfc6fb81eb36099bd0e1f5ac6ccac"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷五十五.txt",
+   "size": 24876,
+   "sha256": "2ff381b10ae83e76cdc12bec3a6bfba9b8336631f820a3db95795f225d1e725e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷五十八.txt",
+   "size": 15120,
+   "sha256": "4c9fdf0c8b173b7e62c1506512fef86a6eddd74d7e11fab2b7a8d74a6307a060"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷五十六.txt",
+   "size": 26223,
+   "sha256": "6cb61968107a1e4ce5edda376468533271dab0a082e347c3dfdb66ea94a20cac"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷五十四.txt",
+   "size": 22100,
+   "sha256": "c069305f64d401fc29772c063ec206d203176251372b93ebaf1f6527d6b21394"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷八.txt",
+   "size": 20541,
+   "sha256": "ddccd44b21dc62f280bbd4642ab4e558c86f74ec18b3cd4d5ffc68b2c2eceb4d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷六.txt",
+   "size": 20977,
+   "sha256": "8396a2a47cf8c2b0245c7fdb83292b38e4c66b44b76cc98b3a1143e34d5f569a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷六十.txt",
+   "size": 25976,
+   "sha256": "b22f2f7c99bd6950d3b7777b6e5127090a4f890c8e82aadb4a30dca8629e7d04"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷六十一.txt",
+   "size": 21899,
+   "sha256": "1130cb1c144108a61db53fa7ed7aea30e48f1a2637d0872b54610c5743166f2f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷六十三.txt",
+   "size": 31851,
+   "sha256": "1b0d0c298f7b836e0bc5b0045cd3b7a5331570c22a1a8366a7918470d5fd1c7f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷六十二.txt",
+   "size": 27379,
+   "sha256": "0c10adc83dc65602531fc7d02c0051b990807e735e04f0a28176eaedf6935d62"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷六十四.txt",
+   "size": 25460,
+   "sha256": "8e4650120d93e6e29bb311422645288afa4aee5a015d460b77d5afaa68788836"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷十.txt",
+   "size": 17077,
+   "sha256": "1efd14b76dd677f8416b09f56baf8862273fa43ffde64d9615269bf178407b15"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷十一.txt",
+   "size": 23977,
+   "sha256": "e9edd14499d246a730c32a64688a1edce1bf85f7c7d85ae83e579e125f722f07"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷十七.txt",
+   "size": 17917,
+   "sha256": "b953e525f699c2a18b9af44f1d56a29b45f83201d998a68433bdf0d5f163058a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷十三.txt",
+   "size": 13949,
+   "sha256": "84205eaf7032dfbeadd3fbc5a8a5e9f6e6e316a1532627054c0affc37305db54"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷十九.txt",
+   "size": 26411,
+   "sha256": "3c4b50452945a03b1b90f2041dc5850eedd95a91e5e6b637b98da819f2fe0f64"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷十二.txt",
+   "size": 20354,
+   "sha256": "a4e877e59621ce64987ba1016fc7f8bd0165d6c11187aa34009b8598004de244"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷十五.txt",
+   "size": 26535,
+   "sha256": "3b79d92b6cb5c1403f720a6d40439f5b8ed2f9fbd84c99e88a9926ae0bb56da2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷十八.txt",
+   "size": 23542,
+   "sha256": "abfedb337f323e3e367dc11bc3a76697447f2d499f3cd09158fd6293ab8860d2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷十六.txt",
+   "size": 20837,
+   "sha256": "726849a637cbc108711b97a48257a7bc09c267926dc63b4b105631d4c238b55a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷十四.txt",
+   "size": 16780,
+   "sha256": "26ad6d51ab9b72e30f3740cb303ce11ed6a59e661246ee79d0c4b3dd563859e4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷四.txt",
+   "size": 17245,
+   "sha256": "167a96b25f9bcad04b08f2794beb1188b2cfa75d1ecbe75deac32c9e3321f7ea"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷四十.txt",
+   "size": 24800,
+   "sha256": "cd5efcd0307555fb62b4a95c65bb18d015e15e84c2dbd06d91cd39ed14f3f088"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷四十一.txt",
+   "size": 21161,
+   "sha256": "4b75ea0b7e676aa9b59e99fb02fd200b5b7aef33a9eba475d0f76c9c671473aa"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷四十七.txt",
+   "size": 18236,
+   "sha256": "ba7b1cfd3be55474e107eebd8a7790804c23b7b730b988fa9f46ae71e8d57a99"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷四十三.txt",
+   "size": 24924,
+   "sha256": "610e8902be5586dbc5eab5c119dff631006363f2096ed47a8e60c68aee1b000f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷四十九.txt",
+   "size": 19548,
+   "sha256": "ec83b77285c68358bf2fd1267b8b525d3e45b64b3b1fa038c379184ffec613db"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷四十二.txt",
+   "size": 18613,
+   "sha256": "08190a863d6d13ac1f5d8ffae1df72b83970a10833ec358c40391a9c993b12b1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷四十五.txt",
+   "size": 14368,
+   "sha256": "a20edb5000b1992e299d3cc9a7891495f4b3f30a924f1802b8dff596b3063ce9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷四十八.txt",
+   "size": 19202,
+   "sha256": "58eb12b860fe32a53ba872d9c4ca37a6a36030bb23ef6c9513c4fca45cd53ab6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷四十六.txt",
+   "size": 21105,
+   "sha256": "77bb157592220b8396f21480730eb1667c7c1dba07c84dc1785daf067e41d90a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全宋文/卷四十四.txt",
+   "size": 16016,
+   "sha256": "b276dedc5b3e50f42329116203648a56a4515da5afb24d6278e9a0eea92f35a5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷一.txt",
+   "size": 16966,
+   "sha256": "48b9a1d783a56411f82cf1d2a7ba9145cba445d12569e987811c351531737fb9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷七.txt",
+   "size": 22742,
+   "sha256": "1b2855d536d2fdb8bfe2425d22c0141454d9ea2f204f5a53f790e46a3880cfb8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷三.txt",
+   "size": 20629,
+   "sha256": "0609982e61b9c4eeea0f14c579ce88d3d8432bd0cd60cf583e2dc1fe9396d54c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷九.txt",
+   "size": 21042,
+   "sha256": "26b505ac9eef94dd371981ead64069bdcbb050eb1b97d11710b8372f601dd906"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷二.txt",
+   "size": 20079,
+   "sha256": "6ab2f85169498e6e68bb44abcaab9af43dbac65d594a602e24aedbf4f582ce50"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷二十.txt",
+   "size": 46100,
+   "sha256": "1f028453a1e4e95b2f33469dfe4c68d5ba0d2ce663293126412ecca38fbeb18d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷二十一.txt",
+   "size": 22179,
+   "sha256": "54fb18502f312c0ea5141546304877a63e7025ca01515b3c71d863abdb32cf9a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷二十三.txt",
+   "size": 43057,
+   "sha256": "7df599456606fb32271cbd7a5c43e14f5ed4cfceb6dbe9821395396a8a70372b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷二十二.txt",
+   "size": 15996,
+   "sha256": "7e9940f140bf39690f5634fd062a9ace395160fddbc4aab79c5add1994e8476b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷二十四.txt",
+   "size": 21621,
+   "sha256": "abed0bdc75da80b41487d44173c7b8356a441f948e74c7dbeb02666674c70398"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷五.txt",
+   "size": 17407,
+   "sha256": "71dbbe3d2d4cda499f05e2b54c50e2e34f6296f66e8e22e45ed60fe067b97562"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷八.txt",
+   "size": 22266,
+   "sha256": "38aab3d57164dffb689c407c9bb6f8e7ac6087c388ea48ac13fb1df6bb96cad6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷六.txt",
+   "size": 24765,
+   "sha256": "d7e1102adccc6fb3b14b56a76ed205b198892396b07822899d825561765c6735"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷十.txt",
+   "size": 20791,
+   "sha256": "b65a4c1a8d8e1be47b112e02bb49831d9752d516cb900069e49278d88329c787"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷十一.txt",
+   "size": 18780,
+   "sha256": "b736991ba9202c210ca939978f7848ae83051d6c7c55fcc35a787e70d86b78f4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷十七.txt",
+   "size": 17409,
+   "sha256": "cdb63c0a57f7f7bba5418a66250958cf602b0e59834f369543152c9ad468db55"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷十三.txt",
+   "size": 25875,
+   "sha256": "7264f8b291b7e952558e39e45be8d69987cf5f984df10b3d84e4bbaeb392bc54"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷十九.txt",
+   "size": 25022,
+   "sha256": "35b106a18183bc41ab90663722edf3c2db37c7e8a1200c14b2454e8cf3507c84"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷十二.txt",
+   "size": 19620,
+   "sha256": "5b2e01bea2a0afe1c89b50d5c54730a47268bd4ac94db5c77d53ec83123f2fca"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷十五.txt",
+   "size": 21090,
+   "sha256": "3a5482ceaff2776e887c644174a51e644c5e2fdd3d32ff711e5cbe69ad540883"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷十八.txt",
+   "size": 17448,
+   "sha256": "9651aea4cc08cb15c912b236a6db1e16f8022a97e9faec46666317bd10c3f58f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷十六.txt",
+   "size": 17235,
+   "sha256": "ebc792ae09418323fd106ecc1e2ce21a5a15e00fdadb85436c6aee3cb0d2d86d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷十四.txt",
+   "size": 17066,
+   "sha256": "c7c04f860f70b5c78f2443ff7fbf37c77064237128a27a374e088da7a7be6241"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後周文/卷四.txt",
+   "size": 16058,
+   "sha256": "a2fcf282c9e2343349d4c3cb6f7b752bcfba2ab2dd4d5157488141e09d9acf98"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷一.txt",
+   "size": 20454,
+   "sha256": "1dd16299152a8e5cfa42f76b1203280fd39e550286a1c1e6a40018ba020e8748"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷一百.txt",
+   "size": 24646,
+   "sha256": "98442650aa96dcf5b167e98f8e9e9374d0c4a41ee2a42cb346b911c210f561a2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷一百一.txt",
+   "size": 22971,
+   "sha256": "b1c967096ab731609486e6a5eaabc78fa23ac1ef20dd88f9feda6c129559b774"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷一百三.txt",
+   "size": 26208,
+   "sha256": "03e33ba92343cf306f96b071e77a30c7315e259444563d019d8f83544a47f931"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷一百二.txt",
+   "size": 21867,
+   "sha256": "50f92c175b7e2182b4c179d7be8bd899ac1924e147c870393927d2e8d992622b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷一百五.txt",
+   "size": 20699,
+   "sha256": "f37cf7b262be110a69ae61ef4c8532ec88c26d7ac46692de30ab2b07ae527bbd"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷一百六.txt",
+   "size": 32063,
+   "sha256": "0c70ac0911d2fc0261b2d47296b7f550a19449068e50dd784575bdde5cd0dbaa"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷一百四.txt",
+   "size": 21521,
+   "sha256": "07503940051cf2f70dbaaff0ab7daa7a120b547f2807c446b60eeb86e91faaf7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷七.txt",
+   "size": 21626,
+   "sha256": "da4f85fe674b85ef01208066e7a253029ec780cf1fe4c4a0825dfb6655031611"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷七十.txt",
+   "size": 22714,
+   "sha256": "b04e16f8a819b4c18f485ef97f7784878634a9cee3f3f5dcaee7ec5ea9932d43"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷七十一.txt",
+   "size": 21744,
+   "sha256": "7c30bc0afb41e2f4228a2d3116c31224b966924dc07eefa0195d82b7e5ddfb00"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷七十七.txt",
+   "size": 18443,
+   "sha256": "37fc1475019002809ac7a904c995008c707f68696595b67cec03db8c4a766983"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷七十三.txt",
+   "size": 17239,
+   "sha256": "98d919c410f196aebd0335315fc75510f7cfc5739fe2346ca712c41dd07212df"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷七十九.txt",
+   "size": 16522,
+   "sha256": "84e842050cff21d2f8242ece43ebc68639ac5719a82fc3b240696dc69c02d278"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷七十二.txt",
+   "size": 15650,
+   "sha256": "eba4c19f8d86bd8f0fea3c94f72360f6e571a05b56f398f3b8a0de7f3e1f33ad"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷七十五.txt",
+   "size": 20650,
+   "sha256": "5c2d64a06a3f64135bc4a0e7c6b7b67fd8b70bad684f452f6c1777f76cb6718e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷七十八.txt",
+   "size": 16648,
+   "sha256": "1533d99f499b6cb10561ac016da67dd783820956d0bc6359dae84a69b21503fa"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷七十六.txt",
+   "size": 18528,
+   "sha256": "6d20bfd4d14526e138f3ed4ef99a66a71bc76906a985a46845750da6a39f68cf"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷七十四.txt",
+   "size": 19707,
+   "sha256": "6401a71259de451a55bcb588ad32d712db7512128a4c0734694b461e0af66d35"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷三.txt",
+   "size": 20766,
+   "sha256": "a1401e0f666bfd7f9ff790e07d036a3f0e86758b9993f47b483bf59edb7ba715"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷三十.txt",
+   "size": 21718,
+   "sha256": "b011fbf6525bb7a9bcd0b6393a801a99e0287bf3dbc83c3049a0dc61ee8fa145"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷三十一.txt",
+   "size": 23621,
+   "sha256": "c96018465932d2a35ff90e493dcad1f34e568acd18a110df9af127bcb7ead21c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷三十七.txt",
+   "size": 22643,
+   "sha256": "b2c4ff4be676a0c45498e0b32d314b021ed6d1c2607eacf39f47a63ce574d9dc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷三十三.txt",
+   "size": 26740,
+   "sha256": "c13b4dd56253953b25f0c87e861a84c0e15dcaf3855bd0350761c2986dd23106"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷三十九.txt",
+   "size": 18498,
+   "sha256": "b0f95e81a1cc62ccbfb8dead52de2aab1f6ded714737f8c7bd780bdd67c1b7a9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷三十二.txt",
+   "size": 19883,
+   "sha256": "99bbd704ac829ad1f304977d119580b1dfcceaf63d72f3fd2964f2c6696ede9b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷三十五.txt",
+   "size": 19646,
+   "sha256": "7a646c5870496895ecc6e7ea42fe39daf2601bfbb7d817d4c49116313552970f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷三十八.txt",
+   "size": 19780,
+   "sha256": "fcf47f5594cf213b8335b4727f2c81094e622d33979ea12911c09fe5e1574c77"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷三十六.txt",
+   "size": 17873,
+   "sha256": "ac8beb3352c54ce45ede38a2792c29bd58895ccbc099c40c5ac120a8f878d75d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷三十四.txt",
+   "size": 46096,
+   "sha256": "0689edd505d20d04d436fc719566b36f94cf4202ebd559c131cdb57dda4c56b3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷九.txt",
+   "size": 28234,
+   "sha256": "2ae11816859bb69e80918bb4d16d9b0495dd672b2f53862a690c81d22ca2c949"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷九十.txt",
+   "size": 20290,
+   "sha256": "50e88bc8db46d81311ecf2aa1be3235c91636a6759d0e1fde645ca9a4bf0fac6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷九十一.txt",
+   "size": 14093,
+   "sha256": "b67f17eb0f55807727bf9b0b9a2279e1117d4fac3a1e680c108758ebb7ce9a95"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷九十七.txt",
+   "size": 20737,
+   "sha256": "5d6bcbf439cbbbbddbb137d11d61fa6083e2bea7200e17fd5082d76117038414"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷九十三.txt",
+   "size": 21753,
+   "sha256": "802a892ea8d2d5a0ab67b78a59de7d444b1e9156c414065ea863b42114bd9628"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷九十九.txt",
+   "size": 24511,
+   "sha256": "d6e1b03f41616946b0ecd6b9d4de3bff433f2379cfd87cc8862f0b96dd8897f2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷九十二.txt",
+   "size": 25210,
+   "sha256": "e4d29844e0c539b5cefa06743edf840276196d98fd059a42433fe7d733275e28"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷九十五.txt",
+   "size": 7616,
+   "sha256": "86d8d7b2ba56086419f82aa2421b5573c620e585536c8b34f55d9279bd35fed7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷九十八.txt",
+   "size": 23700,
+   "sha256": "35c89a8dd4d159530e4d43c6647239d38f770703e52bb91262f8fc199af7eaea"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷九十六.txt",
+   "size": 21548,
+   "sha256": "6880d2df48c5c4165f1e9fe4a09c9a8c373e239eabed734f23fcdbca6a8bec87"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷九十四.txt",
+   "size": 21494,
+   "sha256": "885608f1188b85c28a809463d4b3f2d00714e930f6b3c1bfadf6e555f5a90612"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷二.txt",
+   "size": 17602,
+   "sha256": "33dc04ac57c05adc7001b69b3e068bfd929d8adfae252f9f0d2454384a29fc32"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷二十.txt",
+   "size": 24692,
+   "sha256": "030d9f64d1bb1d43944e7d2c5b02fec09451e3be6c6c065d9494ecdd526c3e2d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷二十一.txt",
+   "size": 22692,
+   "sha256": "058e718a63fdb86dadbfebe04c28ef456a91817692a38888697624aeb59150b8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷二十七.txt",
+   "size": 28059,
+   "sha256": "a3669d6c841a4e5b916fb604b61a7bc0f6b81da5f4472b38be56b809cb624044"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷二十三.txt",
+   "size": 23082,
+   "sha256": "dca40b203a461afd707b3ae65688df733e289035deaf9e04e9070719ea9d8cb6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷二十九.txt",
+   "size": 17535,
+   "sha256": "ba28b652e6711a3238472d76239ad05dd15d2b3ba06cacc8a2691bd9172c54ad"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷二十二.txt",
+   "size": 21716,
+   "sha256": "2c4aa2701c11d80fd1641e56435e580b54d197934bc37c579b2d5e72697f9ac4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷二十五.txt",
+   "size": 16898,
+   "sha256": "09533d7911ee403a15f74dfc8940f02ec06a4644c7a9897744338e7afac0068c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷二十八.txt",
+   "size": 23533,
+   "sha256": "33e059bba999a4cb7d030428bc4fc88d5f1df7add7a64642f6d7827cfd61ffda"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷二十六.txt",
+   "size": 25668,
+   "sha256": "090b098de986014a24fe240265a4b7811eff6e09e794f809b8281233fe0f1734"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷二十四.txt",
+   "size": 24360,
+   "sha256": "87c2d108aa9d454a5e5b56281135aa155e77e8a1561dd281a41be6b7aa010ab5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷五.txt",
+   "size": 17206,
+   "sha256": "b59eaaf5bf0b0e24b0f166e07932d03e96617f8334b481b53a8446a280700b9e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷五十.txt",
+   "size": 23372,
+   "sha256": "1cc4b606f90791e1546391ff31b43b7fddcc90be77ab73546428bf8bc449c780"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷五十一.txt",
+   "size": 23867,
+   "sha256": "8f3195ff07908d86c0f92f03edd7f4122e6e69815a1a4cfcdf937e63370ed2a3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷五十七.txt",
+   "size": 22759,
+   "sha256": "e5adfb4da3cb6cd10907ccaa6da07af175ee417fda7a92fd7be9e3b8584272f6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷五十三.txt",
+   "size": 23118,
+   "sha256": "aa8a6d6f061aeac8aea7aae8be126aa7c3fb26050ae3384be832617204655565"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷五十九.txt",
+   "size": 15655,
+   "sha256": "4dcc9253c5839c18e55a052d0c0b658573435cc473ee8520de29ab45378ea75e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷五十二.txt",
+   "size": 25954,
+   "sha256": "da550c8e4369b4eb69dd5d9428929a2d3992362905f1b03c788a282d48ac43ee"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷五十五.txt",
+   "size": 20594,
+   "sha256": "88a68bccef68a5a0597b7ac6676f71879d1b719399562a280b4cde7da9aec4c3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷五十八.txt",
+   "size": 23337,
+   "sha256": "7b80185441224f3c9acd65b6a226a5b3613530cefadb5b83bbaa37671b375a87"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷五十六.txt",
+   "size": 15663,
+   "sha256": "8778b86254e317661cd47a712aae37cb69acf2cefad96cbd4e09b091ca816841"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷五十四.txt",
+   "size": 22295,
+   "sha256": "bc380c5184177d82c75f8a442640d87d447591d71d1e5e1996cd95baaf5233ce"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷八.txt",
+   "size": 16285,
+   "sha256": "cbb233adcf3cfd67ec3c8a9614230b9d6815664c98d3e6c37b5ab0e5d60cac0c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷八十.txt",
+   "size": 20163,
+   "sha256": "b9845607db1a9ea156b5b158a4a936dd64b2059751d337313a538cdf4855bc30"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷八十一.txt",
+   "size": 28255,
+   "sha256": "7da8b4b150bd8144d1f15afc661cfac9d8db53622cffa8f3a3c54c42f01f7945"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷八十七.txt",
+   "size": 22834,
+   "sha256": "b56e75a99504aa6cd29f50c880b54f77452ddc612742e374fd9a76064c244b60"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷八十三.txt",
+   "size": 24555,
+   "sha256": "a09b44ec9075d5d746038778ca2a594d2cd810c9caa6f64845a6774bb7e3b144"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷八十九.txt",
+   "size": 27261,
+   "sha256": "3bd7f90cdab68a5edc38f9d85ac3a58c01b8dd212e70392c1cd3d81a0501f4c4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷八十二.txt",
+   "size": 26475,
+   "sha256": "47ba4b5c8cc188af5cf2cedf79ce04615e8466bc69b8904027543781bab41668"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷八十五.txt",
+   "size": 21799,
+   "sha256": "4a23883e013de2ec25b7f93d57d6fcf7ec07a510868975e9613f6ccc524a2e54"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷八十八.txt",
+   "size": 18224,
+   "sha256": "5b582f4c94d90392b3eff4b6c614147447d5e03d3deab03aad3bd63b4943d4c6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷八十六.txt",
+   "size": 14257,
+   "sha256": "8e93196fda84533e85785826d9ffad7fad863e5b67f4791853080a5219d5fac4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷八十四.txt",
+   "size": 28167,
+   "sha256": "b85ddee8b81d3374a47a8df0ddf53f8e71b97119eede5f8242636492983bb590"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷六.txt",
+   "size": 27468,
+   "sha256": "87155d306de2c72f8b69e0644c12fb3d6a935b769300022899e402526be8b55d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷六十.txt",
+   "size": 22173,
+   "sha256": "5248e5b5294b4c975f960c3aa5f5612cf41efac00004afe3bf72d66f5c138382"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷六十一.txt",
+   "size": 26687,
+   "sha256": "30698a611ea55fda1b191c73534cd7eea74d7f58f1ee168f23f1a3f3b4cd7612"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷六十七.txt",
+   "size": 27838,
+   "sha256": "e4942f2049afd3f283d9de38b4c2fc58d829c7818ec95c56f8dabee484344474"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷六十三.txt",
+   "size": 17352,
+   "sha256": "203e128c2e37d5e26216a04f0032d55c731c8b68f2b8254ee0554c2f38cfc598"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷六十九.txt",
+   "size": 14844,
+   "sha256": "c5fe6340f36dabe0f398a0f96ab7c47e6c8c469b8816461001ef6d1a25cca37f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷六十二.txt",
+   "size": 19837,
+   "sha256": "669c7b18e796458b8d4baddecd9c94143e118e06d5bbfb2b246bd5987daf0311"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷六十五.txt",
+   "size": 18636,
+   "sha256": "d80fad413d9b833b501f081f0c63b8266e53f49802a61310b5468ccccf2ef7af"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷六十八.txt",
+   "size": 24476,
+   "sha256": "01f096f199e3da3da3082d74d67a9ad0a1fc8c9dc60f6ab1985ce99874e22d24"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷六十六.txt",
+   "size": 22017,
+   "sha256": "6bd027e1971cfe9d5639c97b21ff482ce027834625bea382c29f7b7ed0a2214d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷六十四.txt",
+   "size": 23580,
+   "sha256": "bcc40ebb1509bd08f81cfbb18b5b1f6837a6132cce99930a608a311c39a75f1c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷十.txt",
+   "size": 14562,
+   "sha256": "030e23073eb2be8fb29ad36cf7a26bf6c855b696d21e8a005f30d210cd8ee65a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷十一.txt",
+   "size": 15477,
+   "sha256": "d346a0173c3353eef6d28e996d110d733fda500541c50be3665d463496d1e38d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷十七.txt",
+   "size": 24105,
+   "sha256": "0e555a9e9171be5ea728d833ebfcd013f60c23da9e60849da210e3ea8938416a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷十三.txt",
+   "size": 22134,
+   "sha256": "b87ab624975c91867199fc634db19f4acc0de13231a772c321ce63ab2ab1c77c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷十九.txt",
+   "size": 24630,
+   "sha256": "59c80bbf859ca7d293c76b0fc6cf0abcda02534a6505e9bcf09ab63b86c239aa"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷十二.txt",
+   "size": 20367,
+   "sha256": "745fc90f03ec7e00a04c8ee8e6d8e855406905e29eed97c2bd342d6247210469"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷十五.txt",
+   "size": 30311,
+   "sha256": "f48637e08085531d7f1d021089144fdcbe4a10ddaa5eccd4e2782363cef13cae"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷十八.txt",
+   "size": 30555,
+   "sha256": "95627fa4fe02b2a453808dc622f2f7b3d5923d326e921ea7ba3da948f3f40c14"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷十六.txt",
+   "size": 20665,
+   "sha256": "2d6dd32935ce3ab0ac1289f179bae034160c1a2372794295224d7df60dd3d4d5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷十四.txt",
+   "size": 25618,
+   "sha256": "1411cbab098b026eca043a467c343d7d608c07b141cc4442533ed28aece8ad5e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷四.txt",
+   "size": 16770,
+   "sha256": "5ebc8edfecbe89adcb2b605a397083f860e1671e5e4a8b6569fa7d2566ae8801"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷四十.txt",
+   "size": 18003,
+   "sha256": "b7d59fd461dacd05c8b37633acb5e4f1483c4b810cb29dda26e526803d411867"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷四十一.txt",
+   "size": 8329,
+   "sha256": "21b5146cb775bea1ecd7e8614b007fc2f07c8ce38748d9c1f7bd524c21f3bf32"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷四十七.txt",
+   "size": 24938,
+   "sha256": "eabf97909452818c2ebe77c0a117479c3868c28e33c48e608b608e2a58ddc518"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷四十三.txt",
+   "size": 25004,
+   "sha256": "b1ae41bc547369688f3bff11bebf4c8d00d42f57e0efbb1f9ad74e276e18f608"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷四十九.txt",
+   "size": 22412,
+   "sha256": "b8eb423107d4951d049ecaf4ac25ab12ae01896f2d880d363f708edb6a8ec2f6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷四十二.txt",
+   "size": 24148,
+   "sha256": "d15f512cb6db85d15aa23e3db1fbb92b54a266ac23bd9613edafde20a2770449"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷四十五.txt",
+   "size": 19978,
+   "sha256": "5ec865b45af818fe953717d4d81425ba418a3852ea63ed5cb60a79bb650354c4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷四十八.txt",
+   "size": 26677,
+   "sha256": "5dd6f7a267570213bd3158b66923c8ade271941270647f74c5298a7478c99d7b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷四十六.txt",
+   "size": 31681,
+   "sha256": "d897224138f8162ee4580b5cd633ad2aed1a4f01940c2a1c08927ceab1cb7781"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後漢文/卷四十四.txt",
+   "size": 23331,
+   "sha256": "49208dd57b8905d887c07ec3915299a1c173c3f7c78709ee577a0be8496c84e3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷一.txt",
+   "size": 30092,
+   "sha256": "5d31f26c4cdf7d2709600104729c2e205e90d00f222c31fa4006988b903de6dc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷七.txt",
+   "size": 28237,
+   "sha256": "3c59f55d0ec653884f378dd24ac2878d4862af286f42726808663de68618810f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷三.txt",
+   "size": 17875,
+   "sha256": "9ec79f9bdf9d046ea8b6e01741aeb1a525dcac7132da1402c38048f0a8ce8df5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷三十.txt",
+   "size": 21298,
+   "sha256": "556bf607129aa825ed1fb1392a10a54e457df37c983fc5fd15673a3ef1589bcb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷三十一.txt",
+   "size": 18835,
+   "sha256": "275e8ca349adfec40d836832f6097edd5103466007f63e3f7ba464b6f216cb15"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷三十七.txt",
+   "size": 26717,
+   "sha256": "95b8477c98c65b9f941309cb5985f3fa2050701e20c7e94fc986408acb434dd5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷三十三.txt",
+   "size": 19643,
+   "sha256": "f9b3ba0c2c284e678d80e64a044c5e54ee33d404a8da2e74ef90f89d0a5b8ca0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷三十九.txt",
+   "size": 23244,
+   "sha256": "54f11a339fd5d148f3eb7dab7cc674524c32e54bb0edda49f6d0f64d5e538a22"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷三十二.txt",
+   "size": 19531,
+   "sha256": "bf967933d55eb8af20cba3de09f4c0af0f97eba08827ffd264d94540bfa19a97"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷三十五.txt",
+   "size": 15565,
+   "sha256": "dfdd48787db19414a28857f47c2e89b5bc0cd7ac11e95bf9dc911c97c968ed55"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷三十八.txt",
+   "size": 15038,
+   "sha256": "c64ddf8e4d2db74bb3d16c0e551f2101b19b72eb916a8711fa7ceb13ea432f16"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷三十六.txt",
+   "size": 18289,
+   "sha256": "ad99dae7428c242b97b1a1a6e0db7c57ec67f61cd49e6f532dbd9f78b8906b98"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷三十四.txt",
+   "size": 23016,
+   "sha256": "5178c0824bd52a1001d4bc022a28821f246d4bc6482a660dc3b5f407ae35eb5a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷九.txt",
+   "size": 16662,
+   "sha256": "3484b9751714e424dc38affe249bb1ce7b4c5f6cabd6843ad12cf3347f85db79"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷二.txt",
+   "size": 28085,
+   "sha256": "8be3071ec3efaf5c5d8ea58066e791865424634b568b90ac63ff5bd7bbc71be8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷二十.txt",
+   "size": 23055,
+   "sha256": "db9411284d2e835110baeedd07e7fbbe7dcc58fd081c8dbdeb11d1a7970d007b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷二十一.txt",
+   "size": 25492,
+   "sha256": "88f0a22fe80c6d032f5ba9b7d259c0acc534f962ae1172b7d9ffde94d0efbc1d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷二十七.txt",
+   "size": 19808,
+   "sha256": "db8cf409d26696220054a2135d931ad1b2732d2b11f78475d62cfc29de911a53"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷二十三.txt",
+   "size": 19474,
+   "sha256": "4647c4e6376c92489f2577e6ab6b8cbf1624f8da720462f0ec78b2dc5375f26d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷二十九.txt",
+   "size": 20452,
+   "sha256": "2525b3c41f1283e067bba13be83d021623d5d55a3b541cfb24812fdcd769b392"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷二十二.txt",
+   "size": 28988,
+   "sha256": "4afed63f2ce7b057519f7952092fb90d2f8fccfe6f710fe41cbe71d4c6c2568b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷二十五.txt",
+   "size": 18763,
+   "sha256": "46f440ea74d27bfe8b70777266d396309693ae1b0051cee9deb37949ff7cc087"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷二十八.txt",
+   "size": 23770,
+   "sha256": "3f121ba244ba45f318195e4b53870bf3d2ef0645f2abb37f12521adacf6584f6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷二十六.txt",
+   "size": 22577,
+   "sha256": "5e48e79641f864d63cc345837a6ef8047b97e7da33cd9754337ef20df732f777"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷二十四.txt",
+   "size": 23045,
+   "sha256": "39b30d5526821179cbd0bbabc25d9d84de791838c977967fa249e26c5d4fd2cc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷五.txt",
+   "size": 22880,
+   "sha256": "373e17dc7f71c8fb8e8bd5702ea2e37fecdb05ba3329b3294c6cc6ee3b21ecea"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷五十.txt",
+   "size": 16773,
+   "sha256": "b46bafd96089919443ffe2998ea43b9304f470aed4d4a52119d9aaf78d8df206"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷五十一.txt",
+   "size": 31015,
+   "sha256": "7138fe27eab9f0ae3b10b13c34d4c96df6350695d79e938c88063ebfd0de31d4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷五十七.txt",
+   "size": 17321,
+   "sha256": "1514ad8b2015feec382f469085b070ffbc84c513fa9e41503fd62d280058fbc5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷五十三.txt",
+   "size": 20730,
+   "sha256": "5aa17bd9fa62f27bf7d434843d74d11bd060664404aa4271427bbc6dcab16913"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷五十九.txt",
+   "size": 30788,
+   "sha256": "f050b11de816364433204e2676c40b3cf3257222d7b559c49abc20dbf044557b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷五十二.txt",
+   "size": 19394,
+   "sha256": "cb79b555150d3b65efb1bac00768e10ff6bfc17f63fe3522a003e221a78abeb9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷五十五.txt",
+   "size": 28047,
+   "sha256": "a93612607cabfd1e7c2add588358e170a315c67eb87d4f30bdb57b655e612e84"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷五十八.txt",
+   "size": 34025,
+   "sha256": "3aff4d8aa07d2cd12f7bf6082d7c256d0360ecdddd023bafdbc3f6dc3b776b05"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷五十六.txt",
+   "size": 16484,
+   "sha256": "772814afeb98afcdaef603b803bb1e08b35673f7ce57e1d9702cd1780bf401f8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷五十四.txt",
+   "size": 20928,
+   "sha256": "a583c81458b9d25edc4e2b6866c2a17fe5e3fb76d9645e48e103aca19bce2af5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷八.txt",
+   "size": 18960,
+   "sha256": "28de6cbe52b98172d3d4a1c209f74caabef46991b49fd4fb4887a92561d4fc32"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷六.txt",
+   "size": 20844,
+   "sha256": "6d74db4f2c7b502c1311072e6e08c2afc8f2c05840e62b1ca4b03e484556fb0c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷六十.txt",
+   "size": 20226,
+   "sha256": "a13435190d0d96c40e5afb147b970d7d3efd329482ecca67764922c558357cea"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷十.txt",
+   "size": 16475,
+   "sha256": "ec243cc77cd29767ec8c79e10bb4f553d9f3ea1c4c9e6099463872b2c23e3791"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷十一.txt",
+   "size": 27491,
+   "sha256": "4dc87f6211dbaf379711904399ce77ecf3863012c9754783bff701b2fef2fcd5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷十七.txt",
+   "size": 26666,
+   "sha256": "2af235c81de65ab4d715b5647ad3b8a41964cfbdd482cce080b37d78341b3e57"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷十三.txt",
+   "size": 15073,
+   "sha256": "e4f937d1d8d86d2750850713b0b6a6729950cdd23f743628fb75b9da5a29ecb2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷十九.txt",
+   "size": 16814,
+   "sha256": "07ba926afb1bfd219134374a70a3c0e00271cf70e6faa51a60da04899fd3723d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷十二.txt",
+   "size": 14220,
+   "sha256": "8e99de4c5742bfb722349bc86f9fc3c2ab94cf9c100ea82d6d51c068aa50e267"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷十五.txt",
+   "size": 17165,
+   "sha256": "0e5c1ad09fe7e679c684b2b0a29c0b91a00431b17fab5ec6248b9bcc574621fa"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷十八.txt",
+   "size": 13990,
+   "sha256": "f0c6d4360800cc5e60751e67ccb74233d14eeb744a7fcc1ba1c40ac4b483264e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷十六.txt",
+   "size": 16565,
+   "sha256": "ae5a7a84acbeeeae52300c8485fd748d28e206cab4ae5e8e4bed7a8c4ac19da6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷十四.txt",
+   "size": 13685,
+   "sha256": "63b00f2dd4ab4a95b03b16f9db3bcb159f20bc6df8322c4970728f148d6db2b2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷四.txt",
+   "size": 21786,
+   "sha256": "fe2c86bcbc48840d1d9d0f691498cf16c38a49fbccd64d2bcd23df7de0035aca"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷四十.txt",
+   "size": 21621,
+   "sha256": "3fa1e6f28335d27c572e1f3d3286bc320690fdfd988dec7402ba6a3c98fbe33f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷四十一.txt",
+   "size": 20044,
+   "sha256": "2c4ef5aef931791e32230382743f48b48efb2ab7eff2e3b786cec8a0a4ae3a32"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷四十七.txt",
+   "size": 22698,
+   "sha256": "02c79432f7dfd93c36a17e0b481b5fa2118d911eb37459ed9d61e01f6a8638fb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷四十三.txt",
+   "size": 12446,
+   "sha256": "9184fb6af06859e38669f4d441c7fb8dd3abde0dcddbd967ea57ab92f14aa763"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷四十九.txt",
+   "size": 17264,
+   "sha256": "a62622b670c34a1bfa752a139911790b87e7018cf0e9a3fbfd9a5a3a5fa12681"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷四十二.txt",
+   "size": 21276,
+   "sha256": "36d5943d39b446ed36bd9ddc054661471fd842912d1a0b3380e41b0ea65dc406"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷四十五.txt",
+   "size": 17949,
+   "sha256": "61403c4b72f44b6eec13e4865e2d5b8b93d5dc9d64c32e138d3b0bd52ff3c84e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷四十八.txt",
+   "size": 20611,
+   "sha256": "22bb510fb0d7253ce210aabdf0d8274a17ae8baef56cfc13d774e1f54fc66dc9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷四十六.txt",
+   "size": 20145,
+   "sha256": "0cb236215e708089e53b4835ba37528bad81afd2901abeab513b1748bfdb8877"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全後魏文/卷四十四.txt",
+   "size": 17741,
+   "sha256": "b5053b8ab70f660b04528278766349ba823c7ac32553cb9d1bef1cde791f5601"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一.txt",
+   "size": 12455,
+   "sha256": "51fec7b629a552c09b56d441c8798fca07f75ee03218103761b00e890d137714"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百.txt",
+   "size": 19265,
+   "sha256": "a7e5545f003da60b7262897c49afc01ca1d2a861c61405c6b6ea6bf9ade33c2a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百一.txt",
+   "size": 20397,
+   "sha256": "066e23a259528d9db0b639026ffa2e10771a47445973f8e9a95daf34c894ac1b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百七.txt",
+   "size": 22671,
+   "sha256": "72ef10facde13529736d52e59b6ea32094054e3d1ce98ccaa7f63b62dab45d65"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百三.txt",
+   "size": 25472,
+   "sha256": "cdc001bfd8d0d68db91d47e75cc092dcbbdd9111e0c1dc6e6173999309fd7d4d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百三十.txt",
+   "size": 19022,
+   "sha256": "3295affeb9ffb75c5850af8c852bc4abff82bf4a426dc21ba737388d55f4ef8b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百三十一.txt",
+   "size": 27774,
+   "sha256": "d1f8605d8a029f7effbc8064e18dfe401d1b4e6251359a73d31eb8a2b0479e9f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百三十七.txt",
+   "size": 21882,
+   "sha256": "45e966afd7ce800da261a6a1ecb7147761633757d8faf9c3e486fa4942217978"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百三十三.txt",
+   "size": 24276,
+   "sha256": "cf8e317fbb3dc89f7fd247eca9ba8f82d95b404049f13d8da744b06c18ef8bf5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百三十九.txt",
+   "size": 12395,
+   "sha256": "e3b32d9920da3e3deda66ca95499ffa18ed81c63f682518fbe982b1ec415df82"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百三十二.txt",
+   "size": 19998,
+   "sha256": "7ebcd58c7cce291cfc814eb64275624557872290e20f68320685b82a920ccf76"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百三十五.txt",
+   "size": 25019,
+   "sha256": "d8f2b7aab12de44d3ae3b347adf51c107637a5aef3a6decd5467df742f2a524b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百三十八.txt",
+   "size": 24443,
+   "sha256": "3239307aa90fb8c724bbddf9d581c87ce1790f4827fc41e0bbff0ffb1f7a916a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百三十六.txt",
+   "size": 25732,
+   "sha256": "9ec77c338ecd010923f376f5cfe9ff88818efaaa88e55af7654080a7c823f8f0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百三十四.txt",
+   "size": 22339,
+   "sha256": "b991cebac9fa13d12d214fee483568c18b39b3585c7fed17b2493819688a52e0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百九.txt",
+   "size": 21972,
+   "sha256": "abe9437fa424738022c40aefdc22e4772b6cb822c307207b833225c0b640eb18"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百二.txt",
+   "size": 22769,
+   "sha256": "4918ac5f4d2b8fd2be16a627baec13b43210839223f8153f71a58c8042c70312"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百二十.txt",
+   "size": 22419,
+   "sha256": "8e25f04fac2791c848600412236bb0b6129ffc7e81ebc519d9ab4fc5b63a60d6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百二十一.txt",
+   "size": 18728,
+   "sha256": "c2e7fe18206c2efbb9e37c5354ce97ba5d4c7f4178b1a9dadbbbe5d2d5de8a8f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百二十七.txt",
+   "size": 24182,
+   "sha256": "b985b441cdffad0887f7f0ec96842466e33a4dae51f061adc41117ec215b1f91"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百二十三.txt",
+   "size": 22620,
+   "sha256": "7721c1a99c589f4253ec3042fb12a04255604e8bfef5ac700346d9bc14e6e584"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百二十九.txt",
+   "size": 18475,
+   "sha256": "253d67b86638be31abbbd7fc0019a42709f75562bf4edd2355e0f510c874987e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百二十二.txt",
+   "size": 20793,
+   "sha256": "ca6e5e2ea354c7a1e20c308a42fb8a1207b2c801812a42b158ae5a8d35ec0eee"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百二十五.txt",
+   "size": 24706,
+   "sha256": "a9992998d57d9dc63ea2fdcb175d22d06658b1f153fddf7e8e82b790c59dccb0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百二十八.txt",
+   "size": 20799,
+   "sha256": "24252604fdd3e73438df4dfc6b49da5c5779f926f34080497a61aed8d3568d57"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百二十六.txt",
+   "size": 22700,
+   "sha256": "cf338e682e7cbec43e4e66a8bb89a2dbf3f0c7a7b8c485a2a1a24ea448c3f80a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百二十四.txt",
+   "size": 16746,
+   "sha256": "f9ee897b30db32450c3ad876cd448a0294365fd887a5a55b1d139df7ee696599"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百五.txt",
+   "size": 26581,
+   "sha256": "76f0b2ff53c1b96da212d36e505c0b920fc45154613ded434ea68e4a57e6a989"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百五十.txt",
+   "size": 20246,
+   "sha256": "a458b2fdc932fde4a65118787c57c2476cb335aee7373be1e8cd94787895b16a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百五十一.txt",
+   "size": 14983,
+   "sha256": "7da10e6b00a2338ba5d23b1dbb284fa55db013ac1dfe0569be4aa5a9e0025b84"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百五十七.txt",
+   "size": 30330,
+   "sha256": "58a3bfaaff40c26274555c2c6e4a19b811841e2b45c0e25ee543fedb247d1ef4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百五十三.txt",
+   "size": 31514,
+   "sha256": "83a2ec215b7bc0a3846d582503af3b4c0896135008f496aa97ac06c45f1ad996"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百五十九.txt",
+   "size": 16288,
+   "sha256": "e7575447e76393fcb96004b567f5f1c94376cbb66290ae14eb9fa90d517b7d04"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百五十二.txt",
+   "size": 28002,
+   "sha256": "522e66fb7ffede337b51fde2ce60a765c9174de7f8896622e505164a39108a8b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百五十五.txt",
+   "size": 17443,
+   "sha256": "d12f1d8522e0ae6268f4f9b054f30d43a244e2e554fdee251e262bc4bbb5f3a2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百五十八.txt",
+   "size": 40027,
+   "sha256": "a38abb94d967fa36b29709d72237e95d39f6233ec9157f86571f72c5e499a136"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百五十六.txt",
+   "size": 14873,
+   "sha256": "cd9d6c9ae1129f34e75b92cc9bdb6abc9efad5edef577bee907ed88f4da303d8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百五十四.txt",
+   "size": 19394,
+   "sha256": "f95ffd5adc0f2c4c7dc944241ffeba22440998a79bf5be8dd906deed55a8efe2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百八.txt",
+   "size": 24935,
+   "sha256": "217d5e368e9960c0eb2a8caeb56dce7ee7ec330fd09cd891fd2bd838bb898d0d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百六.txt",
+   "size": 24778,
+   "sha256": "aec0663dba0d9bfc81ded43953e83e3997bec27cae7d43f02c46cc145197ccaf"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百六十.txt",
+   "size": 21552,
+   "sha256": "f93d709cedba315880c912a510942744692bc2a31b4c2803489853967fbf43a1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百六十一.txt",
+   "size": 26084,
+   "sha256": "67c200b0ecf6b2318ba310c332a21ebb1392a5f60200e54fa71447e63b7edf2f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百六十七.txt",
+   "size": 24354,
+   "sha256": "ed4a73ae060dab0cde23e43bd36d8b7255d1a9454bd32bf099f2a26019e821c9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百六十三.txt",
+   "size": 24905,
+   "sha256": "888012c87abc2a1d83c739952bcccf7a34f8b085adc178049298123819682a6d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百六十二.txt",
+   "size": 35309,
+   "sha256": "0fc69892eb353ec78d4cea7960747057489be82605952bcd08ce7a992d32df91"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百六十五.txt",
+   "size": 43371,
+   "sha256": "4fa6d55183e2f82c329c2bea4edcb114e6bb143dcac5a5e864f502e5127230fd"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百六十六.txt",
+   "size": 23501,
+   "sha256": "7d9f750bf9344184f6f5481216fabf2442be91c0120205d9b3e9716568704806"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百六十四.txt",
+   "size": 28760,
+   "sha256": "d59c35877116a25aee67e02c4a952ea0ad6e2ebc07cd980c752dc086b92b5436"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百十.txt",
+   "size": 17602,
+   "sha256": "713bfffa63f225cda94eb9f6bdd65e35dae57e5866bbe87ecfd189fd3c49576a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百十一.txt",
+   "size": 19324,
+   "sha256": "6e5fd862d79f24ee8a2f82b3ca70bd0d2ec7794dc6f6eeb94c1470223b4dbe78"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百十七.txt",
+   "size": 37072,
+   "sha256": "5c26c24c499320f6e05dfff9498cbe435a2ce041956e7c95961ed8d5719e8015"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百十三.txt",
+   "size": 20467,
+   "sha256": "69d1442d08c9f4951fd31c3e66b17fc2db781162169cc2c6df40571545a90857"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百十九.txt",
+   "size": 23843,
+   "sha256": "5243224afde3dabf473a0bcd141042a40b9a21cc3bc56649543806a01412313e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百十二.txt",
+   "size": 20132,
+   "sha256": "bee706b8bf54891e706b6e842c5e49346b5242ad65348e13d714b8f08c87beb0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百十五.txt",
+   "size": 24092,
+   "sha256": "d22f69469de03b098d417130fad11d76c36bc87cc76beb1c38561156111f78c8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百十八.txt",
+   "size": 21086,
+   "sha256": "dcc0a6930d98a85a89196e269ea4f8b7bafd105a1822ee27c634fbe4b3d0ae55"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百十六.txt",
+   "size": 20622,
+   "sha256": "11cfd4c9a02842b063055e14a7d4a7802796969e53a056d404c3205f0a8d2942"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百十四.txt",
+   "size": 28092,
+   "sha256": "bd37fb4cf80fc527c3cafcad73f3835b51758f1bac77c0025a9cb5b0cac1585a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百四.txt",
+   "size": 22863,
+   "sha256": "9cdfad175390eff0147bd12e1daf01e9a23577795bd298da7ac4e2287ddb6de8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百四十.txt",
+   "size": 19011,
+   "sha256": "0f4671ade6f2c08de39ebb175a076085ac00ff13d9ba99e1fe7602b6a02efd53"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百四十一.txt",
+   "size": 15876,
+   "sha256": "b539b7f33e4ec38e2d86457a274a2ee40bda9a5bed2f8bc463c1b380733180d9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百四十七.txt",
+   "size": 14635,
+   "sha256": "590f568bdf1812036e0bb2de2e739a9b05b14cac4916d3e47807ba4a5b500460"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百四十三.txt",
+   "size": 19244,
+   "sha256": "a57a8a3ded4cf13ff1f2b6d554eb4beda6e81090297288ae7037897b3c07bb5e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百四十九.txt",
+   "size": 29763,
+   "sha256": "69d78e615883f21f2d9fefdfc140514d49017cc733d4c08ab12b5b03abd0f469"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百四十二.txt",
+   "size": 17829,
+   "sha256": "16054cf79790e1558b7d4f5254d19b6319a2d9f46bdf307ed1a28a085d719392"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百四十五.txt",
+   "size": 27512,
+   "sha256": "cb69d0b7e4a39d45f499fba969d800381f4a20ec699ab611c1737535eff176fb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百四十八.txt",
+   "size": 19952,
+   "sha256": "849147ffa2208f2cc71f0e236d239300da866eaddee6a53dd4da0b3cd1d59176"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百四十六.txt",
+   "size": 31820,
+   "sha256": "5998f071e2163e9989c99a7f4108670430f6b1ffd51e14eb9d617e0c6496142d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷一百四十四.txt",
+   "size": 25409,
+   "sha256": "6f684a4c5fd602a3e5472dcc614b7eee5b04b7d15e09fed4e1ec6bb90712b362"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷七.txt",
+   "size": 21776,
+   "sha256": "b7049001e28fce41965f3b1184b359f2506e8daa924b93c8a3a2215a4d443098"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷七十.txt",
+   "size": 29273,
+   "sha256": "c0c1a3a02a6636ecbaabd895595680f5a6be51c3aff51217273c32e07dd131e4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷七十一.txt",
+   "size": 24282,
+   "sha256": "7a0637fbb79395d2c69f5de18b100d2794162e4ed987ecf9bf4c491663ed4767"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷七十七.txt",
+   "size": 18127,
+   "sha256": "4e598dc48df5b5d50dedb9c42f3f63859047659cfd7b361e4ace15c7c8b56377"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷七十三.txt",
+   "size": 15949,
+   "sha256": "245f5ed007842f6429d9be431016943c24f9b42276570683a57859b834ee0480"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷七十九.txt",
+   "size": 21376,
+   "sha256": "574c748488055037f7cda9c25929bec59df25f7f338b5ad54eadb03e57237644"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷七十二.txt",
+   "size": 15397,
+   "sha256": "14b3b1cfb51bd60fb9e00587ad0da20f73abeabca1c8329f5a182b9af6f8f805"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷七十五.txt",
+   "size": 20349,
+   "sha256": "08338eadb11879beeab20d2f85d1799ea10b89649ecc8652d44792af2b6c7071"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷七十八.txt",
+   "size": 22986,
+   "sha256": "27ae3cb582ae248b785fb08673a27e158ce3a9bb5cd112f5c6c7c5813ebeeaaa"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷七十六.txt",
+   "size": 22436,
+   "sha256": "473f19e622f993857fe1e1bd40eeebd34c54123c75e0858c3241d27f2c479fb2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷七十四.txt",
+   "size": 18500,
+   "sha256": "43cc1ca68137624390ff7d0544f3f77d0f818e608cc17b18600272ff0337608c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷三.txt",
+   "size": 19533,
+   "sha256": "6a5d2e2edcb78008d25f7af8427cca840bca343b4fe0c0b27da228fa4c053051"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷三十.txt",
+   "size": 22130,
+   "sha256": "7152e5e7fb3d6f453626b3f10834b177b59c8782dc1f54c5973a32c1dbbf6762"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷三十一.txt",
+   "size": 25946,
+   "sha256": "470e21bcb7ebeeda0093a546dccc3cdfda682c56d0777639e9305b42abda85aa"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷三十七.txt",
+   "size": 21743,
+   "sha256": "900f94a168c31ec2b566ac25b6ef7e4f46b508cbcd29c43869d49bc30ee4bfef"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷三十三.txt",
+   "size": 31072,
+   "sha256": "a78271b84ef8df1483c2ce63cb4026a425e9efad0187d8bd498151f1822a83a6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷三十九.txt",
+   "size": 20471,
+   "sha256": "32c003f97bd6383565985f0c82cca53b63016efd0fee0c8b2e5545c2de818211"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷三十二.txt",
+   "size": 18172,
+   "sha256": "c7ce5d2a7e785c6775eebc13a0961abaec08cc69bbc55a4bc77808d0284d367a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷三十五.txt",
+   "size": 24405,
+   "sha256": "0c65db39121f64fa784a53af81961c5876e796ab10429027b8b5fd78aa0c02b5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷三十八.txt",
+   "size": 21386,
+   "sha256": "c84f8ce65081901097dc8f8e122e375c0f45edd452215ed93fba38f08eed3257"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷三十六.txt",
+   "size": 22812,
+   "sha256": "7fee9466940674796d2e503e03de27de144c31759116daaaf174d18c98c5db75"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷三十四.txt",
+   "size": 25729,
+   "sha256": "ab8afb1ce67e56c70f0d86ec28ce26a070db9e8dedea32ed3cf1d67ec3fa42d8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷九.txt",
+   "size": 13350,
+   "sha256": "408af4c49f9fadf8dc0892a06b4c2e0753b0267ba72819decc135ba6ae763ff9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷九十.txt",
+   "size": 20535,
+   "sha256": "948b5762f565bca7af7874b6188f5740d1d34fc2bd89f0dcfe8c02c0792c83f6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷九十一.txt",
+   "size": 18718,
+   "sha256": "6411d85fc142f2f9206c8bdc156541412e2cbd1d2efea56d3e8eb17b5f600ab3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷九十七.txt",
+   "size": 22443,
+   "sha256": "d29dda95d86def294f1f4576c70f831f32bcaab12a476f9d221cd7a1db76d488"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷九十三.txt",
+   "size": 16599,
+   "sha256": "d54e19d65da02f991fd46ef75cd75c4234c70e8d668cba8a4f414495037bd2c3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷九十九.txt",
+   "size": 24791,
+   "sha256": "3ef0879378d7c21c07632eb5eccc05d70f6593cbd2402eda1194960bdcee3eb9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷九十二.txt",
+   "size": 22935,
+   "sha256": "953f5d6dc0d361af8c98df1f03461bbba691c6a645925794fb35622eb0d3ba28"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷九十五.txt",
+   "size": 19081,
+   "sha256": "bc3d9b367aa148daacceb954c43f0e770882dd46b7d30604655a0c17e21a5911"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷九十八.txt",
+   "size": 23296,
+   "sha256": "65e8bbbb6d623273707d3c66e2e72a060108a9f54690d27d777d996f8a71f0dc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷九十六.txt",
+   "size": 20408,
+   "sha256": "8ca48212b8ca419d992e4f74bf82c8d8bcfd5c981e414dd3d117319de94e167b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷九十四.txt",
+   "size": 16581,
+   "sha256": "7a24adfdbf1ff51ae159cfe91490b6860a4a979a6eedebd68743707fa1724c4b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷二.txt",
+   "size": 24142,
+   "sha256": "458959f7c07bce35eb0ba9faa86e4a93e6da84f1f03bbd7ebd5f5219e4db7aad"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷二十.txt",
+   "size": 24965,
+   "sha256": "8a1358eb6ef28682bc7264955010fadf7ac2634a5fd55698230267759137ad2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷二十一.txt",
+   "size": 23946,
+   "sha256": "fcb3c1229bfce46a36bd5608385c1b2e49205ce42d2df8359f77ad04fe42f103"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷二十七.txt",
+   "size": 21842,
+   "sha256": "a5f56074714253060105dcc9e84adf8a6393efab0033deff5db96aad4fbe0e97"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷二十三.txt",
+   "size": 22874,
+   "sha256": "58bfb7baafd57f6c0610fd901372ce7f33dd8cfc3fac339a21afea1bdd87cbb2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷二十九.txt",
+   "size": 16064,
+   "sha256": "6c6f6a61b35d307d051a59f9af456a7b62fa559a0b3e85c13b7156d50bf77c85"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷二十二.txt",
+   "size": 26184,
+   "sha256": "9585b3a306ce07c7d98552fc2658862c43700b3c3fe7a216336674442e58beb8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷二十五.txt",
+   "size": 22735,
+   "sha256": "51cd9b8bd30e23a985e19e0fb6e587ea57dd682da671f202e0a51dab34e3ab3d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷二十八.txt",
+   "size": 13805,
+   "sha256": "4fd7c7de1b76f2fad10ea37fa83707f0008e4ca8be9d414950ad50de9bd1b75d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷二十六.txt",
+   "size": 24615,
+   "sha256": "ab639cd56ea58d90f4515b2a481c0732b8d19d0a4e42d8d1b877c58b216657f7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷二十四.txt",
+   "size": 22059,
+   "sha256": "b71e97560782ea04bf2148a1c2a0e0a952b30bbeba3561ff0b11721b6f9b9547"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷五.txt",
+   "size": 15390,
+   "sha256": "0c454deb6ce52039af68c03fda206006c92ff2c04e72fa3d7dd07a229c6efcc3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷五十.txt",
+   "size": 32449,
+   "sha256": "b9bf82b56592bddd19bfa272066bbf1f0bf4095c1b3379f3aac066b59d9f1066"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷五十一.txt",
+   "size": 23917,
+   "sha256": "fe585f2a7d6ee201a264603afb1e5c27325a9ba2a24d81d31d6e772e3ba2bb8f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷五十七.txt",
+   "size": 17406,
+   "sha256": "eaeaa2d10075093d757116d292e306aa1b822af0759c9b8ed231767cd8eba50f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷五十三.txt",
+   "size": 22070,
+   "sha256": "0243188a42eed2abc75ddb3c9208a2a514dec9f2b1c8e4c665b450917dfcd261"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷五十九.txt",
+   "size": 22262,
+   "sha256": "e52697b6968b144fa4b5396bc12a9295499d6bc49c50112254050ab7545dae5e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷五十二.txt",
+   "size": 26738,
+   "sha256": "cf48eff96416bab07d4e0c93f4ba80ed771586520a2a97f8a05f95f707832952"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷五十五.txt",
+   "size": 32854,
+   "sha256": "8e9c24ae284d0f567d94c327f8043a20b9b4014053353c5cb202ef6c155f0127"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷五十八.txt",
+   "size": 21488,
+   "sha256": "89355bf678847f0f82f115ddc99ebb80edb59d4ed7a1ac2dae1c9a421b612250"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷五十六.txt",
+   "size": 12872,
+   "sha256": "6518d25bd31080e7ce87d68c595602b743342f2f896ddc8469416c55db041d56"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷五十四.txt",
+   "size": 16292,
+   "sha256": "59d49b085f0b6097ecbec1bfdaa9324b99f5278a70586e44394af57a150c94cf"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷八.txt",
+   "size": 23342,
+   "sha256": "4aca95764ef33833adadd45bcfe26585922546c57b3508a277bcab4c15057161"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷八十.txt",
+   "size": 21944,
+   "sha256": "9854b705502ec10325f87f17e0a57a61a75eaef877c21e2217bb1cdb80dda209"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷八十一.txt",
+   "size": 21685,
+   "sha256": "63b38343b049a5b6c9d743c46ffe6102fd49d9336ff778d582e4de5ea7967b2d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷八十七.txt",
+   "size": 18780,
+   "sha256": "d5bbc6fc1eaaa0cf71c1c413fc8be8035dccea77f4262c54dc51a3057ce34423"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷八十三.txt",
+   "size": 21058,
+   "sha256": "0da93aad50afb4853c7a2c4007f91c79c7a52b5c4da3876ac40a61d62d820ca2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷八十九.txt",
+   "size": 22237,
+   "sha256": "7e429751f492cdf17e36172012d039d98eacf9a16b09cc57c1adcb39e2f8200c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷八十二.txt",
+   "size": 25031,
+   "sha256": "15c9b4727c2d6b3e02b58eecf2a6cdf5896d4ebb455d9c09c11a243e26a83b0e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷八十五.txt",
+   "size": 26703,
+   "sha256": "4d7dce055199b674f8a2c31ac985857a73ace25b6832b092f10b8d235e884bf0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷八十八.txt",
+   "size": 29103,
+   "sha256": "6cfe734be5f25c16643ccc8128cb69a3b8aadbfcbff018b29c4a678dfd7869fb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷八十六.txt",
+   "size": 24691,
+   "sha256": "08dddc856c062a3d4d35597d88301c908e208b1e534c5cc171f04d2bdf779fdb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷八十四.txt",
+   "size": 21517,
+   "sha256": "ebb64d35ee0772272740fb1433372644e5172a8abe09e0fe6862defa7a1fd889"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷六.txt",
+   "size": 29892,
+   "sha256": "919986101e5512d66107efdc7125f7d3b7a332d62dbac0fb1415f26f9b226f85"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷六十.txt",
+   "size": 21707,
+   "sha256": "d3ab305e06dcdd2c83a2605c04d0856084b4385008b90c215b553f2d4bb41c60"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷六十一.txt",
+   "size": 17039,
+   "sha256": "8cf7abbeba7803010c76d3b316df103cbe9dca78de6fa3289daabd8b14d31523"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷六十七.txt",
+   "size": 26150,
+   "sha256": "4ce3afdd08ada8a1765f12dfe31165188fc81cb9e4069b5dae27dbe18254c882"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷六十三.txt",
+   "size": 20992,
+   "sha256": "356f8a5220ba446588dc02dfb705be9322d5dda4e537101daadbc5152c4e0698"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷六十九.txt",
+   "size": 23325,
+   "sha256": "5887f05a528a2b85ca16b705f9d061ceb8ffff3ff7df30c1766cdb6780772da7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷六十二.txt",
+   "size": 21182,
+   "sha256": "b1a4e6501b6316e080bee1b23d8a71f7b9aa49c9316035a5c5ff72dbcf396d43"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷六十五.txt",
+   "size": 25069,
+   "sha256": "c136f2e7e6f2a8c68d87579248e6bb65391ba67988d8307a65adc779b8009b0b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷六十八.txt",
+   "size": 19719,
+   "sha256": "4262f6295988f310efa572174837884b6f6bef1dda8f54168d8093c0fb021e1d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷六十六.txt",
+   "size": 33101,
+   "sha256": "0e79683d12607683027e9e438304aced93a0ab1f27214e818ed2fa1e35ae85c0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷六十四.txt",
+   "size": 22301,
+   "sha256": "8cdf455c3eb8d8bb7391aede263f2357fff9b0e4dc97320b3ece1727160f36cc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷十.txt",
+   "size": 21147,
+   "sha256": "1754e8eb14c70aba4d8a57298b1aec2e99ce6ec1bafacf6949069b3a3984743d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷十一.txt",
+   "size": 21363,
+   "sha256": "489c8a550447546b72f6a1946b6bc560686432cbe70ac62f52182a84a04f0698"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷十七.txt",
+   "size": 14591,
+   "sha256": "e8499ed807c0e23b887c366b872ba283ac09cac19f46fa70e12e2ff5468f80cd"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷十三.txt",
+   "size": 21996,
+   "sha256": "3b5718c7d30838cccfc167949e8100c249ef1cc8c951be89f74c14d37eb9955c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷十九.txt",
+   "size": 18714,
+   "sha256": "743e5ceac1adb81e99f20e129e4766522d059d9cfc5039ad56665d30de6a32c8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷十二.txt",
+   "size": 19219,
+   "sha256": "2dfb70c8be4e576d5a2362697a62af30b1783535d852c4c3abed46029b6018fc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷十五.txt",
+   "size": 16486,
+   "sha256": "195000617a252505c148536d5e0a548096d65ed11fc3101b3bb6d759ae9cdddd"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷十八.txt",
+   "size": 21789,
+   "sha256": "3e48a9753910be658b85645cb58ea89ae5d53186e1aa4ca8987762ea452fa772"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷十六.txt",
+   "size": 17784,
+   "sha256": "a22db91467c80ded482bde8467359f812003ec503042d842c41f0274da756fdb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷十四.txt",
+   "size": 15314,
+   "sha256": "2a32cb2182f8a15b4eea0f79ef4579c74511d8c03dd4bd601fb8738b6ef30dd6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷四.txt",
+   "size": 10949,
+   "sha256": "1ac30e8d65b08a30adf3e2d255ee33d92c7e02866f583fba4b4ed59123c304d0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷四十.txt",
+   "size": 23025,
+   "sha256": "557aeb2986d018c9489232729b98c4dc2e4bcf023b2fe515744844d52fa68db0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷四十一.txt",
+   "size": 16542,
+   "sha256": "db5c0edddd9a6e4272992333808574fea169d44542c6b0926f857cdd2c3cd3e8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷四十七.txt",
+   "size": 20260,
+   "sha256": "7a53f90501a44b195b417af7dffe52ff3f2e356d2b51f6f5705b2e13fff0ecda"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷四十三.txt",
+   "size": 25001,
+   "sha256": "af013043714c4cc4dbaf9e47d4a1204a71f4c268b027e297aa07d6a557595c05"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷四十九.txt",
+   "size": 26773,
+   "sha256": "c29f9644da4fada837bf2f63720aeae749e47afc7a31c6edbe0c96d8d0d9cc96"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷四十二.txt",
+   "size": 21512,
+   "sha256": "90381697764a47eb614f2ba49bc2a48435d8b1b00ba92c5ac0988708751428e2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷四十五.txt",
+   "size": 22121,
+   "sha256": "48579e1cdc1a0f73b898c4ad67ecb9302e004c5ecda691c9c00e16091d077367"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷四十八.txt",
+   "size": 18865,
+   "sha256": "84c4964be7d46329510860e25b55894532f99ba4faea189d81bb6ec41760e480"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷四十六.txt",
+   "size": 25489,
+   "sha256": "764d48acf97bef46c354d5c5d7f4b1acaa6a8acbfa7c16129b6c75d2cfc3c1a0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全晉文/卷四十四.txt",
+   "size": 23059,
+   "sha256": "b0617a294a901762ca5dad3f0922d59d9c32425197f2c4b0b5fea127b7ec76df"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷一.txt",
+   "size": 22189,
+   "sha256": "a2c13d71d431f379e3b01ea4b4dab41045e4e282670e9a2b1a710aa12e4a0949"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷七.txt",
+   "size": 26703,
+   "sha256": "a6d43eb0ba381af8d613b1070e5bd73a82919189afd429a52e2ea6c64a8cf095"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷七十.txt",
+   "size": 22062,
+   "sha256": "215bdbfd5c40c3a13b887bc24970022d79faa0c6ca10d1b8a905464325a85698"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷七十一.txt",
+   "size": 30535,
+   "sha256": "616ac90f0907cc357232bc60d8be8b515f70ea36f534a2a060c54f8b1b74d403"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷七十三.txt",
+   "size": 32662,
+   "sha256": "125358b2d466a5ee3b622efc372ab582328a5fa5a4c676473edfdc9bd9131a28"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷七十二.txt",
+   "size": 27725,
+   "sha256": "60701aae6b5cc24cd2ec9bca957c422f5f1a8b519ac3026efc79da528fb02bc9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷七十四.txt",
+   "size": 20527,
+   "sha256": "bcc80e41a0bb086d10e49e6ccc8676d3671e15a14861ec51003b585ef00a5191"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷三.txt",
+   "size": 23766,
+   "sha256": "d1f5a3fe5a3b49ad294a5e7e6188fab4f0af093da29fd7ab8c6ee94b3cc95d14"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷三十.txt",
+   "size": 28195,
+   "sha256": "ebfcc45bd45326a7c9efba0cd7aab721187d2a7d21d8e26c5dd913a7ac172ebc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷三十一.txt",
+   "size": 26416,
+   "sha256": "9f160f23ac74387b6eb61bb0ad22eeb62ca4570a200f1f756e486143344f670d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷三十七.txt",
+   "size": 18102,
+   "sha256": "782cf37ef7377664476c981efbc38fc637654ab0449bc4e45c1f88fb2dad8b28"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷三十三.txt",
+   "size": 27578,
+   "sha256": "e282f79d9f4fd757ac1d0e243fe1a7b316d2df5af0e3ab94fd8432af8635f619"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷三十九.txt",
+   "size": 24265,
+   "sha256": "e51dd05d4afc61bd79dea0fe1719481efb9e2a3f30154c6d4e5bb50405e327de"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷三十二.txt",
+   "size": 13626,
+   "sha256": "bab28bb573cff043c692a3aab1b19becf932ea9efc4987bd844d7387ae6449a0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷三十五.txt",
+   "size": 17447,
+   "sha256": "c40d69d32af8354593bd6f72566ae797eb4f30139d0e8b38c517325225af8f75"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷三十八.txt",
+   "size": 20313,
+   "sha256": "0d140a21c48c6214f68c3d9579230e15882bb3b16179a1ba6b1a5249adc17a4f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷三十六.txt",
+   "size": 19768,
+   "sha256": "f98009ea4bf27b1f47b84ae925ea6e6c25135feb1b6aca4a81d888d518e9b7d6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷三十四.txt",
+   "size": 23027,
+   "sha256": "3a3d1e7b609ba996f23ff174197a0721317df2c27d33b12fd2b93c1056c34498"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷九.txt",
+   "size": 19753,
+   "sha256": "588b6072c40f2c708610c50683eb85e7457859aca337ff26a899014057130f10"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷二.txt",
+   "size": 24561,
+   "sha256": "3860fd4caedf5687cf3b9da15dc57456862c52b15c74fe06d26213d5f22c00da"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷二十.txt",
+   "size": 23827,
+   "sha256": "3d48839f0bee638c2f46aa2fcafdcea04d2771d0ede06cebe9095fcde481bb9f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷二十一.txt",
+   "size": 21566,
+   "sha256": "4cdacfedbf4c0196dd8cde22a18d68fb9c3a144a42532f13325dab01fd1bf65e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷二十七.txt",
+   "size": 22084,
+   "sha256": "7eb07f55bb2ce9178c70f8ebbde32a288e288893c8453cceac6de572ca085792"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷二十三.txt",
+   "size": 23581,
+   "sha256": "7e09901c18d0f24cf226f4b1d4970c5fba4393256fe2a875899c6e4a3b86411c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷二十九.txt",
+   "size": 24456,
+   "sha256": "8d81aa192fe4bb45f799a706ffe6e990297b2ed08e0d94a5157e498ec31df038"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷二十二.txt",
+   "size": 32367,
+   "sha256": "5f9d680c6c8959eefbae18985590e999949ba3d52832580dd35fb5e445c34ca5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷二十五.txt",
+   "size": 16082,
+   "sha256": "3cf874f6b7fdae40168ad6a29d504f11d445b660baa84da1920cd22c40b76485"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷二十八.txt",
+   "size": 16630,
+   "sha256": "c3c52ab1f7a6031b28327bf37325d365d5edd93aa4c8d067d35b2b4a8696b600"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷二十六.txt",
+   "size": 25193,
+   "sha256": "08a98a06b8b4b0d5ee73f4171f4409d7acf4b5304919dff00aa2ee2325bf679c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷二十四.txt",
+   "size": 27016,
+   "sha256": "2896b401e735d040ef708969d4bc5e4d526fb3522fdfefcd872059207cbdfd09"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷五.txt",
+   "size": 23691,
+   "sha256": "9be9abf00d84c9814229274233ad0cec1344684c3fe0ceafcca8b57cac569d94"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷五十.txt",
+   "size": 36889,
+   "sha256": "069046d7605a506d368e3afd4e89cc58b1703290a1327a11ee7f821c2c1cc027"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷五十一.txt",
+   "size": 19352,
+   "sha256": "1236b9afb08f8ec349ab6d8785af576035cf47f643bba26eab98c57ebfe52f94"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷五十七.txt",
+   "size": 27985,
+   "sha256": "c1abb4ebee066a7922658c4adf1984a8a9665ef9d937b08f7dd404f0dccf37ba"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷五十三.txt",
+   "size": 54559,
+   "sha256": "84b8823160da73f974b18b501260f5d8eecece59970388de8561bb2f05caed92"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷五十九.txt",
+   "size": 23020,
+   "sha256": "92939aedb2dc921d13e1c5a46326637fb0fba0a58157086705efe8c5f9cea14f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷五十二.txt",
+   "size": 22061,
+   "sha256": "392ea548ee547e060701a1a93a841aab7f825b24c8b593aa81fe8b367c6194b3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷五十五.txt",
+   "size": 23662,
+   "sha256": "8082c3e908faaea53268fa65a68a68e2b2055c8871bc8a68117887ec83351a9c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷五十八.txt",
+   "size": 25272,
+   "sha256": "f2f47f8af2ebe9ba4a2c6938e60f2c535f40fb247f472d8d488cc91bd31d1b9b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷五十六.txt",
+   "size": 20435,
+   "sha256": "359288e97950a411fc5d30ee7cc1e8a48e40e5e36364c93ada2c0d4b22d39bb2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷五十四.txt",
+   "size": 27594,
+   "sha256": "82fe91d3380252fa2980340d0d6c3b181e81957f4930c6e7da2f79486605a669"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷八.txt",
+   "size": 19004,
+   "sha256": "4b112d4adfff545d5da26d4c091aa2dc42f58871a8026cfdce3c93e842b41200"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷六.txt",
+   "size": 36597,
+   "sha256": "5c1fcc8b16fed14bfda3270b114d05f124636aa85b785ed9a18e839183074c3b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷六十.txt",
+   "size": 37318,
+   "sha256": "484b4c4130e12f84164b57b2f48e8edb6861dac88d856e19382eb2f96bf5cc0f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷六十一.txt",
+   "size": 22276,
+   "sha256": "9de5bdebe04444f21e332db966d6d3669b1e3d6552c5a03ed37d38b419f66d07"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷六十七.txt",
+   "size": 27385,
+   "sha256": "3847a422f17cc666d19f541fe261e7baf3398186e09a2b812dbc737d4ac66acb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷六十三.txt",
+   "size": 20699,
+   "sha256": "1b7c53ee77772dcc4f615da7f7d1c5faeeac9c5388a3cf27dfd354918e507ee8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷六十九.txt",
+   "size": 20516,
+   "sha256": "7518229ce792780efa261375ba1c00e7e223aaa61bcaa1d47e187f2f4ae08e64"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷六十二.txt",
+   "size": 19448,
+   "sha256": "ac7bbfb4c407b7314dedea998426ef114dbf3a5829b21f32ee606efe4a8fe6c7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷六十五.txt",
+   "size": 19663,
+   "sha256": "845ff1084e9b50e232410812dfe2a9f953a31a53a9981bfa583998e56179c884"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷六十八.txt",
+   "size": 21823,
+   "sha256": "c41bbfa1fd94e3961e3d941822b98e1388e85c62d8d207d0013cfa32efcf1432"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷六十六.txt",
+   "size": 32466,
+   "sha256": "4c39da40111b0e7f5f22277b3fdb66bca0e636fcced1a869e0388ab7c591b0ea"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷六十四.txt",
+   "size": 25377,
+   "sha256": "bb7ea932f2036d0ce63401bc9503f128f027ffa17c73102e6ea789aaa88c7c2d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷十.txt",
+   "size": 22677,
+   "sha256": "c9ee4a5ee0743ba9ddf8989dad2c4474ec75116814566f384e10c899b1da0924"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷十一.txt",
+   "size": 26121,
+   "sha256": "afc01a7d416487e97412cd9179ef20558369265187fa0d67eeb3d00b1992ee83"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷十七.txt",
+   "size": 28107,
+   "sha256": "2b7fb92110905319a5fe3b15bc2b44ea72b9941286a8e996cf0e5329c8faf1a8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷十三.txt",
+   "size": 29009,
+   "sha256": "62aaa8c92247aa1ee3a7b6599ae257069af515bc0e9ef3bf25facb3a161e311c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷十九.txt",
+   "size": 20127,
+   "sha256": "aa9c79e3f63586b0079ff2e99dad52840560abc3a14eacfd62bb319e5f7ed5f9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷十二.txt",
+   "size": 24521,
+   "sha256": "11fb9ee2c2b3a54591e10c21beabe6590ceed68ba86b8a11db5c6fe3ca50d56d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷十五.txt",
+   "size": 19383,
+   "sha256": "6a3d6cd2f796443c271673c487e175881c543780ccbf0ccecade43a72b7d7b39"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷十八.txt",
+   "size": 19082,
+   "sha256": "99c82f0330c718dbf140c871eea3c998d5e06c741ff53a2fc87e9936649995dc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷十六.txt",
+   "size": 28730,
+   "sha256": "19b20962e8e12bfdfecd1d5e696208c89e34889b2bbe3e78078994cdf23b7f09"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷十四.txt",
+   "size": 25937,
+   "sha256": "361ccc85394127abd14580eeae61df2ca9c2901644bd09aba5dcb9c90dbe4aad"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷四.txt",
+   "size": 26774,
+   "sha256": "90231e8fdfca112dcc33d3ab0d86287d71cf6b7df74a60f205068be03fb1c285"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷四十.txt",
+   "size": 31933,
+   "sha256": "302d8e21a560767aa9ffcfe39c8745b78a91bb66765c468e29fac80d93cc3a4e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷四十一.txt",
+   "size": 22525,
+   "sha256": "d3c778b753eb31b61bd1bd7380b65bcc88a7989771e1a69e15c43dcf7149f759"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷四十七.txt",
+   "size": 24990,
+   "sha256": "e34547e2e194131ac4b1438cc3294edfbb0fc5652ba6bb78689290fd32748c75"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷四十三.txt",
+   "size": 20773,
+   "sha256": "b9b9f0003ac9faf809ac7f0e80177948ab53510718c367d0eea3b1d787a4e30a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷四十九.txt",
+   "size": 20705,
+   "sha256": "a8a2961f1f9601c9e8823ddfac12327e6d4e1f1c26ba272d858713f822d5a36b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷四十二.txt",
+   "size": 20345,
+   "sha256": "1782b17ec243554026e050b68352656ae8a14e90315029dd828d5b53a3970988"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷四十五.txt",
+   "size": 25552,
+   "sha256": "3a889606d636c231e0cff93d17419b2f9275c7e5c7444e2692dabd6939edce15"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷四十八.txt",
+   "size": 26608,
+   "sha256": "2fd44351fa191d3a3abcc0fe79fd43768880c23f01172673b005bb9051efaf72"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷四十六.txt",
+   "size": 20728,
+   "sha256": "03d1820633bc4e392f9172c7b0759d7d19de2e3873bd5dfe5dc845aa2f23e118"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全梁文/卷四十四.txt",
+   "size": 18591,
+   "sha256": "f72b02f347148d61881be827ae4353491d6ee8a8e50f99b98741a1a5482775b6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷一.txt",
+   "size": 22899,
+   "sha256": "6ab0abf6347de211e13e90e8001b0be4410ee277328a4a51581021e09adb1b9c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷七.txt",
+   "size": 23506,
+   "sha256": "0ce2cdfb1124d5dd41f145a88db559c0eb2b7dd7004127f03fd79fbc89a01799"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷三.txt",
+   "size": 21297,
+   "sha256": "638b8e82b1ae1769366127dfbec5a39b40b8af024c7a37203eac396364f6bf54"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷三十.txt",
+   "size": 22595,
+   "sha256": "547bf41ee661be49bd12e5fca1390fe3745a1070ebf47d0fdc8a71595b866a9e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷三十一.txt",
+   "size": 19922,
+   "sha256": "478f37d53a687694fbdf134027a7c1964947a47a6859d2c04f6972a959d20658"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷三十七.txt",
+   "size": 20892,
+   "sha256": "c70333166044610af12bc38204a144f1e319ba536f15a7426e02badc531f9332"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷三十三.txt",
+   "size": 24112,
+   "sha256": "a99b2f2ac20dbfd707e4f8fdd52910ec4d5d2fb9bbcc8fdbebc52448f3e60809"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷三十九.txt",
+   "size": 23659,
+   "sha256": "d388cea3fa73a8456fb8b564749eadec3615bae30c3aa5348fe0475a70d2643f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷三十二.txt",
+   "size": 22642,
+   "sha256": "6a23ce9d641543c29e8e51106818803cc724ba01c47654d0dd8c4ad687559bf9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷三十五.txt",
+   "size": 16584,
+   "sha256": "fa76e8c3c5ec2997d7ee51594262ff58a6ea78d8a47583b4606542ffe6a22c8f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷三十八.txt",
+   "size": 19935,
+   "sha256": "ec8474bf481e0256a53a970a0076b5b8a963e7223a82c9b929d4b5013f58aed8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷三十六.txt",
+   "size": 27027,
+   "sha256": "739308eba0c58166095dc36166527c9a8a660470fecd188fc71afdbd61b516a4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷三十四.txt",
+   "size": 27212,
+   "sha256": "0b5ef137d5b986b0f4c460ec86021a58b7ddd7745a97c54e9a40e797ce49b339"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷九.txt",
+   "size": 17681,
+   "sha256": "6cabe0932f702ae1b5a01fe96e49789bc1a024fe525e5f9d0724da47a6bd9279"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷二.txt",
+   "size": 20999,
+   "sha256": "8a5517fdc2af884d2b8dd7c5a8cf048376c0b7f2a49e883a4a0fa3dfe439368e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷二十.txt",
+   "size": 18614,
+   "sha256": "64c64a561ea386fde32a71c6d2a06e672df01e66ddba46a19801b3dedc83cf6f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷二十一.txt",
+   "size": 17669,
+   "sha256": "b2b513925e2a6af25f0f809f384cacaa2e7206abfe71fd24315b57a8307a75f7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷二十七.txt",
+   "size": 18337,
+   "sha256": "a06fba44d1626aa590ef1d53e3ac0b4804a17b40cdd925bf0be648ea4a0fc5bd"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷二十三.txt",
+   "size": 24598,
+   "sha256": "f553a6e87ea3fa7e1d8aca28e1ed9d56efdff5278d6c4523fbe84e838b9fd3c4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷二十九.txt",
+   "size": 24870,
+   "sha256": "581a28c95c249a9e5a995b3fcb84e3329dafeb199e00f85650f56b139c85078d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷二十二.txt",
+   "size": 20916,
+   "sha256": "bc5a771b5722fae77afc101c245aa3b9f02631fedf47fc065928555b798b0caa"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷二十五.txt",
+   "size": 28211,
+   "sha256": "583dac79c09c047b69b00874f0e8748add8ff68092e0d629f5ace3805c647b51"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷二十八.txt",
+   "size": 17611,
+   "sha256": "bf6a6cfd0da9b0e438255bf359a59243b0db6b36f2f7b18a40cf7d391aa60ebc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷二十六.txt",
+   "size": 22348,
+   "sha256": "027ac14688d2d016fe052d938116f4d64aad2098b33e3e53fb56ccd170a27d44"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷二十四.txt",
+   "size": 23265,
+   "sha256": "28570d174c2c7c670b2b6fc97a3d8a61c07f047e28baf14b16f8c46c0b1ffccc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷五.txt",
+   "size": 15963,
+   "sha256": "19eceee2fb921bed700e047d9d837d65afca600e75dc82af6cf95f87fdff9eaa"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷五十.txt",
+   "size": 18357,
+   "sha256": "67e6ba10149b9c3d591eaf3b9231a9aa163dc9b5a5a7b4628d097e95de08f015"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷五十一.txt",
+   "size": 22046,
+   "sha256": "9423b51f1d3654ab7bf498f0186d55344d31e81835e948b444b9bb3e808ec4d9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷五十七.txt",
+   "size": 27622,
+   "sha256": "87fe47041d0f3e50fbe853faf730e75673c3a01bc0d233b90d9a28ac9f4eb413"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷五十三.txt",
+   "size": 22790,
+   "sha256": "0c279c7f731081cf3781326266d7a6701af8b7244b77cf092eeb20149e39a140"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷五十九.txt",
+   "size": 23048,
+   "sha256": "cc8947e574b2a5164a9238c4893e9468c98669a28808a128b8d9e2696ca7ece2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷五十二.txt",
+   "size": 22540,
+   "sha256": "77c690de7fd31b34a6f9b5385ee85831a1d7569c0c0625ad04bc2f5cb43a899e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷五十五.txt",
+   "size": 19591,
+   "sha256": "ea487e2a1ac31b1fb0273359b956cec1936c31be3f74a70935796d0a7a054f4c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷五十八.txt",
+   "size": 18794,
+   "sha256": "a15580bc876cd38074c20a5b087316313c7f33de705d95b7acd1c7b07a0de158"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷五十六.txt",
+   "size": 22983,
+   "sha256": "55097611326abfac9f3666f5af81126c36cae4412b32a7b075fb22c0d62ebdb3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷五十四.txt",
+   "size": 25718,
+   "sha256": "a422c21422a1fc454055b4c74612f6f211f61b287550fed7ba65dbf6f1ea5642"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷八.txt",
+   "size": 24746,
+   "sha256": "1f4d8fe09dcf52441801a3d322fc4f5e158a6e0528c576f99d99c36cf7b5c32a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷六.txt",
+   "size": 20158,
+   "sha256": "1262d284155376c2fec7c13f9218503e8223350edc1eecdcc0486c884ea13706"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷六十.txt",
+   "size": 22218,
+   "sha256": "dffc28b14ca0baa552d4ae88de8734d4e1a2fb5824f526a3be8ba3ca8e35f37a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷六十一.txt",
+   "size": 17844,
+   "sha256": "3b295d341b647edb2d8fc89b68adfefa39a3f89ba010bf672c74db3d85ac18ea"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷六十三.txt",
+   "size": 13214,
+   "sha256": "ec7d7ef5b39f33fdfd350ebc0ced5837b24540fafbe01232fd865c74a4bacd94"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷六十二.txt",
+   "size": 14501,
+   "sha256": "02ff20e006daada11a1eb44dc01282248cb8c376b15b9749ccba5a4407943fe6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷十.txt",
+   "size": 16837,
+   "sha256": "983758636e5414ce4965fc16a11f01ae4ee3a07ff19feae73308495c2b3d0670"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷十一.txt",
+   "size": 19369,
+   "sha256": "7dfababa316f5c4c40a56f14e3b7c43c07252fb5e2d61328cb677f6cc2ed9970"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷十七.txt",
+   "size": 20612,
+   "sha256": "66181e134993cbe463bd15479b48f25f52350774bdf79897c8de627bdf40f35f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷十三.txt",
+   "size": 33201,
+   "sha256": "b3b9ac343b6fcd42281f09bf1515aa7e1781289a2b191359fe4315d6b80f117e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷十九.txt",
+   "size": 22530,
+   "sha256": "3d2aa50b81dcf96cb3aa76f5d4c372cd930f28d0ecc0d32e031abc5bda02b8f6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷十二.txt",
+   "size": 18878,
+   "sha256": "28dd1a5a370f609673f0ee8164b6d19a9af58c0ac4c3adea84232c8a19d7d77c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷十五.txt",
+   "size": 28000,
+   "sha256": "1c86d36e837938ee0f1c8a08d29e8522a8ee9f7e0bbb3caf66f767e5ed4c33bd"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷十八.txt",
+   "size": 22462,
+   "sha256": "998e20b3b816d32d28f4b40f7771c1e46067848ba8c65e85444a060321bd2e1f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷十六.txt",
+   "size": 22651,
+   "sha256": "d4db4c08bd0990aa97715e121f7c63fc6ff26e686f0e0abaed8363cad34540ad"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷十四.txt",
+   "size": 29429,
+   "sha256": "ca2876ddf5bec86b3bb29bb7f6684bfdd8e887430880fda4bff767cfbda1a3ec"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷四.txt",
+   "size": 26363,
+   "sha256": "49f3855b859c9afbf9b9e42ece25dbe8449e38c9ae4e60bf30eed7845fb9d20b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷四十.txt",
+   "size": 23272,
+   "sha256": "22763b300b4b71ae856e8402d9aeeb8c949667d33fa090bc89e153e26475da7b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷四十一.txt",
+   "size": 15806,
+   "sha256": "ec0cac10fdc96aad21667faed2f4949ed0044502a3f323e1962764a408d03270"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷四十七.txt",
+   "size": 17367,
+   "sha256": "89c84eac90170b46e67416a4fc309c58dd75d206e3702d5392539e41a0fb4195"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷四十三.txt",
+   "size": 21805,
+   "sha256": "a5175191bc44b53ce5a9cf22c303512aa278a8381edcd0adf2c8660a1334a6e9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷四十九.txt",
+   "size": 22630,
+   "sha256": "55561d317b0c68fc3463cfebdb9de68e5250e4d02efb9ba1b9f299d2849b134e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷四十二.txt",
+   "size": 29326,
+   "sha256": "fdf144e2217c4e2fe3d011c2f22ed6860ec6b4ca88a8ac061ee2e191b756b91e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷四十五.txt",
+   "size": 18084,
+   "sha256": "b323cd1d89e39f1970d4234997d494dc95e0321b694aaae87128783916ad3fd1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷四十八.txt",
+   "size": 21036,
+   "sha256": "b3351af8f3054fab62831f37843ceea501ce6e944b9b3f2be0cfa654186f9f00"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷四十六.txt",
+   "size": 20629,
+   "sha256": "1c8441ebf163b99f2d5b6866f223dc263fe38aece948a28013ea1f6643bbcd0e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全漢文/卷四十四.txt",
+   "size": 20606,
+   "sha256": "ba82e60a06e3f904dba2dc38ee903e46341631a23b00cefb6a5c70af0148d5e0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全秦文/全卷.txt",
+   "size": 10029,
+   "sha256": "63b6dacda140c3231bd2d3ae8d5c37476aad6fd95ff0f24a207a64a07e9d0a6c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷一.txt",
+   "size": 12909,
+   "sha256": "6554272022e9e0a80bb0426aeabbe64e3a46d7cbb987c68172dba10779eb2a1f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷七.txt",
+   "size": 23918,
+   "sha256": "92b087b7e3263a61b500b5716400c1e22fb2485b47e9781a81055ebd3ca0e2d4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷三.txt",
+   "size": 22783,
+   "sha256": "502c804f1e471e804748bb521f3c20c7b5eac7cd2cbbce6a6ad462c76567f249"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷九.txt",
+   "size": 24335,
+   "sha256": "18388b8e1d4e72a11a03812d741a9614c34763c31b107134203594aa896cd6c1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷二.txt",
+   "size": 28237,
+   "sha256": "fbd6a82185c358aae50294d4347f791795f8328f7a04533051edca4d1d71296e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷五.txt",
+   "size": 20835,
+   "sha256": "f6d581edd192175b44c907d36e23b37a01e60a92a4609c20ce06a72cc158bc9e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷八.txt",
+   "size": 20269,
+   "sha256": "63f8c27048bfa3c3bba1d25df2ff77e21cec2f045988eb42ffa421b35f5cc3e6"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷六.txt",
+   "size": 23146,
+   "sha256": "e826f18dbae896444d4b778ebddbe9d811238104fe4bfc5887f12af867b7ad12"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷十.txt",
+   "size": 25018,
+   "sha256": "457f458b8beabff241236f7b97163af5374d8d3d29d20a5646d57c25df05e6ca"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷十一.txt",
+   "size": 23218,
+   "sha256": "7836c76bca00641555ac745e20d54ea55d2c54831ae7fec8faa6c8bc9944372d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷十七.txt",
+   "size": 23224,
+   "sha256": "387506207391f4cd3b8e8ccb817c3ea3cad2267cbe64a1a269f711670ccedfab"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷十三.txt",
+   "size": 14390,
+   "sha256": "5196ade1a0e0ce4ef79ca45bec440f0c95d9128d9145d88bf2c2630ce30b5e77"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷十二.txt",
+   "size": 24297,
+   "sha256": "1f2c596baafc99f99537da0968b55712260248a7d51cdb5ed4b1abcf01f6dba5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷十五.txt",
+   "size": 21725,
+   "sha256": "875b8744626a41515c6797a9a7b4a35442c97c518ea51968ffc0e26cf1580a4c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷十八.txt",
+   "size": 20538,
+   "sha256": "4add0c13a0858a8bee9ec2ef3681cbb704b870a864973f3a313d8a2c5de99655"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷十六.txt",
+   "size": 19026,
+   "sha256": "503167ef981f26ced4d86f43dc7a550a78429535e0232b488e1ccad68bed9e03"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷十四.txt",
+   "size": 26376,
+   "sha256": "0fbb53f13a7e003c69410687aedb8fb4dedf8b7cf8acffa345cda4b4b2bf4c3c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全陳文/卷四.txt",
+   "size": 23241,
+   "sha256": "1418502e4a953bb78b070a85f9fe5bc286a3daf0c9233e3691c475cba6b825b8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷一.txt",
+   "size": 26640,
+   "sha256": "bb673881707cdd03b175196589960999b99c6be61c6f857fccdc4452e1a5c20f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷七.txt",
+   "size": 17043,
+   "sha256": "2cf1e83a67ab024fc8a228568e7cba703e11877d41d32191ce375aecfae660ce"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷三.txt",
+   "size": 25818,
+   "sha256": "573a2ab018366e478245dd6b769f5af1b36813784eb1ffa10b97057f3978521f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷三十.txt",
+   "size": 19242,
+   "sha256": "0543240bf0dba5535600e8b138c0a56dac6383f92d48e96ba8305815e66d399f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷三十一.txt",
+   "size": 5220,
+   "sha256": "2974af79e69c891fae546979d3527f150a9c33025081561464893e384e5ed054"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷三十三.txt",
+   "size": 42938,
+   "sha256": "a844587c53eee376df91ace2ba7f830d7a60683e7c545f224fdc3c7b05e2281b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷三十二.txt",
+   "size": 38016,
+   "sha256": "c97ac1fcaab09e84af6114aad2f69fe5060855cdfe9433b39391408337b40415"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷三十五.txt",
+   "size": 26413,
+   "sha256": "605f247b2eaa09d337512f611d81389d4ccd5437fbbcc399d60d86d6e538b09f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷三十六.txt",
+   "size": 894,
+   "sha256": "7f68b0e261a7b7bfd36ef859a456d8e8ad8aeeb663e363b16a82e56e42877ed9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷三十四.txt",
+   "size": 26950,
+   "sha256": "b6815f5a99c2a96223df646501700b6ce530cb9d0f97137dce6ec4df398492cd"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷九.txt",
+   "size": 23687,
+   "sha256": "fc6e0afaf0a6ab3979f45abf6f2fc18915b9b383e217d913eeb9b24776af7b28"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷二.txt",
+   "size": 33250,
+   "sha256": "cd849b68e68fc7cfad6560c342ff5089310cd442973ace5899775cb8cf8b17be"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷二十.txt",
+   "size": 21274,
+   "sha256": "bcf9de61fd7328f8904a3c39aa24c81618bbbc226f4824f0dfd12bce14c5d2b8"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷二十一.txt",
+   "size": 28367,
+   "sha256": "f5a373d651dbe759b628e07e6322be6bad827f3a6bd3562e67cef9c6d3a8faae"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷二十七.txt",
+   "size": 28934,
+   "sha256": "ea12e7798afc3a90e9c5e0d797a7b2c91e7e429593904bfd8aaa363059e21620"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷二十三.txt",
+   "size": 25036,
+   "sha256": "685cfd90a005390b722f69b7a20e6819222350d59d4eea4c9b09d6786189dd9c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷二十九.txt",
+   "size": 21626,
+   "sha256": "4a4896d5371806962917cde7a54ae2d58457af94501568bd5a121f6c14a395ea"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷二十二.txt",
+   "size": 34511,
+   "sha256": "3f3aed4b29df51d8ff40e8926b6cc4b27a2958ba6200a998db28509433c5dce7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷二十五.txt",
+   "size": 21399,
+   "sha256": "04103aaac535cb02b97a1a3369a70e9c1722f35973c1e4aff88325a020ce8e32"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷二十八.txt",
+   "size": 34744,
+   "sha256": "795ee94c5eb6de109d8b25b92156f46653d4afddc449afc3fbf982f256027d04"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷二十六.txt",
+   "size": 23127,
+   "sha256": "beff77a378c5abc84300455bedb69318ffd3beb4d4d3a92580bb25f98845fcae"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷二十四.txt",
+   "size": 28555,
+   "sha256": "026d9e08a2c2225435b194fc241c7229e84b613aef1c4c6188dad53220e4702b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷五.txt",
+   "size": 20453,
+   "sha256": "cd4cd7e13bc3fcfed8129d6ed4e71bd5fe35b919f6d5951c5757e2f72f7806f1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷八.txt",
+   "size": 17954,
+   "sha256": "40b90655bc8eb871c83916a3e80e842d6b333090ae538ece02d31c335c31f2f4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷六.txt",
+   "size": 34921,
+   "sha256": "d571d3691d3d3cd32d58930e432a9b37bb60276648f405d863714d7a48fc08ee"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷十.txt",
+   "size": 17777,
+   "sha256": "d8ec5c681abba25be7ff26311b50862c7cef53c9dc2531219eedf583690c97ee"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷十一.txt",
+   "size": 23419,
+   "sha256": "e063125fe53ffcb6406bc0eeb342a85353a90b229e91d17aaffa6abe531fd55a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷十七.txt",
+   "size": 21482,
+   "sha256": "f11cfab32067dddf830a57a5298b3d5eb3374527ddc655568c82ed87263058b3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷十三.txt",
+   "size": 30355,
+   "sha256": "f6fbd985ad70b82974c2bb6ff9292013ad5ac99041a5b6559cc7c5cff9c459f2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷十九.txt",
+   "size": 28246,
+   "sha256": "0c502282f8c14cef4e1cd210686256d2d2a95b94b8824b1e59a89430df5c13ae"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷十二.txt",
+   "size": 41050,
+   "sha256": "3a07cb1091615d541149e314d4f2ef04e4ef5a11086bb22cd52660edc13b6b76"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷十五.txt",
+   "size": 28827,
+   "sha256": "c984d833c4143f598de0fdcde2a19bbe7d9487d3c1e5b9aea6cc4ed51a494547"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷十八.txt",
+   "size": 15655,
+   "sha256": "b1797763086b7937210069931dd38d063992df73f864671ce080f44c27b96194"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷十六.txt",
+   "size": 29699,
+   "sha256": "afeee1719fb47e07662251a3eece9dfb0a662b31d2bbebd1c6501a772f3d8da2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷十四.txt",
+   "size": 20300,
+   "sha256": "920bb34caf613af1f336e3d2e707b1c888884367cdf3074eba6d4bd107284f15"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全隋文/卷四.txt",
+   "size": 19631,
+   "sha256": "31012c75c8a5764fb4ebf9ef8760d5a6e9ac2d65a809b23e414e6966e597132b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷一.txt",
+   "size": 12739,
+   "sha256": "c3972467c0b7d0d89a149479837c10eb79f67e0a76e87a6a55ce51ffc67a63ea"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷七.txt",
+   "size": 28553,
+   "sha256": "83eaba491d8924254d47491dc010bcf637be0024c2502bcf76473471545d9bfe"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷三.txt",
+   "size": 21632,
+   "sha256": "879785ab720e286355073d115ff6c85c225044e663f09260b75f6a5b3e0310bb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷九.txt",
+   "size": 16801,
+   "sha256": "52beff6b14da78909bb807db007200fb466a7e6177a6a12e72da6ef47ac75e62"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷二.txt",
+   "size": 17705,
+   "sha256": "e2fe4c0fd80bbe3b0b6dec721b90527be8830b422a9b77dfdb50f949f18de509"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷二十.txt",
+   "size": 24129,
+   "sha256": "25f79b7a514ab04238c18b19e6c4fc9df559b773c2f8a75cfeb8cee05d7efcb0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷二十一.txt",
+   "size": 20792,
+   "sha256": "f607204cfe17342236e8b1c10f67c9cee85591c3f8f05819614d80c40a73d417"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷二十三.txt",
+   "size": 22432,
+   "sha256": "ab4cc4069546f8a9c38d2aa41859d01ed9b2b8bbea8d2fa6c9946b6396d12c9a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷二十二.txt",
+   "size": 15952,
+   "sha256": "46c8cc2c7fa7830b41ed2b53a0d9008cbd5d971650804f702717f113350d69fb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷二十五.txt",
+   "size": 16795,
+   "sha256": "e5c49de67c190f6f3347c13c43d9c8a0831c785682e87049d71eee4a7fc78cf9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷二十六.txt",
+   "size": 43990,
+   "sha256": "bce716873309ed368ee8a0e553fddb66c910cd30accf99433f99ea8863be3c87"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷二十四.txt",
+   "size": 15427,
+   "sha256": "14d064301f4e53206ad819565d73970d2cbb7f166e10ca7ed510b4719aeb020b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷五.txt",
+   "size": 20662,
+   "sha256": "98003ae5e5c5c9e5d6198fca99aa3fc61f34962b37341d7b8f848646e07ea609"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷八.txt",
+   "size": 35911,
+   "sha256": "1a614d8d40b9061c7440839b034cb0b0bccf94b574be3679549079c6e8299336"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷六.txt",
+   "size": 20855,
+   "sha256": "aefa90fe898099c27e3ff9c4d16d3dc431a9d54cd7e76c174e9433ff43787b03"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷十.txt",
+   "size": 21607,
+   "sha256": "3e3c21011ceee5b9a8d85ffd445be3d48885194f4010a4431925763b84586eb4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷十一.txt",
+   "size": 20503,
+   "sha256": "2f4e5ba03b3b0486257c8f0dc23a6f7ea8539e8a291625487de1e2e11b4c62c4"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷十七.txt",
+   "size": 23873,
+   "sha256": "2d6d139034c7ad5575d079b487cfc7cad75175c677ac0a4d695fac3e6d4baf1d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷十三.txt",
+   "size": 21719,
+   "sha256": "a9558239f1b1b3714dbc19e3f075772caf174679cefee4dbe872b8003b3de814"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷十九.txt",
+   "size": 22853,
+   "sha256": "86f0c02a3797bbd310061e7d0d9daf207f52964b96979e455f38b11f4a8ddc78"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷十二.txt",
+   "size": 22736,
+   "sha256": "815ea1bf931dee9197c39e8ba26d773c190049219c041a28d472f24bec8c5188"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷十五.txt",
+   "size": 28328,
+   "sha256": "a8e1dfc72b130e932eeb70fe88df8bf9330386823109d5d09d222afce0257890"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷十八.txt",
+   "size": 28125,
+   "sha256": "53223d164ca5f04126b8eb1996efea81b4c83c418d63d8a2957336fbc18c789d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷十六.txt",
+   "size": 22358,
+   "sha256": "4812733d8f960f1e8c4872f825e14832d81f9c4fc256104456e2238610643852"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷十四.txt",
+   "size": 22249,
+   "sha256": "d4c2527360dd533b826c53ad85d9f11c5780a985a5e2a40f85ea6f11966c54e0"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource/全齊文/卷四.txt",
+   "size": 18084,
+   "sha256": "cd4197c055537c5509a4d324cd47013f98b2f167ab0106b2a53b0cc34b4f725b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource_vol/001.plain.txt",
+   "size": 123820,
+   "sha256": "d55500017ed15b9c68c8f3d66d106c0b9560e6d0efd37feb62778b232036531d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource_vol/001.txt",
+   "size": 130515,
+   "sha256": "ac90acaa9048b75ff373b2959e4ba4bd959623cd5eca76f475476696d012eac3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource_vol/002.plain.txt",
+   "size": 177245,
+   "sha256": "b47cddc8d8a6703bc465f6c41deb2d32f68d2974e983b80dc8cf1013f803334c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/wikisource_vol/002.txt",
+   "size": 183571,
+   "sha256": "221c09516ce587d9d006f57b67f49b97d5030212ab34653f75b6933d0e622978"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=與夫書|author=汲太子妻李氏|section=|times=|previous=[[食忌]]|next=[[書儀]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>並緻納一端。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

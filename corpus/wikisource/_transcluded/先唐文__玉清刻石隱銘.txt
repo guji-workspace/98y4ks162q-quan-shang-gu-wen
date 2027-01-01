@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=玉清刻石隱銘|noauthor=闕名|section=|times=|previous=[[大興善寺鐘銘序]]|next=[[宋華元墓石銘]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>佩玉帝隱文者，得為上仙。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

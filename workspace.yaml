@@ -88,3 +88,4 @@ glyph_lib:
   borrow:
     - {from: 995ejelvk0, scope: human}
     - {from: 96mid1ogzk, scope: human}
+storage: git   # 书仓为真源（12-31）；去掉这行回 D1 模式

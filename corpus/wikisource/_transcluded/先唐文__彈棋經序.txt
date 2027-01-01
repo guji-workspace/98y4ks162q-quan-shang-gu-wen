@@ -1,0 +1,10 @@
+<noinclude>{{textquality|75%}}{{Header|title=彈棋經序|noauthor=闕名|section=|times=|previous=[[千金序|《千金》序]]|next=[[彈棋經後序|《彈棋經》後序]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>彈棋者，仙家之戲也。昔漢武帝平西域，得胡人善蹴踘者，蓋衒其便捷跳躍，帝好而為之，群臣不能諫。侍臣東方朔因{{另|以|㠯}}此藝進之，帝就舍蹴鞠而上彈棋焉。習之者多在宮禁中，故時人莫得而傳。至王莽末，赤眉淩亂，西京傾覆，此藝因宮人所傳，故散落人間。及章帝御宇，好諸技藝，此戲乃盛於當時。</onlyinclude>
+
+<noinclude>
+{{*|校：「リ」為壞字，改「鞠」。}}
+
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=黑兒賦|author=朱彥時|section=|times=|previous=[[乘輿駁馬賦]]|next=[[醜婦賦]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>世有非常人，實惟彼玄士。稟茲至緇色，內外皆相似。臥如驪牛長{{!|𩥇|馬展}}，立如烏牛跱，忿如鴝鵒鶿，樂如鸕鶿喜。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

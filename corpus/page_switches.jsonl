@@ -1,0 +1,5 @@
+{"book": "009", "step": "border_detect", "pages": [24], "set": {"bottom_bar_reslope": true}, "why": "列尾空 char 格：下框落在粗黑条里（独立验收；A/B #29579，CV1 599ddde4）"}
+{"book": "008", "step": "border_detect", "pages": [19], "set": {"bottom_bar_reslope": true}, "why": "列尾空 char 格（A/B #29578，CV1 599ddde4）"}
+{"book": "001", "step": "border_detect", "pages": [123], "set": {"bottom_bar_reslope": true}, "why": "列尾空 char 格（A/B #29638，CV1 599ddde4）"}
+{"book": "005", "step": "border_detect", "pages": [30], "set": {"bottom_bar_reslope": false}, "why": "cv dev 1d3a05b3 起缺省开；005:30 开后末格变 jiazhu，页级关（A21/主线 12-21）"}
+{"book": "001", "step": "column_warp", "pages": [48], "set": {"edge_expand": 0.03, "edge_expand_min": 0.012}, "why": "p48 第1列夹注 a 半行字右半（如「明」的月）在列窗外，框只罩左半；列窗左右外扩，仅此页开（CV2 12-24，v0.12.23 本机重放核）"}

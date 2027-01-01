@@ -1,0 +1,10 @@
+<noinclude>{{textquality|75%}}{{Header|title=彈棋經後序|noauthor=闕名|section=|times=|previous=[[彈棋經序|《彈棋經》序]]|next=[[四十二章經序|《四十二章經》序]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude><section begin="1" />自後漢沖質已後，此藝中絕。至獻帝建安中，曹公執政，□闌幽密，至於博奕之具，皆不得妄置宮中。宮人因{{另|以|㠯}}金釵玉梳，戲於妝奩之上，即取類於彈棋也。及魏文帝受禪，宮人所維更習彈棋焉。當時朝臣名士，無不爭能。故帝與吳季重書曰：彈棋，閑設者也。<section end="1" />
+
+<section begin="2" />彈棋者，雅戲也。非事乎千百梟撅之數，不遊乎紛競底欺之間，淡薄自如，故趨名近利之人，多不尚焉。蓋道家所為，欲習其偃亞導引之法，擊搏騰擲之妙，{{另|以|㠯}}自暢耳。<section end="2" /></onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

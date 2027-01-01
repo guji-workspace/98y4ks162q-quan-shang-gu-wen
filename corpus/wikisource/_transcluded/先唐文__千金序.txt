@@ -1,0 +1,12 @@
+<noinclude>{{textquality|75%}}{{Header|title=千金序|noauthor=闕名|section=|times=|previous=[[玉匱針經序|《玉匱針經》序]]|next=[[彈棋經序|《彈棋經》序]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude><section begin="1" />沙門支法存，嶺表人。性敦方藥。自永嘉南渡，士大夫不襲水土，多患腳弱，惟法存能拯濟之。<section end="1" />
+
+<section begin="2" />仰道人，嶺表僧也。雖{{另|以|㠯}}聰慧入道，長{{另|以|㠯}}醫術開懷。因晉朝南移，衣纓士族，不襲水土，皆患軟腳之疾，染者無不斃踣，而此僧獨能療之，天下知名焉。<section end="2" />
+
+<section begin="3" />僧深，齊、宋間道人，善療腳弱氣之疾，撰錄法存等諸家醫方三十餘卷。經用多效，時人號曰深師方焉。<section end="3" /></onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

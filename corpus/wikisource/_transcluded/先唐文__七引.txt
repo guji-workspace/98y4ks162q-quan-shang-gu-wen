@@ -1,0 +1,20 @@
+<noinclude>{{textquality|75%}}{{Header|title=七引|author=孔煒|section=|times=|previous=[[七開]]|next=[[算經序 (夏侯陽)|《算經》序]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude><section begin="1" />龍脅之肪，鳳趾之筋。麕髓鹿腸，鵠舌麟䏖。秋熊柔蹯，□雉□□。<section end="1" />
+
+<section begin="2" />伊尹奏饌術，易牙調甘辛。詭齊殊離，越俗通神。<section end="2" />
+
+<section begin="3" />猋足走切，龍刀電舒。隨浮膾鮮，附馳割腴。<section end="3" />
+
+<section begin="4" />芳秔彫胡，縹炬出身。甜和方頰，絕域累臻。<section end="4" />
+
+<section begin="5" />拭粉遊紅，熨黛揚蛾。<section end="5" />
+
+<section begin="6" />長袖隨腕而遺耀，紫鑷承鬢而聘輝。<section end="6" />
+
+<section begin="7" />弄幻之時，因時而作。殞瓜種菜，立起尋尺。投芳送臭，賣黃售白。摩天興雲露，畫地成江海。<section end="7" /></onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

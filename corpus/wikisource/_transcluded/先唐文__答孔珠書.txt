@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=答孔珠書|author=王佐|section=|times=|previous=[[與王佐長史書]]|next=[[被徒元書]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>尋此鞶囊，是內則施鞶之遺像。此為箴線之屬，非朝服所宜著。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

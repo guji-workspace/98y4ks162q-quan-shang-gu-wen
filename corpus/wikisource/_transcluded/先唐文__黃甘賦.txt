@@ -1,0 +1,10 @@
+<noinclude>{{textquality|75%}}{{Header|title=黃甘賦|author=胡安道|section=|times=|previous=[[愁霖賦 (胡安道)|愁霖賦]]|next=[[乘輿駁馬賦]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude><section begin="1" />越魏郡之赤杏。<section end="1" />
+
+<section begin="2" />襄陰大橙，江陽大橘。<section end="2" /></onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

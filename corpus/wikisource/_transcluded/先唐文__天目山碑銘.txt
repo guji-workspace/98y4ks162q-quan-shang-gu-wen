@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=天目山碑銘|author=蕭翊|section=|times=|previous=[[竹杖銘]]|next=[[食忌]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>於維天目，信不高矣。到嶽霞上，標峰霧裏。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

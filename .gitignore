@@ -1,7 +1,10 @@
 data_full/
-output/
+output/*
+!output/glyph_store/
 products/
 cache/
 _packs/
 reports/
 perf/
+# 单字决定的本机缓存（真源在中心库 text_decision，db pull 拉、db push 推）
+feedback/decisions/

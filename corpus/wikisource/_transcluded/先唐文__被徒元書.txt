@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=被徒元書|author=被徒元|section=|times=|previous=[[答孔珠書]]|next=[[與穆四書]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>宜修田農，作園圃，織紝紡績，為坐作之本利，常令供養之物有兼副。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

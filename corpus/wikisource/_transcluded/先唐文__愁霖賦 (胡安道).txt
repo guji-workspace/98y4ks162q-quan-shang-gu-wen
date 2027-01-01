@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=愁霖賦|author=胡安道|section=|times=|previous=|next=[[黃甘賦]]|type=|from=先唐文|notes=先唐文所收胡安道殘句。他篇見[[愁霖賦]]。}}</noinclude>
+
+<onlyinclude>冀連陰之時退，想雲物之見微。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

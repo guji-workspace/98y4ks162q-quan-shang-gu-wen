@@ -1,0 +1,12 @@
+<noinclude>{{textquality|75%}}{{Header|title=七折|author=柴子大|section=|times=|previous=[[火不熱論]]|next=[[七開]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude><section begin="1" />蘭包馥郁，粉以五香。<section end="1" />
+
+<section begin="2" />下莞上簟，華鏤之床。<section end="2" />
+
+<section begin="3" />錦衾內設，羅幬幘張。<section end="3" /></onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

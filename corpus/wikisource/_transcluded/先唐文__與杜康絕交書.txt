@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=與杜康絕交書|author=王著|section=|times=|previous=[[奏事 (衛歆)|奏事]]|next=[[與王佐長史書]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>王著，晉陵曲阿人，其篤好酒五年矣。{{*|（一作三年）}}康字仲寧，或曰黃帝時宰人也。始造酒，時人號曰酒泉太守。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

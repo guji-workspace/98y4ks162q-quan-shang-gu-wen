@@ -1,0 +1,18 @@
+id: '083'
+volume: 83
+title: 全上古三代秦漢三國六朝文 第83冊（CADAL08000553；全陳文卷13–18）
+edition: keben
+raw_dir: data_full/083
+raw_pattern: "{page}.png"
+references:
+  - file: wikisource_vol/083.nm.txt
+    quality: best
+    label: 维基文库（整篇文本，非逐列）
+# 页型声明：目录/卷首与目录叶方案.md；本册 12-09 看图核定（目录/页型人工核定.json），cover 含书衣、封底与全空叶
+page_kinds:
+  cover: [1, 123]
+params:
+  column_geometry: {max_raised_hint: 0}   # 本书无抬头格，免列闸多切 26 格（CV2 12-08）（原写在旧名 column_gate: 下，开关清理 B0 12-23 改写）
+  border_detect: {grid_text_fit: true, bottom_weak_ratio: 0.3}   # CV2 12-09，无界行页格网按文字投影谷重拟（cv 发版后生效）
+  # row_segment（已上移书层）# 页大(约3600×6900)，宁大勿 OOM（Book 12-08，与全唐文同；后续按实测降）
+  align_ref: {anchor_neighbor: 4}   # CV4 12-09 未锚定页退路（cv≥0.10.44）

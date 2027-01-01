@@ -1,0 +1,10 @@
+<noinclude>{{textquality|75%}}{{Header|title=雜帖|noauthor=闕名|section=|times=|previous=[[書儀]]|next=[[三輔黃圖/序|《三輔黃圖》序]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude><section begin="1" />既移屋近西墻，微援裏地成大寬。援裏起小三架，如步廊。政可一丈梁，得使二家通出入，作門合也。此屋之東，故應作墻。宜步廊一壁太單，空園中彌宜移三間，故當不甚難。重複粗畫圖如別耳。<section end="1" />
+
+<section begin="2" />足下既有意適間曠，亦當惡暑邪？遊矚疏數慰對古今少吾今年病垂耳。一始小瘥，大小會始病惛忽移日耳。每每深望遠言，慰尚賒，慨然。玄過□之{{*|（姜作玄日具問可與）}}音介勿勿書復。既與直人理略絕，何緣復有周旋理？長史斷闊亦不憾卿，唯公事時相瞻望耳。吾面信遂至今不著，不可解。計至故應必有香，但不知好惡云何耳。須得。<section end="2" /></onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>

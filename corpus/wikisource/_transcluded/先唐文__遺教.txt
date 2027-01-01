@@ -1,0 +1,8 @@
+<noinclude>{{textquality|75%}}{{Header|title=遺教|author=宋韜|section=|times=|previous=[[弔驢文]]|next=[[奏事 (衛歆)|奏事]]|type=|from=先唐文|notes=}}</noinclude>
+
+<onlyinclude>吾死，斂以時服，不得造新白袷單衣。</onlyinclude>
+
+<noinclude>
+{{全上古三代秦漢三國六朝文}}
+{{PD-old}}
+</noinclude>
